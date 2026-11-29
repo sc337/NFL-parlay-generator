@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "America/Los_Angeles",
   "day": "2026-11-29",
-  "updated_at": "2026-11-29T19:01:49.154Z",
+  "updated_at": "2026-11-29T20:52:09.485Z",
   "sports": {
     "mlb": {
       "captured": 0,
@@ -26,17 +26,21 @@
           "reason": "No qualifying build"
         }
       ],
-      "snapshotAt": "2026-11-29T18:54:06.948775+00:00"
+      "snapshotAt": "2026-11-29T20:51:30.397898+00:00"
     },
     "nba": {
-      "captured": 3,
-      "passes": [],
+      "captured": 0,
+      "passes": [
+        {
+          "reason": "Feed stale or timestamp invalid"
+        }
+      ],
       "snapshotAt": "2026-11-29T18:54:20.900211+00:00"
     },
     "ncaaf": {
       "captured": 3,
       "passes": [],
-      "snapshotAt": "2026-11-29T18:54:08.893894+00:00"
+      "snapshotAt": "2026-11-29T20:51:17.879098+00:00"
     },
     "nfl": {
       "captured": 4,
@@ -90,17 +94,17 @@
           "reason": "No qualifying build"
         }
       ],
-      "snapshotAt": "2026-11-29T18:54:07.671020+00:00"
+      "snapshotAt": "2026-11-29T20:51:29.847733+00:00"
     },
     "nhl": {
       "captured": 3,
       "passes": [],
-      "snapshotAt": "2026-11-29T18:54:11.555937+00:00"
+      "snapshotAt": "2026-11-29T20:51:30.865013+00:00"
     },
     "ufc": {
       "captured": 3,
       "passes": [],
-      "snapshotAt": "2026-11-29T18:54:06.621690+00:00"
+      "snapshotAt": "2026-11-29T20:51:31.607421+00:00"
     }
   },
   "records": [
@@ -7344,6 +7348,287 @@
           "projectedMargin": null,
           "projectedAway": null,
           "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "id": "2026-11-29|nfl|sgp|Lotto|3|kalshi-los-angeles-chargers-new-england-patriots|learning-20261019|6db99513a7794930",
+      "day": "2026-11-29",
+      "sport": "nfl",
+      "mode": "sgp",
+      "profile": "Lotto",
+      "requestedLegs": 3,
+      "actualLegs": 3,
+      "filters": {
+        "lines": "standard",
+        "date": "all",
+        "card": null,
+        "gameId": "kalshi-los-angeles-chargers-new-england-patriots"
+      },
+      "capturedAt": "2026-11-29T20:52:09.485Z",
+      "snapshotAt": "2026-11-29T20:51:29.847733+00:00",
+      "sourceVersion": "592444156413553a40a6c3dee450d272d62b9fac",
+      "priceEstimate": null,
+      "priceNote": "Same-game price unavailable; verify sportsbook quote.",
+      "risk": {
+        "modelP": 0.3595,
+        "scenario": {
+          "modelP": 0.3595,
+          "sensitivity": [
+            0.30675,
+            0.406
+          ],
+          "trials": 24000,
+          "validated": false,
+          "empiricalPairs": 0,
+          "method": "Shared pace, team scoring, passing/rushing and player factors; assumed dependence; historical pairs collecting",
+          "version": "sgp-scenarios-v2"
+        },
+        "version": "learning-20261019"
+      },
+      "legs": [
+        {
+          "id": "nfl|KXNFLRECYDS-26NOV29NELAC-NEDDOUGLAS3-25|yes",
+          "ticker": "KXNFLRECYDS-26NOV29NELAC-NEDDOUGLAS3-25",
+          "side": "yes",
+          "eventId": "kalshi-los-angeles-chargers-new-england-patriots",
+          "event": "New England Patriots @ Los Angeles Chargers",
+          "eventTime": "2026-11-29T21:05:00Z",
+          "closeTime": "2026-11-29T21:05:00Z",
+          "selection": "DeMario Douglas Over 24.5 receiving yards",
+          "market": "player_reception_yds",
+          "line": 24.5,
+          "player": "DeMario Douglas",
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.52,
+          "referenceAmericanOdds": -108,
+          "marketP": 0.515,
+          "modelP": 0.6893948096157783,
+          "rawModelP": 0.6893948096157783,
+          "coverage": 0.55,
+          "confidence": 52,
+          "forecastType": "market_supported",
+          "projectedLine": 60.786666666666676,
+          "projectedTotal": null,
+          "projectedMargin": null,
+          "projectedAway": null,
+          "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        },
+        {
+          "id": "nfl|KXNFLRECYDS-26NOV29NELAC-NEERARIDON82-15|yes",
+          "ticker": "KXNFLRECYDS-26NOV29NELAC-NEERARIDON82-15",
+          "side": "yes",
+          "eventId": "kalshi-los-angeles-chargers-new-england-patriots",
+          "event": "New England Patriots @ Los Angeles Chargers",
+          "eventTime": "2026-11-29T21:05:00Z",
+          "closeTime": "2026-11-29T21:05:00Z",
+          "selection": "Eli Raridon Over 14.5 receiving yards",
+          "market": "player_reception_yds",
+          "line": 14.5,
+          "player": "Eli Raridon",
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.53,
+          "referenceAmericanOdds": -113,
+          "marketP": 0.525,
+          "modelP": 0.6186228169667933,
+          "rawModelP": 0.6186228169667933,
+          "coverage": 0.55,
+          "confidence": 48,
+          "forecastType": "market_supported",
+          "projectedLine": 25.711111111111116,
+          "projectedTotal": null,
+          "projectedMargin": null,
+          "projectedAway": null,
+          "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        },
+        {
+          "id": "nfl|KXNFLTOTAL-26NOV29NELAC-37|yes",
+          "ticker": "KXNFLTOTAL-26NOV29NELAC-37",
+          "side": "yes",
+          "eventId": "kalshi-los-angeles-chargers-new-england-patriots",
+          "event": "New England Patriots @ Los Angeles Chargers",
+          "eventTime": "2026-11-29T21:05:00Z",
+          "closeTime": "2026-11-29T21:05:00Z",
+          "selection": "Over 36.5",
+          "market": "totals",
+          "line": 36.5,
+          "player": null,
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.51,
+          "referenceAmericanOdds": -104,
+          "marketP": 0.505,
+          "modelP": 0.6284063299611647,
+          "rawModelP": 0.6284063299611647,
+          "coverage": 0.34,
+          "confidence": 48,
+          "forecastType": "market_supported",
+          "projectedLine": 40.92307692307692,
+          "projectedTotal": null,
+          "projectedMargin": null,
+          "projectedAway": null,
+          "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "id": "2026-11-29|nhl|multi|balanced|3||learning-20261019|48330be04c7cc759",
+      "day": "2026-11-29",
+      "sport": "nhl",
+      "mode": "multi",
+      "profile": "balanced",
+      "requestedLegs": 3,
+      "actualLegs": 3,
+      "filters": {
+        "lines": "both",
+        "date": "all",
+        "card": null,
+        "gameId": null
+      },
+      "capturedAt": "2026-11-29T20:52:09.485Z",
+      "snapshotAt": "2026-11-29T20:51:30.865013+00:00",
+      "sourceVersion": "592444156413553a40a6c3dee450d272d62b9fac",
+      "priceEstimate": null,
+      "priceNote": "Includes a public reference-only line; no executable combined price.",
+      "risk": {
+        "modelP": 0.23458575385436348,
+        "conservativeP": 0.17073969375335643,
+        "profile": "Balanced",
+        "method": "Product of leg estimates; assumes independence",
+        "scenario": null,
+        "bounds": {
+          "lower": 0,
+          "upper": 0.5373774646885502,
+          "method": "Dependence bounds; joint model unvalidated"
+        },
+        "version": "learning-20261019"
+      },
+      "legs": [
+        {
+          "id": "nhl|KXNHLTOTAL-26NOV29VANBOS-6|yes",
+          "ticker": "KXNHLTOTAL-26NOV29VANBOS-6",
+          "side": "yes",
+          "eventId": "401892824",
+          "event": "Canucks vs Bruins",
+          "eventTime": "2026-11-29T22:00Z",
+          "closeTime": "2026-12-01T22:00:00Z",
+          "selection": "Over 5.5 goals",
+          "market": "total",
+          "line": 5.5,
+          "player": null,
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.62,
+          "referenceAmericanOdds": null,
+          "marketP": 0.615,
+          "modelP": 0.7131614869413049,
+          "rawModelP": 0.7131614869413049,
+          "coverage": 0.7083333333333334,
+          "confidence": null,
+          "forecastType": "experimental",
+          "projectedLine": 7.217742079102619,
+          "projectedTotal": 7.217742079102619,
+          "projectedMargin": null,
+          "projectedAway": 2.4635031463239794,
+          "projectedHome": 4.75423893277864,
+          "isAltLine": true,
+          "altReferenceLine": 6.5,
+          "altDistance": 1,
+          "result": null
+        },
+        {
+          "id": "nhl|ESPN:401892829:100:spread:away:1.5|no",
+          "ticker": "ESPN:401892829:100:spread:away:1.5",
+          "side": "no",
+          "eventId": "401892829",
+          "event": "Chicago Blackhawks at Winnipeg Jets",
+          "eventTime": "2026-12-01T00:30:00+00:00",
+          "closeTime": "2026-12-01T00:30:00+00:00",
+          "selection": "Chicago Blackhawks +1.5",
+          "market": "spread",
+          "line": 1.5,
+          "player": null,
+          "settlement": {
+            "provider": "ESPN",
+            "sport": "nhl",
+            "eventId": "401892829",
+            "teams": [
+              "28",
+              "4"
+            ],
+            "teamId": "4",
+            "kind": "spread",
+            "line": 1.5,
+            "direction": null,
+            "scope": "full_game",
+            "eventTime": "2026-12-01T00:30:00.000Z"
+          },
+          "referenceOnly": true,
+          "ask": 0.5238095238095238,
+          "referenceAmericanOdds": -110,
+          "marketP": 0.5238095238095238,
+          "modelP": 0.6121168046505326,
+          "rawModelP": 0.6121168046505326,
+          "coverage": 0.7166666666666667,
+          "confidence": null,
+          "forecastType": "experimental",
+          "projectedLine": null,
+          "projectedTotal": 6.27322044801533,
+          "projectedMargin": null,
+          "projectedAway": 2.717622568853368,
+          "projectedHome": 3.5555978791619616,
+          "isAltLine": false,
+          "altReferenceLine": 1.5,
+          "altDistance": 0,
+          "result": null
+        },
+        {
+          "id": "nhl|KXNHLGAME-26DEC01FLANYI-NYI|yes",
+          "ticker": "KXNHLGAME-26DEC01FLANYI-NYI",
+          "side": "yes",
+          "eventId": "401892833",
+          "event": "Panthers vs Islanders",
+          "eventTime": "2026-12-02T00:00Z",
+          "closeTime": "2026-12-04T00:00:00Z",
+          "selection": "Islanders ML",
+          "market": "moneyline",
+          "line": null,
+          "player": null,
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.47,
+          "referenceAmericanOdds": null,
+          "marketP": 0.455,
+          "modelP": 0.5373774646885502,
+          "rawModelP": 0.5373774646885502,
+          "coverage": 0.7166666666666667,
+          "confidence": null,
+          "forecastType": "experimental",
+          "projectedLine": null,
+          "projectedTotal": 5.839053327718016,
+          "projectedMargin": null,
+          "projectedAway": 2.805239804856812,
+          "projectedHome": 3.0338135228612044,
           "isAltLine": false,
           "altReferenceLine": null,
           "altDistance": null,
