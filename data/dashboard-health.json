@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-11-28T23:52:24.024Z",
+  "updated_at": "2026-11-29T00:01:37.253Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-11-28T23:51:31.687388+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -16,7 +16,7 @@
     },
     "nba": {
       "snapshotAt": "2026-11-28T23:51:40.125220+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 2540,
       "quotedMarkets": 2540,
       "expiredQuotes": 0,
@@ -177,15 +177,15 @@
     },
     "ncaaf": {
       "snapshotAt": "2026-11-28T23:51:41.459263+00:00",
-      "ageMinutes": 1,
-      "markets": 1690,
-      "quotedMarkets": 1690,
+      "ageMinutes": 10,
+      "markets": 1500,
+      "quotedMarkets": 1500,
       "expiredQuotes": 0,
       "playerMarkets": 0,
       "families": {
-        "moneyline": 56,
-        "spread": 986,
-        "total": 648
+        "moneyline": 52,
+        "spread": 876,
+        "total": 572
       },
       "futureEvents": [
         {
@@ -195,14 +195,6 @@
         {
           "id": "401858315",
           "time": "2026-11-29T00:30Z"
-        },
-        {
-          "id": "401858538",
-          "time": "2026-11-29T00:00Z"
-        },
-        {
-          "id": "401856765",
-          "time": "2026-11-29T00:00Z"
         },
         {
           "id": "401856757",
@@ -293,7 +285,7 @@
     },
     "nfl": {
       "snapshotAt": "2026-11-28T23:51:34.700923+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 5918,
       "quotedMarkets": 5918,
       "expiredQuotes": 0,
@@ -427,20 +419,16 @@
       }
     },
     "nhl": {
-      "snapshotAt": "2026-11-28T23:51:35.935445+00:00",
-      "ageMinutes": 1,
-      "markets": 3474,
-      "quotedMarkets": 3474,
+      "snapshotAt": "2026-11-29T00:01:35.279174+00:00",
+      "ageMinutes": 0,
+      "markets": 430,
+      "quotedMarkets": 430,
       "expiredQuotes": 0,
-      "playerMarkets": 2888,
+      "playerMarkets": 0,
       "families": {
-        "moneyline": 104,
-        "spread": 154,
-        "total": 328,
-        "goals": 1066,
-        "assists": 770,
-        "points": 1010,
-        "saves": 42
+        "moneyline": 92,
+        "spread": 106,
+        "total": 232
       },
       "futureEvents": [
         {
@@ -626,39 +614,9 @@
         {
           "id": "401892818",
           "time": "2026-11-29T00:30Z"
-        },
-        {
-          "id": "401892815",
-          "time": "2026-11-29T00:00Z"
-        },
-        {
-          "id": "401892812",
-          "time": "2026-11-29T00:00Z"
-        },
-        {
-          "id": "401892813",
-          "time": "2026-11-29T00:00Z"
-        },
-        {
-          "id": "401892816",
-          "time": "2026-11-29T00:00Z"
-        },
-        {
-          "id": "401892817",
-          "time": "2026-11-29T00:00Z"
-        },
-        {
-          "id": "401892814",
-          "time": "2026-11-29T00:00Z"
         }
       ],
       "playerCounts": {
-        "401892812": 248,
-        "401892813": 238,
-        "401892814": 320,
-        "401892815": 282,
-        "401892816": 248,
-        "401892817": 292,
         "401892818": 306,
         "401892819": 210,
         "401892820": 256,
@@ -668,7 +626,7 @@
     },
     "ufc": {
       "snapshotAt": "2026-11-28T23:51:30.958580+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -679,6 +637,15 @@
     }
   },
   "alerts": [
+    {
+      "id": "nhl:props-missing",
+      "sport": "nhl",
+      "code": "props-missing",
+      "severity": "warning",
+      "message": "Player props disappeared for games that still have team markets.",
+      "firstSeen": "2026-11-29T00:01:37.253Z",
+      "changedAt": "2026-11-29T00:01:37.253Z"
+    },
     {
       "id": "mlb:settlement-backlog",
       "sport": "mlb",
@@ -751,7 +718,7 @@
     },
     "nhl": {
       "ok": true,
-      "at": "2026-11-28T23:51:44.135956+00:00"
+      "at": "2026-11-29T00:01:37.230094+00:00"
     },
     "ufc": {
       "ok": true,
