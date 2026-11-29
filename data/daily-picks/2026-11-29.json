@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "America/Los_Angeles",
   "day": "2026-11-29",
-  "updated_at": "2026-11-29T10:56:06.857Z",
+  "updated_at": "2026-11-29T12:33:03.134Z",
   "sports": {
     "mlb": {
       "captured": 0,
@@ -26,22 +26,13 @@
           "reason": "No qualifying build"
         }
       ],
-      "snapshotAt": "2026-11-29T10:38:52.958897+00:00"
+      "snapshotAt": "2026-11-29T12:32:09.309871+00:00"
     },
     "nba": {
-      "captured": 2,
+      "captured": 0,
       "passes": [
         {
-          "mode": "multi",
-          "profile": "safe",
-          "requestedLegs": 2,
-          "reason": "No qualifying build"
-        },
-        {
-          "mode": "multi",
-          "profile": "safe",
-          "requestedLegs": 2,
-          "reason": "No qualifying build"
+          "reason": "Feed stale or timestamp invalid"
         }
       ],
       "snapshotAt": "2026-11-29T10:38:38.384938+00:00"
@@ -49,10 +40,10 @@
     "ncaaf": {
       "captured": 3,
       "passes": [],
-      "snapshotAt": "2026-11-29T10:38:31.952724+00:00"
+      "snapshotAt": "2026-11-29T12:31:46.395195+00:00"
     },
     "nfl": {
-      "captured": 5,
+      "captured": 4,
       "passes": [
         {
           "mode": "multi",
@@ -63,6 +54,12 @@
         {
           "mode": "sgp",
           "profile": "safe",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "multi",
+          "profile": "balanced",
           "requestedLegs": 2,
           "reason": "No qualifying build"
         },
@@ -97,12 +94,12 @@
           "reason": "No qualifying build"
         }
       ],
-      "snapshotAt": "2026-11-29T10:38:52.388940+00:00"
+      "snapshotAt": "2026-11-29T12:32:08.746245+00:00"
     },
     "nhl": {
       "captured": 3,
       "passes": [],
-      "snapshotAt": "2026-11-29T10:38:53.391726+00:00"
+      "snapshotAt": "2026-11-29T12:32:09.661165+00:00"
     },
     "ufc": {
       "captured": 0,
@@ -126,7 +123,7 @@
           "reason": "No qualifying build"
         }
       ],
-      "snapshotAt": "2026-11-29T10:38:53.802874+00:00"
+      "snapshotAt": "2026-11-29T12:32:10.154238+00:00"
     }
   },
   "records": [
@@ -1387,6 +1384,238 @@
           "isAltLine": false,
           "altReferenceLine": 1.5,
           "altDistance": 0,
+          "result": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "id": "2026-11-29|nfl|multi|Lotto|2||learning-20261019|27fb8455f2b4876a",
+      "day": "2026-11-29",
+      "sport": "nfl",
+      "mode": "multi",
+      "profile": "Lotto",
+      "requestedLegs": 2,
+      "actualLegs": 2,
+      "filters": {
+        "lines": "standard",
+        "date": "all",
+        "card": null,
+        "gameId": null
+      },
+      "capturedAt": "2026-11-29T12:33:03.134Z",
+      "snapshotAt": "2026-11-29T12:32:08.746245+00:00",
+      "sourceVersion": "81b60ba0450ca89593ee83a35ed8b6e9d344115d",
+      "priceEstimate": 363,
+      "priceNote": "Combined exchange reference asks; excludes fees.",
+      "risk": {
+        "modelP": 0.4006998941546978,
+        "conservativeP": 0.33113629057274746,
+        "profile": "Conservative",
+        "method": "Product of leg estimates; assumes independence",
+        "scenario": null,
+        "bounds": {
+          "lower": 0.26604011431395636,
+          "upper": 0.6292123533441573,
+          "method": "Dependence bounds; joint model unvalidated"
+        },
+        "version": "learning-20261019"
+      },
+      "legs": [
+        {
+          "id": "nfl|KXNFLREC-26NOV29NOCIN-CINCBROWN30-5|yes",
+          "ticker": "KXNFLREC-26NOV29NOCIN-CINCBROWN30-5",
+          "side": "yes",
+          "eventId": "kalshi-cincinnati-bengals-new-orleans-saints",
+          "event": "New Orleans Saints @ Cincinnati Bengals",
+          "eventTime": "2026-11-29T18:00:00Z",
+          "closeTime": "2026-11-29T18:00:00Z",
+          "selection": "Chase Brown Over 4.5 receptions",
+          "market": "player_receptions",
+          "line": 4.5,
+          "player": "Chase Brown",
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.46,
+          "referenceAmericanOdds": 117,
+          "marketP": 0.455,
+          "modelP": 0.6292123533441573,
+          "rawModelP": 0.6292123533441573,
+          "coverage": 0.55,
+          "confidence": 56,
+          "forecastType": "market_supported",
+          "projectedLine": 6.16,
+          "projectedTotal": null,
+          "projectedMargin": null,
+          "projectedAway": null,
+          "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        },
+        {
+          "id": "nfl|KXNFLRECYDS-26NOV30CARTB-CARJCOKER18-40|no",
+          "ticker": "KXNFLRECYDS-26NOV30CARTB-CARJCOKER18-40",
+          "side": "no",
+          "eventId": "kalshi-carolina-panthers-tampa-bay-buccaneers",
+          "event": "Carolina Panthers @ Tampa Bay Buccaneers",
+          "eventTime": "2026-12-01T01:15:00Z",
+          "closeTime": "2026-12-01T01:15:00Z",
+          "selection": "Jalen Coker Under 39.5 receiving yards",
+          "market": "player_reception_yds",
+          "line": 39.5,
+          "player": "Jalen Coker",
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.47,
+          "referenceAmericanOdds": 113,
+          "marketP": 0.45999999999999996,
+          "modelP": 0.6368277609697992,
+          "rawModelP": 0.6368277609697992,
+          "coverage": 0.55,
+          "confidence": 47,
+          "forecastType": "market_supported",
+          "projectedLine": 24.96,
+          "projectedTotal": null,
+          "projectedMargin": null,
+          "projectedAway": null,
+          "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "id": "2026-11-29|nfl|multi|Lotto|3||learning-20261019|e1fbfe097ff40cd3",
+      "day": "2026-11-29",
+      "sport": "nfl",
+      "mode": "multi",
+      "profile": "Lotto",
+      "requestedLegs": 3,
+      "actualLegs": 3,
+      "filters": {
+        "lines": "standard",
+        "date": "all",
+        "card": null,
+        "gameId": null
+      },
+      "capturedAt": "2026-11-29T12:33:03.134Z",
+      "snapshotAt": "2026-11-29T12:32:08.746245+00:00",
+      "sourceVersion": "81b60ba0450ca89593ee83a35ed8b6e9d344115d",
+      "priceEstimate": 807,
+      "priceNote": "Combined exchange reference asks; excludes fees.",
+      "risk": {
+        "modelP": 0.27445953882537505,
+        "conservativeP": 0.2071231287766429,
+        "profile": "Balanced",
+        "method": "Product of leg estimates; assumes independence",
+        "scenario": null,
+        "bounds": {
+          "lower": 0,
+          "upper": 0.6292123533441573,
+          "method": "Dependence bounds; joint model unvalidated"
+        },
+        "version": "learning-20261019"
+      },
+      "legs": [
+        {
+          "id": "nfl|KXNFLREC-26NOV29NOCIN-CINCBROWN30-5|yes",
+          "ticker": "KXNFLREC-26NOV29NOCIN-CINCBROWN30-5",
+          "side": "yes",
+          "eventId": "kalshi-cincinnati-bengals-new-orleans-saints",
+          "event": "New Orleans Saints @ Cincinnati Bengals",
+          "eventTime": "2026-11-29T18:00:00Z",
+          "closeTime": "2026-11-29T18:00:00Z",
+          "selection": "Chase Brown Over 4.5 receptions",
+          "market": "player_receptions",
+          "line": 4.5,
+          "player": "Chase Brown",
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.46,
+          "referenceAmericanOdds": 117,
+          "marketP": 0.455,
+          "modelP": 0.6292123533441573,
+          "rawModelP": 0.6292123533441573,
+          "coverage": 0.55,
+          "confidence": 56,
+          "forecastType": "market_supported",
+          "projectedLine": 6.16,
+          "projectedTotal": null,
+          "projectedMargin": null,
+          "projectedAway": null,
+          "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        },
+        {
+          "id": "nfl|KXNFLRECYDS-26NOV30CARTB-CARJCOKER18-40|no",
+          "ticker": "KXNFLRECYDS-26NOV30CARTB-CARJCOKER18-40",
+          "side": "no",
+          "eventId": "kalshi-carolina-panthers-tampa-bay-buccaneers",
+          "event": "Carolina Panthers @ Tampa Bay Buccaneers",
+          "eventTime": "2026-12-01T01:15:00Z",
+          "closeTime": "2026-12-01T01:15:00Z",
+          "selection": "Jalen Coker Under 39.5 receiving yards",
+          "market": "player_reception_yds",
+          "line": 39.5,
+          "player": "Jalen Coker",
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.47,
+          "referenceAmericanOdds": 113,
+          "marketP": 0.45999999999999996,
+          "modelP": 0.6368277609697992,
+          "rawModelP": 0.6368277609697992,
+          "coverage": 0.55,
+          "confidence": 47,
+          "forecastType": "market_supported",
+          "projectedLine": 24.96,
+          "projectedTotal": null,
+          "projectedMargin": null,
+          "projectedAway": null,
+          "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        },
+        {
+          "id": "nfl|KXNFLRECYDS-26NOV29NELAC-NEDDOUGLAS3-25|yes",
+          "ticker": "KXNFLRECYDS-26NOV29NELAC-NEDDOUGLAS3-25",
+          "side": "yes",
+          "eventId": "kalshi-los-angeles-chargers-new-england-patriots",
+          "event": "New England Patriots @ Los Angeles Chargers",
+          "eventTime": "2026-11-29T21:05:00Z",
+          "closeTime": "2026-11-29T21:05:00Z",
+          "selection": "DeMario Douglas Over 24.5 receiving yards",
+          "market": "player_reception_yds",
+          "line": 24.5,
+          "player": "DeMario Douglas",
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.51,
+          "referenceAmericanOdds": -104,
+          "marketP": 0.505,
+          "modelP": 0.6849503651713338,
+          "rawModelP": 0.6849503651713338,
+          "coverage": 0.55,
+          "confidence": 48,
+          "forecastType": "market_supported",
+          "projectedLine": 60.786666666666676,
+          "projectedTotal": null,
+          "projectedMargin": null,
+          "projectedAway": null,
+          "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
           "result": null
         }
       ],
