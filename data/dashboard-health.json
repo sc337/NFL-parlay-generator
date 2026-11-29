@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-11-29T22:11:15.343Z",
+  "updated_at": "2026-11-29T22:20:48.275Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-11-29T22:10:41.093183+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -16,7 +16,7 @@
     },
     "nba": {
       "snapshotAt": "2026-11-29T22:10:53.194365+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 4136,
       "quotedMarkets": 4136,
       "expiredQuotes": 0,
@@ -196,7 +196,7 @@
     },
     "ncaaf": {
       "snapshotAt": "2026-11-29T22:10:42.690802+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 1233,
       "quotedMarkets": 1233,
       "expiredQuotes": 0,
@@ -292,7 +292,7 @@
     },
     "nfl": {
       "snapshotAt": "2026-11-29T22:10:44.651415+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 1159,
       "quotedMarkets": 1159,
       "expiredQuotes": 0,
@@ -381,16 +381,16 @@
       }
     },
     "nhl": {
-      "snapshotAt": "2026-11-29T22:10:47.016289+00:00",
+      "snapshotAt": "2026-11-29T22:20:46.767218+00:00",
       "ageMinutes": 0,
-      "markets": 496,
-      "quotedMarkets": 496,
-      "expiredQuotes": 0,
+      "markets": 520,
+      "quotedMarkets": 520,
+      "expiredQuotes": 484,
       "playerMarkets": 0,
       "families": {
-        "moneyline": 94,
+        "moneyline": 106,
         "spread": 132,
-        "total": 270
+        "total": 282
       },
       "futureEvents": [
         {
@@ -586,7 +586,7 @@
     },
     "ufc": {
       "snapshotAt": "2026-11-29T22:10:40.562122+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 48,
       "quotedMarkets": 48,
       "expiredQuotes": 0,
@@ -701,6 +701,15 @@
   },
   "alerts": [
     {
+      "id": "nhl:native-quotes-stale",
+      "sport": "nhl",
+      "code": "native-quotes-stale",
+      "severity": "warning",
+      "message": "484 individual quotes expired; aggregate refresh time is not price freshness.",
+      "firstSeen": "2026-11-29T22:20:48.275Z",
+      "changedAt": "2026-11-29T22:20:48.275Z"
+    },
+    {
       "id": "mlb:settlement-backlog",
       "sport": "mlb",
       "code": "settlement-backlog",
@@ -772,7 +781,7 @@
     },
     "nhl": {
       "ok": true,
-      "at": "2026-11-29T22:10:49.691665+00:00"
+      "at": "2026-11-29T22:20:48.257590+00:00"
     },
     "ufc": {
       "ok": true,
