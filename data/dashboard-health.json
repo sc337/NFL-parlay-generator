@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-11-29T02:32:00.597Z",
+  "updated_at": "2026-11-29T02:32:04.971Z",
   "status": "warning",
   "sports": {
     "mlb": {
-      "snapshotAt": "2026-11-29T02:21:31.890837+00:00",
-      "ageMinutes": 10,
+      "snapshotAt": "2026-11-29T02:31:31.587915+00:00",
+      "ageMinutes": 1,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -191,15 +191,15 @@
       "playerCounts": {}
     },
     "ncaaf": {
-      "snapshotAt": "2026-11-29T02:21:35.995937+00:00",
-      "ageMinutes": 10,
-      "markets": 879,
-      "quotedMarkets": 879,
+      "snapshotAt": "2026-11-29T02:31:35.544383+00:00",
+      "ageMinutes": 0,
+      "markets": 846,
+      "quotedMarkets": 846,
       "expiredQuotes": 0,
       "playerMarkets": 0,
       "families": {
-        "spread": 496,
-        "total": 342,
+        "spread": 481,
+        "total": 324,
         "moneyline": 41
       },
       "futureEvents": [
@@ -284,7 +284,7 @@
     },
     "nfl": {
       "snapshotAt": "2026-11-29T02:31:34.170036+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 1,
       "markets": 5926,
       "quotedMarkets": 5926,
       "expiredQuotes": 0,
@@ -419,7 +419,7 @@
     },
     "nhl": {
       "snapshotAt": "2026-11-29T02:31:34.894006+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 1,
       "markets": 490,
       "quotedMarkets": 490,
       "expiredQuotes": 0,
@@ -624,8 +624,8 @@
       }
     },
     "ufc": {
-      "snapshotAt": "2026-11-29T02:21:30.864564+00:00",
-      "ageMinutes": 10,
+      "snapshotAt": "2026-11-29T02:31:30.860531+00:00",
+      "ageMinutes": 1,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -636,15 +636,6 @@
     }
   },
   "alerts": [
-    {
-      "id": "ncaaf:starts-missing",
-      "sport": "ncaaf",
-      "code": "starts-missing",
-      "severity": "warning",
-      "message": "188 upcoming markets lack verified start times.",
-      "firstSeen": "2026-11-29T02:31:37.083Z",
-      "changedAt": "2026-11-29T02:31:37.083Z"
-    },
     {
       "id": "nhl:props-missing",
       "sport": "nhl",
@@ -709,7 +700,12 @@
       "changedAt": "2026-11-19T22:14:53.773Z"
     }
   ],
-  "resolved": [],
+  "resolved": [
+    {
+      "id": "ncaaf:starts-missing",
+      "resolvedAt": "2026-11-29T02:32:04.971Z"
+    }
+  ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/46198701938",
   "refreshResults": {
     "nhl": {
@@ -723,6 +719,18 @@
     "nfl": {
       "ok": true,
       "at": "2026-11-29T02:32:00.577011+00:00"
+    },
+    "mlb": {
+      "ok": true,
+      "at": "2026-11-29T02:32:04.947350+00:00"
+    },
+    "ncaaf": {
+      "ok": true,
+      "at": "2026-11-29T02:32:04.947350+00:00"
+    },
+    "ufc": {
+      "ok": true,
+      "at": "2026-11-29T02:32:04.947350+00:00"
     }
   }
 }
