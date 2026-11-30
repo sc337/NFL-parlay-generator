@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-11-30T08:22:15.458Z",
+  "updated_at": "2026-11-30T08:32:01.154Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-11-30T08:21:53.695091+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -16,7 +16,7 @@
     },
     "nba": {
       "snapshotAt": "2026-11-30T08:22:02.381601+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 2514,
       "quotedMarkets": 2514,
       "expiredQuotes": 0,
@@ -185,7 +185,7 @@
     },
     "ncaaf": {
       "snapshotAt": "2026-11-30T08:21:55.193787+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 1298,
       "quotedMarkets": 1298,
       "expiredQuotes": 0,
@@ -281,7 +281,7 @@
     },
     "nfl": {
       "snapshotAt": "2026-11-30T08:21:53.191318+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 2073,
       "quotedMarkets": 2073,
       "expiredQuotes": 0,
@@ -366,7 +366,7 @@
       }
     },
     "nhl": {
-      "snapshotAt": "2026-11-30T08:21:59.294343+00:00",
+      "snapshotAt": "2026-11-30T08:31:59.093905+00:00",
       "ageMinutes": 0,
       "markets": 774,
       "quotedMarkets": 774,
@@ -596,7 +596,7 @@
     },
     "ufc": {
       "snapshotAt": "2026-11-30T08:21:52.971071+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 48,
       "quotedMarkets": 48,
       "expiredQuotes": 0,
@@ -715,6 +715,15 @@
   },
   "alerts": [
     {
+      "id": "pipeline:evaluation-stale",
+      "sport": null,
+      "code": "evaluation-stale",
+      "severity": "warning",
+      "message": "Performance recording/settlement report is stale; betting edge remains unverified.",
+      "firstSeen": "2026-11-30T08:32:01.154Z",
+      "changedAt": "2026-11-30T08:32:01.154Z"
+    },
+    {
       "id": "mlb:settlement-backlog",
       "sport": "mlb",
       "code": "settlement-backlog",
@@ -786,7 +795,7 @@
     },
     "nhl": {
       "ok": true,
-      "at": "2026-11-30T08:22:00.880638+00:00"
+      "at": "2026-11-30T08:32:01.129852+00:00"
     },
     "ufc": {
       "ok": true,
