@@ -83,7 +83,7 @@ function featured(node){
  const host=node.closest('#pickOfDay'),details=host?.querySelector('.card-explanation'),copy=node.querySelector('.pick-copy'),meta=node.querySelector('.pick-meta'),media=node.querySelector('.compact-pick-media');
  if(!host||!copy||!meta||!media)return;
  node.dataset.featuredLayout='1';host.classList.add('featured-straight');
- const heading=host.querySelector('#pickOfDayTitle');if(heading){heading.textContent='Featured straight';if(window.STUDY_POLICY){const badge=document.createElement('span');badge.className='featured-paper-badge';badge.textContent='Paper only';heading.append(badge)}}
+ const heading=host.querySelector('#pickOfDayTitle');if(heading){heading.textContent='ML of the Day';if(window.STUDY_POLICY){const badge=document.createElement('span');badge.className='featured-paper-badge';badge.textContent='Paper only';heading.append(badge)}}
  const estimate=copy.querySelector('.pick-estimate');if(estimate&&details&&document.body?.dataset?.sport!=='nfl')details.append(estimate);
  node.append(meta);
  const foot=host.querySelector('.pick-foot');if(foot){foot.dataset.fullStatus=foot.textContent;foot.textContent=featuredStatus(foot.textContent);foot.hidden=!foot.textContent}

@@ -998,7 +998,7 @@ function reasonFor(leg,isSgp){
 
 function renderNflStraight(){
   const choices=(state.games||[]).filter(g=>g.game_status==='pre'&&(window.SLATE_UI?window.SLATE_UI.matches('nfl',{},g.commence_time):window.PICK_OF_DAY?.today?.(g.commence_time)))
-    .flatMap(g=>(g.markets||[]).filter(m=>m.type!=='td'&&(window.NFL_ALT_LINES?.selected?.(m,state.selectedMarkets)??state.selectedMarkets.has(m.type))&&(!window.NFL_ALT_LINES||window.NFL_ALT_LINES.matches(m,state.lineMode))&&(!m.player||m._rosterVerified)&&Number.isFinite(Number(m.price))&&m.price!==0)
+    .flatMap(g=>(g.markets||[]).filter(m=>m.type==='h2h'&&(window.NFL_ALT_LINES?.selected?.(m,state.selectedMarkets)??state.selectedMarkets.has(m.type))&&(!window.NFL_ALT_LINES||window.NFL_ALT_LINES.matches(m,state.lineMode))&&(!m.player||m._rosterVerified)&&Number.isFinite(Number(m.price))&&m.price!==0)
       .map(m=>({g,m,x:window.NFL_MODEL_V3?.evaluate?.(g,m)})))
 ;
   const chosen=window.PICK_QUALITY?.bestStraight?.('nfl',choices.map(row=>({market:row.m,forecast:row.x,game:row.g})));

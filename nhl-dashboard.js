@@ -42,7 +42,7 @@ function ranked(rows){return rows.sort((a,b)=>score(b)-score(a)||(+b.volume||0)-
 function altQualified(m,f){if(m.isAltLine&&!G.fresh({updated_at:snapshotAt},(window.NHL_ALT_LINES?.policy?.maxQuoteAgeMinutes||30)/60))return false;return window.NHL_ALT_LINES?.qualifies?.(m,f)??!m.isAltLine}
 function emptyReason(games){
  if(lineMode==='alt'&&!G.fresh({updated_at:snapshotAt},(window.NHL_ALT_LINES?.policy?.maxQuoteAgeMinutes||30)/60))return 'ALT prices expired · Waiting for fresh NHL quotes. Refresh reloads the latest published prices.';
- if(games.length)return 'Only '+games.length+' of '+legs+' games qualify · '+(games.length===1?'Not enough distinct games for a parlay. The featured straight is evaluated separately.':'Try fewer legs.');
+ if(games.length)return 'Only '+games.length+' of '+legs+' games qualify · '+(games.length===1?'Not enough distinct games for a parlay. The ML of the Day is evaluated separately.':'Try fewer legs.');
  const available=markets.some(m=>enabled(m)&&m.game_status==='pre'&&G.pregame(m));
  return lineMode==='alt'?(available?'No ALT lines meet quality checks for these markets and date · Pass.':'No ALT lines available for these markets and date · Pass.'):'No qualifying NHL picks in selected markets · Pass.';
 }
@@ -60,8 +60,8 @@ function renderFresh(){if(window.__ACTIVE_SPORT&&window.__ACTIVE_SPORT!=='nhl')r
  if(lastLoaded&&!fresh()){$('#dataStatus').textContent='NHL feed stale';window.PICK_OF_DAY?.show?.('nhl');$('#resultsTitle').textContent='NHL Recommendations';$('#results').innerHTML='<div class="empty">NHL feed stale · Refresh markets.</div>';window.PARLAY_GENERATOR?.syncLabel?.();return}
  window.SPORT_LEGS?.mount?.('nhl',legs,n=>{legs=n;render()});
  if(!selectedMarkets.size){$('#dataStatus').textContent='NHL · No markets selected';window.PICK_OF_DAY?.show?.('nhl');$('#resultsTitle').textContent='NHL Recommendations';$('#results').innerHTML='<div class="empty">Select at least one NHL market.</div>';window.PARLAY_GENERATOR?.syncLabel?.();return}
- const ranked=pool(),featured=markets.filter(m=>enabled(m)&&eligible(m,true)&&altQualified(m,model(m))).filter(m=>!window.PICK_QUALITY||window.PICK_QUALITY.bestStraight||window.PICK_QUALITY.assess('nhl',m,model(m)||{},{featured:true}).pass),onDate=m=>window.SLATE_UI?window.SLATE_UI.matches('nhl',m):selectedDate!=='all'?dateKey(m.game_time)===selectedDate:window.PICK_OF_DAY?.today?.(m.game_time);
- const today=window.PICK_QUALITY?.bestStraight?window.PICK_QUALITY.bestStraight('nhl',featured.filter(onDate).map(m=>({market:m,forecast:model(m)||{}})))?.market:featured.sort((a,b)=>score(b)-score(a)).find(onDate)||featured[0];
+ const ranked=pool(),featured=markets.filter(m=>m.kind==='moneyline'&&enabled(m)&&eligible(m,true)&&altQualified(m,model(m))).filter(m=>!window.PICK_QUALITY||window.PICK_QUALITY.bestStraight||window.PICK_QUALITY.assess('nhl',m,model(m)||{},{featured:true}).pass),onDate=m=>window.SLATE_UI?window.SLATE_UI.matches('nhl',m):selectedDate!=='all'?dateKey(m.game_time)===selectedDate:window.PICK_OF_DAY?.today?.(m.game_time);
+ const today=window.PICK_QUALITY?.bestStraight?window.PICK_QUALITY.bestStraight('nhl',featured.filter(onDate).map(m=>({market:m,forecast:model(m)||{}})))?.market:featured.sort((a,b)=>score(b)-score(a)).find(onDate);
  window.PICK_OF_DAY?.show?.('nhl',today&&{market:today,eventTime:today.game_time,label:today.label,event:today.game_label,media:media(today),note:note(today)+' · '+(window.PICK_QUALITY?.note('nhl',today,model(today)||{})||'')},{date:selectedDate});
  const games=G.unique(ranked,Infinity),covered=ranked.filter(m=>model(m)).length;
  lastStatus='NHL · '+games.length+' qualified games · '+(covered?'Experimental NHL model':'Market only');$('#dataStatus').textContent=lastStatus;
