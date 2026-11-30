@@ -36,3 +36,16 @@
 .intel-research .intel-sources{border-top:1px solid var(--intel-line);padding-top:12px;margin-top:12px;line-height:1.8}.intel-view-empty{font-size:12px;line-height:1.5;padding:12px;border-radius:8px;background:var(--intel-soft)}
 @media(max-width:520px){.intel-research .intel-value{font-size:17px}.intel-research .intel-signals{gap:8px}.intel-research .intel-signal{padding:11px}.intel-tabs button{font-size:11px}.intel-research .intel-status{font-size:10px;margin-bottom:12px}.intel-select{font-weight:600}}
 .intel-takeaway[data-tone="out"]{border-left:3px solid var(--intel-red)}.intel-takeaway[data-tone="out"] .intel-eyebrow{color:var(--intel-red);opacity:1}.intel-takeaway[data-tone="review"]{border-left:3px solid var(--intel-amber)}.intel-takeaway[data-tone="review"] .intel-eyebrow{color:var(--intel-amber);opacity:1}
+
+/* Compact matchup simulation; probabilities are experimental research. */
+.intel-simulation{margin:1rem 0;padding:1rem;border:1px solid var(--border,#334455);border-radius:12px;background:rgba(125,150,175,.06)}
+.intel-research:not([data-intel-view="overview"])>.intel-simulation{display:none}
+.intel-sim-score{display:flex;justify-content:space-between;gap:1rem;margin:.7rem 0;font-size:1.05rem}
+.intel-sim-score b{font-size:1.35rem}
+.intel-sim-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
+.intel-sim-grid>div{display:flex;flex-direction:column;gap:.3rem;padding:.65rem;border-radius:8px;background:rgba(125,150,175,.1)}
+.intel-sim-grid b{font-size:.9rem;line-height:1.4}.intel-sim-grid small,.intel-sim-players small{font-size:.78rem;opacity:.8}
+.intel-simulation .intel-meta{margin:.65rem 0 0;font-size:.78rem}
+.intel-sim-players>div{display:flex;justify-content:space-between;gap:.7rem;padding:.45rem 0;border-bottom:1px solid rgba(125,150,175,.15)}
+.intel-sim-players small{display:block}
+@media(max-width:600px){.intel-sim-grid{grid-template-columns:1fr}.intel-sim-score{flex-wrap:wrap}}
