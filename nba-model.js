@@ -21,6 +21,23 @@ function rosterEvidence(ctx,teams){
  for(const p of players){const rows=(p.games||[]).slice(-5),avg=rows.reduce((sum,r)=>sum+(num(r.minutes)||0),0)/Math.max(1,rows.length);minutes+=avg;retained+=avg*rows.filter(r=>r.team===p.team).length/Math.max(1,rows.length);if(avg>=20&&/out|doubtful|questionable|suspended|inactive/i.test(p.injury_status||''))keyAbsences.push(p.name||p.id)}
  return {continuity:minutes>0?retained/minutes:null,keyAbsences};
 }
+function absenceAdjustment(ctx,code,absences,now,start){
+ const games=form(ctx.teams?.[code]?.games,now,start).filter(r=>num(r.points)!==null&&num(r.allowed)!==null).sort((a,b)=>Date.parse(a.date)-Date.parse(b.date)).slice(-12);
+ if(games.length<8)return null;
+ let delta=0,measured=0;
+ for(const player of Object.values(ctx.players||{}).filter(p=>p.team===code&&absences.includes(p.name||p.id))){
+  const history=form(player.games,now,start).filter(r=>r.team===code&&num(r.minutes)!==null);
+  const played=new Set(history.filter(r=>r.minutes>=12).map(r=>r.date));
+  const withPlayer=games.filter(r=>played.has(r.date)),without=games.filter(r=>!played.has(r.date));
+  // An absence throughout the team sample is already reflected in its rating.
+  if(!withPlayer.length)continue;
+  if(withPlayer.length<3||without.length<3)return null;
+  const margin=rows=>rows.reduce((sum,r)=>sum+r.points-r.allowed,0)/rows.length;
+  const shift=(margin(without)-margin(games))*(Math.min(withPlayer.length,without.length)/(Math.min(withPlayer.length,without.length)+10));
+  delta+=clamp(shift,-4,4);measured++;
+ }
+ return {margin:clamp(delta,-6,6),measured};
+}
 // Reuse team/roster work within an explicit calculation scope. Game identity
 // and context/start freshness are still checked before every cache lookup.
 let batch=null;
@@ -35,7 +52,11 @@ function matchup(m,ctx){
  if((!away||!home)&&!['moneyline','spread','total'].includes(m.kind))return null;
  const neutral={pace:100,off:113,def:113,n:0,recent:0,last:0,ageDays:Infinity};
  const roster=rosterEvidence(ctx,[g.away,g.home]),a=away||neutral,h=home||neutral,pace=(a.pace+h.pace)/2,rest=t=>start-t.last<36*3600000?-1:0;
- const result={g,start,pace,away:pace*(a.off+h.def)/200+rest(a),home:pace*(h.off+a.def)/200+(g.neutral?0:2)+rest(h),roster,thinHistory:Math.min(a.recent,h.recent)<5||roster.keyAbsences.length>0||roster.continuity!==null&&roster.continuity<.8,historyAgeDays:Math.max(a.ageDays,h.ageDays),recentGames:Math.min(a.recent,h.recent),coverage:clamp(.4+.012*Math.min(a.n,h.n),.45,.65)};
+ const injury=roster.keyAbsences.length&&a&&h&&Math.min(a.recent,h.recent)>=5?{
+  away:absenceAdjustment(ctx,g.away,roster.keyAbsences,now,start),home:absenceAdjustment(ctx,g.home,roster.keyAbsences,now,start)}:null;
+ const adjusted=!!injury?.away&&!!injury?.home&&roster.continuity!==null&&roster.continuity>=.8&&
+  !Object.values(ctx.players||{}).some(p=>[g.away,g.home].includes(p.team)&&roster.keyAbsences.includes(p.name||p.id)&&/questionable|doubtful/i.test(p.injury_status||''));
+ const result={g,start,pace,away:pace*(a.off+h.def)/200+rest(a)+(adjusted?injury.away.margin/2-injury.home.margin/2:0),home:pace*(h.off+a.def)/200+(g.neutral?0:2)+rest(h)+(adjusted?injury.home.margin/2-injury.away.margin/2:0),roster,injuryAdjustment:adjusted?injury:null,thinHistory:Math.min(a.recent,h.recent)<5||roster.keyAbsences.length>0&&!adjusted||roster.continuity!==null&&roster.continuity<.8,historyAgeDays:Math.max(a.ageDays,h.ageDays),recentGames:Math.min(a.recent,h.recent),coverage:clamp(.4+.012*Math.min(a.n,h.n),.45,.65)};
  if(cache)cache.set(key,result);return result;
 }
 function marketFallback(m,match){
@@ -89,7 +110,7 @@ function estimate(m,ctx){const match=matchup(m,ctx);if(!match)return null;let ma
  baselines.simpleMean=m.side==='no'?simple:1-simple;baselines.noPace=m.side==='no'?noPace:1-noPace;}
  }else{if(m.kind!=='total'&&!named)return null;const margin=named==='home'?match.home-match.away:match.away-match.home;if(m.kind==='moneyline')modelP=cdf(margin/12);else if(m.kind==='spread'&&line!==null&&line%1===.5)modelP=cdf((margin+(m.side==='no'?line:-line))/12);else if(m.kind==='total'&&line!==null&&line%1===.5){projectedLine=match.home+match.away;modelP=m.side==='no'?cdf((line-projectedLine)/18):1-cdf((line-projectedLine)/18)}else return null;
  if(match.thinHistory){marketBasis=marketFallback(m,match);if(!marketBasis)return null;modelP=marketBasis.marketP*(1-marketBasis.independentWeight)+modelP*marketBasis.independentWeight;}}
- return {marketAnchored:!!marketBasis,marketBasis,historyAgeDays:match.historyAgeDays,recentGames:match.recentGames,rosterEvidence:match.roster,selectionMode:['moneyline','spread','total'].includes(m.kind)?'ideas':undefined,modelP:clamp(modelP,.01,.99),rawModelP:clamp(modelP,.01,.99),marketP:num(m.probability),projectedLine:marketBasis?null:projectedLine,projectedMinutes,usageRate,opportunity,roleChange,sensitivity,baselines,modelVersion:window.MODEL_LEARNING?.VERSION,projectedTotal:marketBasis?null:match.home+match.away,projectedMargin:marketBasis?null:match.home-match.away,pace:match.pace,coverage:match.coverage,roleStability,conditionalOnPlaying,experimental:true,uncertainty:match.thinHistory?.8:.55,betEV:null,method:marketBasis?'Market-informed likelihood; '+marketBasis.reason.toLowerCase()+', value unverified':m.kind==='double_double'||m.kind==='triple_double'?'Recent verified box-score rate for 10+ in two or three of points, rebounds, assists, steals and blocks':PROPS.includes(m.kind)?'Recent same-team per-minute production, projected minutes and paired-stat variance':'Possession-based offense/defense, pace, home court and rest',sources:ctx.sources};
+ return {marketAnchored:!!marketBasis,marketBasis,historyAgeDays:match.historyAgeDays,recentGames:match.recentGames,rosterEvidence:match.roster,injuryAdjustment:match.injuryAdjustment,selectionMode:['moneyline','spread','total'].includes(m.kind)?'ideas':undefined,modelP:clamp(modelP,.01,.99),rawModelP:clamp(modelP,.01,.99),marketP:num(m.probability),projectedLine:marketBasis?null:projectedLine,projectedMinutes,usageRate,opportunity,roleChange,sensitivity,baselines,modelVersion:window.MODEL_LEARNING?.VERSION,projectedTotal:marketBasis?null:match.home+match.away,projectedMargin:marketBasis?null:match.home-match.away,pace:match.pace,coverage:match.coverage,roleStability,conditionalOnPlaying,experimental:true,uncertainty:match.thinHistory?.8:(match.injuryAdjustment?.away.measured||match.injuryAdjustment?.home.measured)?.75:.55,betEV:null,method:marketBasis?'Market-informed likelihood; '+marketBasis.reason.toLowerCase()+', value unverified':m.kind==='double_double'||m.kind==='triple_double'?'Recent verified box-score rate for 10+ in two or three of points, rebounds, assists, steals and blocks':PROPS.includes(m.kind)?'Recent same-team per-minute production, projected minutes and paired-stat variance':match.injuryAdjustment?'Possession-based team ratings with shrunken, capped with/without-player margin adjustment; experimental':'Possession-based offense/defense, pace, home court and rest',sources:ctx.sources};
 }
 window.NBA_MODEL={estimate,matchup,team,PROPS,cdf,withCache};
 })();
