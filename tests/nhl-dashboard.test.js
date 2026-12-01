@@ -106,7 +106,7 @@ test('NHL selected markets filter the parlay, featured pick and prop list',async
  assert.equal(app.daily().market.kind,'moneyline');
  app.window.NHL_DASHBOARD.setMarkets(['total']);
  assert.match(app.nodes.get('#results').innerHTML,/1 of 2 games qualify/);
- assert.equal(app.daily().market.kind,'total');
+ assert.equal(app.daily(),undefined);
  assert.equal(app.window.NHL_DASHBOARD.availableCount(),1);
  app.window.NHL_DASHBOARD.setMarkets([]);
  assert.match(app.nodes.get('#results').innerHTML,/Select at least one NHL market/);
@@ -124,7 +124,7 @@ test('NHL market buttons handle clicks, disabled feeds and sport switching',asyn
  const buttons=['moneyline','total','shots','saves'].map(kind=>({dataset:{nhlMarket:kind},classList:{toggle(){}},setAttribute(k,v){this[k]=v}}));
  const host={style:{},querySelectorAll:()=>buttons,querySelector:()=>note,addEventListener:(type,fn)=>{if(type==='click')click=fn}};app.nodes.set('#nhlMarketFilters',host);app.start();await app.window.NHL_DASHBOARD.load();
  assert.equal(host.hidden,false);assert.equal(buttons[2].disabled,true);assert.match(buttons[2].title,/No current quotes/);
- click({target:{closest:()=>buttons[0]}});assert.equal(buttons[0]['aria-pressed'],'false');assert.equal(app.daily().market.kind,'total');
+ click({target:{closest:()=>buttons[0]}});assert.equal(buttons[0]['aria-pressed'],'false');assert.equal(app.daily(),undefined);
  const before=[...app.window.NHL_DASHBOARD.selectedMarkets()];click({target:{closest:()=>buttons[2]}});assert.deepEqual([...app.window.NHL_DASHBOARD.selectedMarkets()],before);
  app.window.__ACTIVE_SPORT='nfl';app.window.NHL_DASHBOARD.controls();assert.equal(host.hidden,true);assert.equal(host.style.display,'none');
 });
@@ -170,9 +170,9 @@ test('NHL Standard / ALT / Both filter all recommendations and preserve stable g
  app.data.markets=[spread('1',1.5,'Standard 1'),spread('1',2.5,'ALT 1'),spread('2',1.5,'Standard 2'),spread('2',2.5,'ALT 2')];
  app.window.NHL_MODEL={estimate:()=>({modelP:.75,coverage:.5})};
  await app.window.NHL_DASHBOARD.load();app.window.NHL_DASHBOARD.setLineMode('alt');
- const html=app.nodes.get('#results').innerHTML;assert.match(html,/ALT 1|ALT 2/);assert.doesNotMatch(html,/Standard 1|Standard 2/);assert.equal((html.match(/data-alt-line="true"/g)||[]).length,2);assert.equal(app.daily().market.isAltLine,true);
+ const html=app.nodes.get('#results').innerHTML;assert.match(html,/ALT 1|ALT 2/);assert.doesNotMatch(html,/Standard 1|Standard 2/);assert.equal((html.match(/data-alt-line="true"/g)||[]).length,2);assert.equal(app.daily(),undefined);
  app.window.NHL_DASHBOARD.setLegs(2);assert.equal(app.nodes.get('#results').innerHTML,html);
- app.window.NHL_DASHBOARD.setLineMode('standard');assert.doesNotMatch(app.nodes.get('#results').innerHTML,/ALT 1|ALT 2/);assert.equal(app.daily().market.isAltLine,false);
+ app.window.NHL_DASHBOARD.setLineMode('standard');assert.doesNotMatch(app.nodes.get('#results').innerHTML,/ALT 1|ALT 2/);assert.equal(app.daily(),undefined);
  app.window.NHL_DASHBOARD.setLineMode('both');assert.equal(app.window.NHL_DASHBOARD.availableCount(),2);
 });
 test('NHL date selection filters parlay, props, featured pick and available game count',async()=>{
@@ -203,7 +203,7 @@ test('NHL rejects the distant heavily priced ALT totals in the screenshots',asyn
  const app=runtime(),make=(id,line,ask,p)=>({...app.a,kind:'total',game_id:id,event_ticker:'Game-'+id,selection_id:id+'-'+line,line,label:'Total '+id+' '+line,yes_ask:ask,yes_bid:ask-.02,forecast:{modelP:p,coverage:.5}});
  app.data.markets=[make('NYR',5.5,.5,.5),make('NYR',8.5,.85,.852),make('VGK',6.5,.5,.5),make('VGK',4.5,.84,.84),make('NYR',6.5,.57,.606),make('VGK',5.5,.65,.667)];
  app.window.NHL_MODEL={estimate:m=>m.forecast};await app.window.NHL_DASHBOARD.load();app.window.NHL_DASHBOARD.setLineMode('alt');
- assert.equal(app.window.NHL_DASHBOARD.availableCount(),1);assert.equal(app.daily().market.line,6.5);
+ assert.equal(app.window.NHL_DASHBOARD.availableCount(),1);assert.equal(app.daily(),undefined);
  assert.doesNotMatch(app.nodes.get('#results').innerHTML,/Total NYR 8.5|Total VGK 4.5/);
  app.window.NHL_DASHBOARD.setLineMode('standard');assert.equal(app.window.NHL_DASHBOARD.availableCount(),2);
 });
@@ -219,14 +219,14 @@ test('one qualifying future NHL ALT remains a straight pick without filling a pa
  const app=runtime(),base={...app.a,kind:'spread',game_id:'1',line:2.5,forecast:{modelP:.75,coverage:.5}};
  app.data.markets=[base];app.window.NHL_MODEL={estimate:m=>m.forecast};app.window.PICK_OF_DAY.today=()=>false;
  await app.window.NHL_DASHBOARD.load();app.window.NHL_DASHBOARD.setLineMode('alt');
- assert.equal(app.daily().market.game_id,'1');assert.match(app.nodes.get('#results').innerHTML,/Only 1 of 2 games qualify/);
- assert.match(app.nodes.get('#results').innerHTML,/Not enough distinct games for a parlay/);assert.match(app.nodes.get('#results').innerHTML,/featured straight is evaluated separately/);assert.doesNotMatch(app.nodes.get('#results').innerHTML,/Extra Picks|parlay-card/);
+ assert.equal(app.daily(),undefined);assert.match(app.nodes.get('#results').innerHTML,/Only 1 of 2 games qualify/);
+ assert.match(app.nodes.get('#results').innerHTML,/Not enough distinct games for a parlay/);assert.match(app.nodes.get('#results').innerHTML,/ML of the Day is evaluated separately/);assert.doesNotMatch(app.nodes.get('#results').innerHTML,/Extra Picks|parlay-card/);
  app.window.NHL_MODEL.estimate=()=>null;app.advance(30000);app.window.NHL_DASHBOARD.render();
  assert.equal(app.daily(),undefined);assert.match(app.nodes.get('#results').innerHTML,/No ALT lines meet quality checks/);
 });
 test('NHL team-line ranking balances price advantage against raw win chance',async()=>{
  const app=runtime(),make=(id,p,ask)=>({...app.a,kind:'total',line:5.5,game_id:id,game_label:'Away '+id+' vs Home '+id,event_ticker:'Game-'+id,selection_id:id,label:'Pick '+id,yes_ask:ask,yes_bid:ask-.02,forecast:{modelP:p,coverage:.5}});
  app.data.markets=[make('expensive',.85,.84),make('value',.76,.6)];app.window.NHL_MODEL={estimate:m=>m.forecast};await app.window.NHL_DASHBOARD.load();
- assert.equal(app.daily().market.game_id,'value');assert.ok(app.nodes.get('#results').innerHTML.indexOf('Pick value')<app.nodes.get('#results').innerHTML.indexOf('Pick expensive'));
+ assert.equal(app.daily(),undefined);assert.ok(app.nodes.get('#results').innerHTML.indexOf('Pick value')<app.nodes.get('#results').innerHTML.indexOf('Pick expensive'));
 });
 
