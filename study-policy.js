@@ -21,18 +21,24 @@ function decision({checks=[],book,odds,quoteAt,feesPerUnit=0,confirmedLines=fals
 }
 function controls(host,s,entries,{sgp=false}={}){
  if(typeof document==='undefined'||!host?.appendChild)return;
- const detail=document.createElement('details'),summary=document.createElement('summary');summary.textContent='Exact sportsbook price check';detail.className='card-explanation';detail.append(summary);
- const field=(labelText,type,value)=>{const label=document.createElement('label'),input=document.createElement('input');label.textContent=labelText;input.type=type;input.value=value;input.setAttribute('aria-label',labelText);label.append(input);detail.append(label);return input};
- const book=field('Sportsbook','text','Caesars'),odds=field('Exact American odds','number',''),fees=field('Fees per $1 stake (0 if none)','number','0');fees.step='.001';
- const exact=field('Exact selections, lines and offer terms match','checkbox','');
- const button=document.createElement('button'),status=document.createElement('p');button.type='button';button.textContent='Check exact price';status.setAttribute('role','status');status.textContent='Paper study · Exact sportsbook price required';
+ const field=(labelText,type,value)=>{const label=document.createElement('label'),input=document.createElement('input');label.textContent=labelText;input.type=type;input.value=value;input.setAttribute('aria-label',labelText);label.append(input);host.append(label);return input};
+ const book=field('Sportsbook','text','Caesars'),odds=field('Combined American odds','number','');
+ const exact=field('Same selections and lines at this book','checkbox','');
+ const fees=document.createElement('input');fees.type='hidden';fees.value='0';
+ const button=document.createElement('button'),status=document.createElement('p');button.type='button';button.textContent='Check price';status.className='price-check-status';status.setAttribute('role','status');status.textContent='Enter the exact combined offer to check its price.';
  button.addEventListener('click',()=>{
   const Q=window.PICK_QUALITY,checks=entries.map(e=>Q.assess(s,e.market,e.forecast||{},{game:e.game,parlay:entries.length>1})),at=Date.now();
   const result=decision({checks,book:book.value,odds:odds.value,feesPerUnit:fees.value,confirmedLines:exact.checked,sgp,quoteAt:new Date(at).toISOString(),eventTimes:entries.map(e=>e.game?.commence_time||Q.gameFor(s,e.market)?.commence_time||e.market.game_time||e.market.start_time||e.market.kickoff)},at);
-  status.textContent=result.message+(result.breakEven!=null?' · Break-even '+(result.breakEven*100).toFixed(1)+'%':'');status.dataset.checkedAt=String(at);
-  window.setTimeout?.(()=>{if(status.isConnected&&status.dataset.checkedAt===String(at))status.textContent='Price check expired · Recheck the exact sportsbook offer'},QUOTE_TTL);
+  const pct=p=>(p*100).toFixed(1)+'%';
+  status.dataset.tone=result.status==='paper_candidate'?'success':result.status==='pass'?'danger':'warning';
+  status.textContent=result.breakEven==null?result.message:
+   (result.conservativeP!=null?'Buffered hit estimate '+pct(result.conservativeP)+' · ':'')+'Break-even '+pct(result.breakEven)+' · '+(result.status==='paper_candidate'?'Price clears buffer (paper only)':result.status==='pass'?'Price too short':result.message);
+  const heading=host.querySelector('summary');
+  if(heading)heading.textContent=result.status==='paper_candidate'?'Price clears buffer · Paper only':result.status==='pass'?'Price too short':'Risk & details';
+  status.dataset.checkedAt=String(at);
+  window.setTimeout?.(()=>{if(status.isConnected&&status.dataset.checkedAt===String(at)){status.dataset.tone='warning';status.textContent='Price check expired · Recheck the combined offer';if(heading)heading.textContent='Risk & details'}},QUOTE_TTL);
  });
- detail.append(button,status);host.appendChild(detail);
+ host.append(button,status);
 }
 return {ID,MODEL_VERSION,paperOnly:true,QUOTE_TTL,decision,controls};
 });
