@@ -42,8 +42,8 @@ test('MLB dashboard displays a projection only when simulation coverage exists',
  const sandbox=vm.createContext({window,document,fetch,Date,Math,console});
  for(const file of ['market-guards.js','model-core.js','mlb-totals-model.js','mlb-dashboard.js'])vm.runInContext(fs.readFileSync(file,'utf8'),sandbox,{filename:file});
  await window.MLB_DASHBOARD.load();
- assert.equal(daily.market,snapshot.markets[0]);
- assert.match(daily.label,/Game Total Over 8.5/);
+ assert.equal(daily,undefined,'ML of the Day excludes game totals');
+ assert.match(nodes.get('#results').innerHTML,/Game Total Over 8.5/);
  const estimate=window.MLB_DASHBOARD.model(snapshot.markets[0]);
  assert.equal(estimate.trials,20000);
  assert.ok(Number.isFinite(estimate.projectedTotal));
