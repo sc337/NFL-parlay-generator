@@ -10,6 +10,24 @@ test('low-count NBA props retain a discrete zero outcome',()=>{const api=setup()
 test('NBA rejects preseason, stale/future context, started games and thin samples',()=>{const api=setup();for(const change of ['preseason','old','future','started','thin']){const {m,ctx}=fixture();if(change==='preseason')ctx.games.g.season_type=1;if(change==='old')ctx.updated_at=new Date(now-5*3600000).toISOString();if(change==='future')ctx.updated_at=new Date(now+3600000).toISOString();if(change==='started')m.game_status='in';if(change==='thin')ctx.teams.A.games=ctx.teams.A.games.slice(0,4);assert.equal(api.estimate(m,ctx),null,change)}});
 test('NBA props reject uncertain availability and unstable/low minutes',()=>{const api=setup();for(const change of ['questionable','out','unstable','low']){const {m,ctx}=fixture(),p={...m,kind:'points',player_id:'p',player_verified:true,team_code:'A',line:20.5};if(['questionable','out'].includes(change))ctx.players.p.injury_status=change;else ctx.players.p.games.forEach((r,i)=>r.minutes=change==='low'?10:i%2?40:3);assert.equal(api.estimate(p,ctx),null,change)}});
 test('postgame and preseason box scores cannot enter NBA team projections',()=>{const api=setup(),{m,ctx}=fixture();const base=api.estimate(m,ctx).modelP;ctx.teams.A.games.push({date:new Date(now+3600000).toISOString(),season_type:2,points:180,allowed:70,possessions:100},{date:new Date(now-1000).toISOString(),season_type:1,points:180,allowed:70,possessions:100});assert.equal(api.estimate(m,ctx).modelP,base)});
+test('confirmed out player with both played and missed games permits a capped independent ML projection',()=>{
+ const api=setup(),{m,ctx}=fixture(),market={...m,kind:'moneyline',team_code:'A',side:'yes'};
+ ctx.players.p.name='Starter';ctx.players.p.injury_status='Out';
+ ctx.players.p.games=ctx.players.p.games.slice(0,6);
+ const estimate=api.estimate(market,ctx);
+ assert.ok(estimate);assert.equal(estimate.marketAnchored,false);assert.ok(Number.isFinite(estimate.projectedMargin));
+ assert.equal(estimate.injuryAdjustment.away.measured,1);assert.ok(Math.abs(estimate.injuryAdjustment.away.margin)<=4);
+ assert.match(estimate.method,/with\/without-player/);
+ assert.equal(api.estimate({...market,probability:.99,yes_ask:.99},ctx).modelP,estimate.modelP);
+ const other=api.estimate({...market,team_code:'H'},ctx);assert.ok(Math.abs(estimate.modelP+other.modelP-1)<1e-8);
+});
+test('one missed game or uncertain injury status keeps the independent ML projection withheld',()=>{
+ const api=setup(),{m,ctx}=fixture(),market={...m,kind:'moneyline',team_code:'A',side:'yes'};
+ ctx.players.p.name='Starter';ctx.players.p.injury_status='Out';ctx.players.p.games=ctx.players.p.games.slice(0,9);
+ assert.equal(api.estimate(market,ctx),null);
+ ctx.players.p.games=ctx.players.p.games.slice(0,6);ctx.players.p.injury_status='Questionable';
+ assert.equal(api.estimate(market,ctx),null);
+});
 test('PR PA and RA sum paired same-game production with complementary over/under probabilities',()=>{
  const api=setup(),{m,ctx}=fixture();for(const [kind,fields] of [['pr',['points','rebounds']],['pa',['points','assists']],['ra',['rebounds','assists']]]){
   const market={...m,kind,player:'Player',player_id:'p',player_verified:true,team_code:'A',line:20.5},f=api.estimate(market,ctx);
