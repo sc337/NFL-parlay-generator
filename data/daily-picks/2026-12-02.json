@@ -2,16 +2,31 @@
   "schemaVersion": 1,
   "timezone": "America/Los_Angeles",
   "day": "2026-12-02",
-  "updated_at": "2026-12-02T10:43:58.222Z",
+  "updated_at": "2026-12-02T15:14:54.371Z",
   "sports": {
     "mlb": {
       "captured": 0,
       "passes": [
         {
-          "reason": "Feed stale or timestamp invalid"
+          "mode": "multi",
+          "profile": "best",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "multi",
+          "profile": "best",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "multi",
+          "profile": "best",
+          "requestedLegs": 3,
+          "reason": "No qualifying build"
         }
       ],
-      "snapshotAt": "2026-12-02T10:02:04.920985+00:00"
+      "snapshotAt": "2026-12-02T15:13:48.095842+00:00"
     },
     "nba": {
       "captured": 0,
@@ -23,40 +38,85 @@
       "snapshotAt": "2026-12-02T10:02:10.645346+00:00"
     },
     "ncaaf": {
-      "captured": 0,
-      "passes": [
-        {
-          "reason": "Feed stale or timestamp invalid"
-        }
-      ],
-      "snapshotAt": "2026-12-02T10:02:06.954084+00:00"
+      "captured": 3,
+      "passes": [],
+      "snapshotAt": "2026-12-02T15:13:37.285505+00:00"
     },
     "nfl": {
-      "captured": 0,
+      "captured": 2,
       "passes": [
         {
-          "reason": "Feed stale or timestamp invalid"
+          "mode": "multi",
+          "profile": "safe",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "sgp",
+          "profile": "safe",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "multi",
+          "profile": "balanced",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "sgp",
+          "profile": "balanced",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "sgp",
+          "profile": "long",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "multi",
+          "profile": "safe",
+          "requestedLegs": 3,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "sgp",
+          "profile": "safe",
+          "requestedLegs": 3,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "multi",
+          "profile": "balanced",
+          "requestedLegs": 3,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "sgp",
+          "profile": "balanced",
+          "requestedLegs": 3,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "sgp",
+          "profile": "long",
+          "requestedLegs": 3,
+          "reason": "No qualifying build"
         }
       ],
-      "snapshotAt": "2026-12-02T10:02:10.895252+00:00"
+      "snapshotAt": "2026-12-02T15:13:47.741329+00:00"
     },
     "nhl": {
-      "captured": 0,
-      "passes": [
-        {
-          "reason": "Feed stale or timestamp invalid"
-        }
-      ],
-      "snapshotAt": "2026-12-02T10:02:04.611417+00:00"
+      "captured": 3,
+      "passes": [],
+      "snapshotAt": "2026-12-02T15:13:48.286080+00:00"
     },
     "ufc": {
-      "captured": 0,
-      "passes": [
-        {
-          "reason": "Feed stale or timestamp invalid"
-        }
-      ],
-      "snapshotAt": "2026-12-02T10:02:03.876806+00:00"
+      "captured": 3,
+      "passes": [],
+      "snapshotAt": "2026-12-02T15:13:48.552653+00:00"
     }
   },
   "records": [
@@ -1912,6 +1972,238 @@
           "projectedMargin": 4.469057126467817,
           "projectedAway": null,
           "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "id": "2026-12-02|nhl|multi|balanced|2||learning-20261019|45f7ed9c6d05ab5d",
+      "day": "2026-12-02",
+      "sport": "nhl",
+      "mode": "multi",
+      "profile": "balanced",
+      "requestedLegs": 2,
+      "actualLegs": 2,
+      "filters": {
+        "lines": "both",
+        "date": "all",
+        "card": null,
+        "gameId": null
+      },
+      "capturedAt": "2026-12-02T15:14:54.371Z",
+      "snapshotAt": "2026-12-02T15:13:48.286080+00:00",
+      "sourceVersion": "e838df1bbc6ae55a51cb579d5e4b592dee1a029e",
+      "priceEstimate": 288,
+      "priceNote": "Combined exchange reference asks; excludes fees.",
+      "risk": {
+        "modelP": 0.36432224608191166,
+        "conservativeP": 0.2936123408147864,
+        "profile": "Conservative",
+        "method": "Product of leg estimates; assumes independence",
+        "scenario": null,
+        "bounds": {
+          "lower": 0.2104915476273308,
+          "upper": 0.5605221711257005,
+          "method": "Dependence bounds; joint model unvalidated"
+        },
+        "version": "learning-20261019"
+      },
+      "legs": [
+        {
+          "id": "nhl|KXNHLGAME-26DEC02TBMTL-TB|yes",
+          "ticker": "KXNHLGAME-26DEC02TBMTL-TB",
+          "side": "yes",
+          "eventId": "401892840",
+          "event": "Lightning vs Canadiens",
+          "eventTime": "2026-12-03T00:30Z",
+          "closeTime": "2026-12-05T00:30:00Z",
+          "selection": "Lightning ML",
+          "market": "moneyline",
+          "line": null,
+          "player": null,
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.46,
+          "referenceAmericanOdds": null,
+          "marketP": 0.455,
+          "modelP": 0.5605221711257005,
+          "rawModelP": 0.5605221711257005,
+          "coverage": 0.7166666666666667,
+          "confidence": null,
+          "forecastType": "experimental",
+          "projectedLine": null,
+          "projectedTotal": 6.438529015567392,
+          "projectedMargin": null,
+          "projectedAway": 3.413971924226769,
+          "projectedHome": 3.024557091340623,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        },
+        {
+          "id": "nhl|KXNHLGAME-26DEC03MINLA-MIN|yes",
+          "ticker": "KXNHLGAME-26DEC03MINLA-MIN",
+          "side": "yes",
+          "eventId": "401892854",
+          "event": "Wild vs Kings",
+          "eventTime": "2026-12-04T03:00Z",
+          "closeTime": "2026-12-06T03:00:00Z",
+          "selection": "Wild ML",
+          "market": "moneyline",
+          "line": null,
+          "player": null,
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.56,
+          "referenceAmericanOdds": null,
+          "marketP": 0.555,
+          "modelP": 0.6499693765016303,
+          "rawModelP": 0.6499693765016303,
+          "coverage": 0.7083333333333334,
+          "confidence": null,
+          "forecastType": "experimental",
+          "projectedLine": null,
+          "projectedTotal": 6.012398769663833,
+          "projectedMargin": null,
+          "projectedAway": 3.4813613427202044,
+          "projectedHome": 2.5310374269436284,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "id": "2026-12-02|nhl|multi|balanced|3||learning-20261019|564b5a3c9d3a121f",
+      "day": "2026-12-02",
+      "sport": "nhl",
+      "mode": "multi",
+      "profile": "balanced",
+      "requestedLegs": 3,
+      "actualLegs": 3,
+      "filters": {
+        "lines": "both",
+        "date": "all",
+        "card": null,
+        "gameId": null
+      },
+      "capturedAt": "2026-12-02T15:14:54.371Z",
+      "snapshotAt": "2026-12-02T15:13:48.286080+00:00",
+      "sourceVersion": "e838df1bbc6ae55a51cb579d5e4b592dee1a029e",
+      "priceEstimate": 536,
+      "priceNote": "Combined exchange reference asks; excludes fees.",
+      "risk": {
+        "modelP": 0.2503728258544554,
+        "conservativeP": 0.18378048935221264,
+        "profile": "Balanced",
+        "method": "Product of leg estimates; assumes independence",
+        "scenario": null,
+        "bounds": {
+          "lower": 0,
+          "upper": 0.5605221711257005,
+          "method": "Dependence bounds; joint model unvalidated"
+        },
+        "version": "learning-20261019"
+      },
+      "legs": [
+        {
+          "id": "nhl|KXNHLGAME-26DEC02TBMTL-TB|yes",
+          "ticker": "KXNHLGAME-26DEC02TBMTL-TB",
+          "side": "yes",
+          "eventId": "401892840",
+          "event": "Lightning vs Canadiens",
+          "eventTime": "2026-12-03T00:30Z",
+          "closeTime": "2026-12-05T00:30:00Z",
+          "selection": "Lightning ML",
+          "market": "moneyline",
+          "line": null,
+          "player": null,
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.46,
+          "referenceAmericanOdds": null,
+          "marketP": 0.455,
+          "modelP": 0.5605221711257005,
+          "rawModelP": 0.5605221711257005,
+          "coverage": 0.7166666666666667,
+          "confidence": null,
+          "forecastType": "experimental",
+          "projectedLine": null,
+          "projectedTotal": 6.438529015567392,
+          "projectedMargin": null,
+          "projectedAway": 3.413971924226769,
+          "projectedHome": 3.024557091340623,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        },
+        {
+          "id": "nhl|KXNHLGAME-26DEC03MINLA-MIN|yes",
+          "ticker": "KXNHLGAME-26DEC03MINLA-MIN",
+          "side": "yes",
+          "eventId": "401892854",
+          "event": "Wild vs Kings",
+          "eventTime": "2026-12-04T03:00Z",
+          "closeTime": "2026-12-06T03:00:00Z",
+          "selection": "Wild ML",
+          "market": "moneyline",
+          "line": null,
+          "player": null,
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.56,
+          "referenceAmericanOdds": null,
+          "marketP": 0.555,
+          "modelP": 0.6499693765016303,
+          "rawModelP": 0.6499693765016303,
+          "coverage": 0.7083333333333334,
+          "confidence": null,
+          "forecastType": "experimental",
+          "projectedLine": null,
+          "projectedTotal": 6.012398769663833,
+          "projectedMargin": null,
+          "projectedAway": 3.4813613427202044,
+          "projectedHome": 2.5310374269436284,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        },
+        {
+          "id": "nhl|KXNHLGAME-26DEC03COLDET-COL|yes",
+          "ticker": "KXNHLGAME-26DEC03COLDET-COL",
+          "side": "yes",
+          "eventId": "401892845",
+          "event": "Avalanche vs Red Wings",
+          "eventTime": "2026-12-04T00:00Z",
+          "closeTime": "2026-12-06T00:00:00Z",
+          "selection": "Avalanche ML",
+          "market": "moneyline",
+          "line": null,
+          "player": null,
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.61,
+          "referenceAmericanOdds": null,
+          "marketP": 0.605,
+          "modelP": 0.6872290356877173,
+          "rawModelP": 0.6872290356877173,
+          "coverage": 0.725,
+          "confidence": null,
+          "forecastType": "experimental",
+          "projectedLine": null,
+          "projectedTotal": 6.179860583006254,
+          "projectedMargin": null,
+          "projectedAway": 3.699376457379147,
+          "projectedHome": 2.480484125627107,
           "isAltLine": false,
           "altReferenceLine": null,
           "altDistance": null,
