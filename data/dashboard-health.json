@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-02T00:01:03.652Z",
+  "updated_at": "2026-12-02T00:10:00.750Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-12-02T00:00:00.753666+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -16,7 +16,7 @@
     },
     "nba": {
       "snapshotAt": "2026-12-02T00:00:06.864508+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 5019,
       "quotedMarkets": 5019,
       "expiredQuotes": 0,
@@ -188,7 +188,7 @@
     },
     "ncaaf": {
       "snapshotAt": "2026-12-02T00:00:03.730438+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 1462,
       "quotedMarkets": 1462,
       "expiredQuotes": 0,
@@ -284,7 +284,7 @@
     },
     "nfl": {
       "snapshotAt": "2026-12-01T23:59:58.951417+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 2651,
       "quotedMarkets": 2651,
       "expiredQuotes": 0,
@@ -435,20 +435,16 @@
       }
     },
     "nhl": {
-      "snapshotAt": "2026-12-02T00:00:00.448635+00:00",
-      "ageMinutes": 1,
-      "markets": 2266,
-      "quotedMarkets": 2266,
+      "snapshotAt": "2026-12-02T00:09:58.744638+00:00",
+      "ageMinutes": 0,
+      "markets": 650,
+      "quotedMarkets": 650,
       "expiredQuotes": 0,
-      "playerMarkets": 1616,
+      "playerMarkets": 0,
       "families": {
         "moneyline": 94,
         "spread": 172,
-        "total": 384,
-        "goals": 626,
-        "assists": 420,
-        "points": 546,
-        "saves": 24
+        "total": 384
       },
       "futureEvents": [
         {
@@ -651,7 +647,7 @@
     },
     "ufc": {
       "snapshotAt": "2026-12-02T00:00:02.405841+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 48,
       "quotedMarkets": 48,
       "expiredQuotes": 0,
@@ -762,6 +758,15 @@
   },
   "alerts": [
     {
+      "id": "nhl:props-missing",
+      "sport": "nhl",
+      "code": "props-missing",
+      "severity": "warning",
+      "message": "Player props disappeared for games that still have team markets.",
+      "firstSeen": "2026-12-02T00:10:00.750Z",
+      "changedAt": "2026-12-02T00:10:00.750Z"
+    },
+    {
       "id": "mlb:settlement-backlog",
       "sport": "mlb",
       "code": "settlement-backlog",
@@ -833,7 +838,7 @@
     },
     "nhl": {
       "ok": true,
-      "at": "2026-12-02T00:00:08.967138+00:00"
+      "at": "2026-12-02T00:10:00.727656+00:00"
     },
     "ufc": {
       "ok": true,
