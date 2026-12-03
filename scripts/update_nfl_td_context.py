@@ -186,8 +186,8 @@ def main():
         for season in seasons:
             req=Request(URL.format(season=season),headers={'User-Agent':'NFL-parlay-generator/td-context','Accept':'application/gzip'})
             with urlopen(req,timeout=25) as response:
-                compressed=response.read(12_000_001)
-            if len(compressed)>12_000_000:raise ValueError('Play by play archive too large')
+                compressed=response.read(24_000_001)
+            if len(compressed)>24_000_000:raise ValueError('Play by play archive too large')
             with gzip.open(io.BytesIO(compressed),mode='rt',encoding='utf-8') as stream:
                 all_games.update(parse_plays(stream))
         print('Touchdown opportunity attached:',attach(data,all_games,now))
