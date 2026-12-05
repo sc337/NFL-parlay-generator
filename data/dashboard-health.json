@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-05T06:40:04.527Z",
+  "updated_at": "2026-12-05T06:40:16.633Z",
   "status": "warning",
   "sports": {
     "mlb": {
@@ -15,23 +15,24 @@
       "playerCounts": {}
     },
     "nba": {
-      "snapshotAt": "2026-12-05T06:30:12.356508+00:00",
-      "ageMinutes": 10,
-      "markets": 1776,
-      "quotedMarkets": 1776,
-      "expiredQuotes": 1760,
-      "playerMarkets": 920,
+      "snapshotAt": "2026-12-05T06:40:10.847296+00:00",
+      "ageMinutes": 0,
+      "markets": 1814,
+      "quotedMarkets": 1814,
+      "expiredQuotes": 0,
+      "playerMarkets": 926,
       "families": {
         "moneyline": 26,
         "spread": 448,
-        "total": 382,
+        "total": 414,
         "points": 184,
         "rebounds": 200,
         "assists": 138,
         "threes": 232,
         "pra": 124,
         "double_double": 38,
-        "triple_double": 4
+        "triple_double": 4,
+        "blocks": 6
       },
       "futureEvents": [
         {
@@ -89,7 +90,7 @@
       ],
       "playerCounts": {
         "401909452": 472,
-        "401909453": 448
+        "401909453": 454
       }
     },
     "ncaaf": {
@@ -710,15 +711,6 @@
   },
   "alerts": [
     {
-      "id": "nba:native-quotes-stale",
-      "sport": "nba",
-      "code": "native-quotes-stale",
-      "severity": "warning",
-      "message": "1760 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2026-12-05T06:40:04.527Z",
-      "changedAt": "2026-12-05T06:40:04.527Z"
-    },
-    {
       "id": "mlb:settlement-backlog",
       "sport": "mlb",
       "code": "settlement-backlog",
@@ -773,12 +765,21 @@
       "changedAt": "2026-11-19T22:14:53.773Z"
     }
   ],
-  "resolved": [],
+  "resolved": [
+    {
+      "id": "nba:native-quotes-stale",
+      "resolvedAt": "2026-12-05T06:40:16.633Z"
+    }
+  ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/47478930358",
   "refreshResults": {
     "nhl": {
       "ok": true,
       "at": "2026-12-05T06:40:04.510577+00:00"
+    },
+    "nba": {
+      "ok": true,
+      "at": "2026-12-05T06:40:16.614226+00:00"
     }
   }
 }
