@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-05T09:40:06.952Z",
+  "updated_at": "2026-12-05T09:40:12.028Z",
   "status": "warning",
   "sports": {
     "mlb": {
@@ -15,25 +15,25 @@
       "playerCounts": {}
     },
     "nba": {
-      "snapshotAt": "2026-12-05T09:30:04.757613+00:00",
-      "ageMinutes": 10,
-      "markets": 2144,
-      "quotedMarkets": 2144,
-      "expiredQuotes": 2128,
-      "playerMarkets": 1020,
+      "snapshotAt": "2026-12-05T09:40:05.893438+00:00",
+      "ageMinutes": 0,
+      "markets": 2148,
+      "quotedMarkets": 2148,
+      "expiredQuotes": 0,
+      "playerMarkets": 1026,
       "families": {
         "moneyline": 26,
         "spread": 580,
-        "total": 518,
-        "points": 184,
+        "total": 516,
+        "points": 188,
         "rebounds": 200,
-        "assists": 138,
+        "assists": 140,
         "threes": 224,
         "pra": 124,
         "double_double": 38,
         "triple_double": 4,
-        "blocks": 32,
-        "steals": 76
+        "steals": 76,
+        "blocks": 32
       },
       "futureEvents": [
         {
@@ -90,8 +90,8 @@
         }
       ],
       "playerCounts": {
-        "401909452": 560,
-        "401909453": 460
+        "401909452": 562,
+        "401909453": 464
       }
     },
     "ncaaf": {
@@ -717,15 +717,6 @@
   },
   "alerts": [
     {
-      "id": "nba:native-quotes-stale",
-      "sport": "nba",
-      "code": "native-quotes-stale",
-      "severity": "warning",
-      "message": "2128 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2026-12-05T09:40:06.952Z",
-      "changedAt": "2026-12-05T09:40:06.952Z"
-    },
-    {
       "id": "mlb:settlement-backlog",
       "sport": "mlb",
       "code": "settlement-backlog",
@@ -780,7 +771,12 @@
       "changedAt": "2026-11-19T22:14:53.773Z"
     }
   ],
-  "resolved": [],
+  "resolved": [
+    {
+      "id": "nba:native-quotes-stale",
+      "resolvedAt": "2026-12-05T09:40:12.028Z"
+    }
+  ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/47478930358",
   "refreshResults": {
     "mlb": {
@@ -805,7 +801,7 @@
     },
     "nba": {
       "ok": true,
-      "at": "2026-12-05T09:30:10.924052+00:00"
+      "at": "2026-12-05T09:40:12.009063+00:00"
     }
   }
 }
