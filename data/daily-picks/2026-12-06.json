@@ -2,16 +2,31 @@
   "schemaVersion": 1,
   "timezone": "America/Los_Angeles",
   "day": "2026-12-06",
-  "updated_at": "2026-12-06T20:53:30.796Z",
+  "updated_at": "2026-12-06T21:30:12.815Z",
   "sports": {
     "mlb": {
       "captured": 0,
       "passes": [
         {
-          "reason": "Feed stale or timestamp invalid"
+          "mode": "multi",
+          "profile": "best",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "multi",
+          "profile": "best",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "multi",
+          "profile": "best",
+          "requestedLegs": 3,
+          "reason": "No qualifying build"
         }
       ],
-      "snapshotAt": "2026-12-06T19:02:47.223535+00:00"
+      "snapshotAt": "2026-12-06T21:29:18.970434+00:00"
     },
     "nba": {
       "captured": 0,
@@ -26,37 +41,107 @@
       "captured": 0,
       "passes": [
         {
-          "reason": "Feed stale or timestamp invalid"
+          "mode": "multi",
+          "profile": "best",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "multi",
+          "profile": "best",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "multi",
+          "profile": "best",
+          "requestedLegs": 3,
+          "reason": "No qualifying build"
         }
       ],
-      "snapshotAt": "2026-12-06T19:02:46.840416+00:00"
+      "snapshotAt": "2026-12-06T21:28:53.857528+00:00"
     },
     "nfl": {
-      "captured": 0,
+      "captured": 1,
       "passes": [
         {
-          "reason": "Feed stale or timestamp invalid"
+          "mode": "multi",
+          "profile": "safe",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "sgp",
+          "profile": "safe",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "multi",
+          "profile": "balanced",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "sgp",
+          "profile": "balanced",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "sgp",
+          "profile": "long",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "multi",
+          "profile": "safe",
+          "requestedLegs": 3,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "sgp",
+          "profile": "safe",
+          "requestedLegs": 3,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "multi",
+          "profile": "balanced",
+          "requestedLegs": 3,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "sgp",
+          "profile": "balanced",
+          "requestedLegs": 3,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "multi",
+          "profile": "long",
+          "requestedLegs": 3,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "sgp",
+          "profile": "long",
+          "requestedLegs": 3,
+          "reason": "No qualifying build"
         }
       ],
-      "snapshotAt": "2026-12-06T18:56:40.577132+00:00"
+      "snapshotAt": "2026-12-06T21:29:18.393800+00:00"
     },
     "nhl": {
-      "captured": 0,
-      "passes": [
-        {
-          "reason": "Feed stale or timestamp invalid"
-        }
-      ],
-      "snapshotAt": "2026-12-06T19:02:48.577692+00:00"
+      "captured": 3,
+      "passes": [],
+      "snapshotAt": "2026-12-06T21:29:19.443535+00:00"
     },
     "ufc": {
-      "captured": 0,
-      "passes": [
-        {
-          "reason": "Feed stale or timestamp invalid"
-        }
-      ],
-      "snapshotAt": "2026-12-06T19:02:46.725826+00:00"
+      "captured": 3,
+      "passes": [],
+      "snapshotAt": "2026-12-06T21:29:20.050131+00:00"
     }
   },
   "records": [
@@ -6240,6 +6325,106 @@
           "projectedMargin": null,
           "projectedAway": 3.0686358992904426,
           "projectedHome": 4.110753900053243,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "id": "2026-12-06|nfl|multi|Lotto|2||learning-20261019|c007a6908bde2f7d",
+      "day": "2026-12-06",
+      "sport": "nfl",
+      "mode": "multi",
+      "profile": "Lotto",
+      "requestedLegs": 2,
+      "actualLegs": 2,
+      "filters": {
+        "lines": "standard",
+        "date": "all",
+        "card": null,
+        "gameId": null
+      },
+      "capturedAt": "2026-12-06T21:30:12.815Z",
+      "snapshotAt": "2026-12-06T21:29:18.393800+00:00",
+      "sourceVersion": "43f4204092848a992448bd47d7cf7331618f826a",
+      "priceEstimate": 277,
+      "priceNote": "Combined exchange reference asks; excludes fees.",
+      "risk": {
+        "modelP": 0.3884590369632424,
+        "conservativeP": 0.31467959504697995,
+        "profile": "Conservative",
+        "method": "Product of leg estimates; assumes independence",
+        "scenario": null,
+        "bounds": {
+          "lower": 0.24679007301693723,
+          "upper": 0.6106539776767839,
+          "method": "Dependence bounds; joint model unvalidated"
+        },
+        "version": "learning-20261019"
+      },
+      "legs": [
+        {
+          "id": "nfl|KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-60|yes",
+          "ticker": "KXNFLRSHYDS-26DEC07DALSEA-DALJWILLIAMS33-60",
+          "side": "yes",
+          "eventId": "kalshi-dallas-cowboys-seattle-seahawks",
+          "event": "Dallas Cowboys @ Seattle Seahawks",
+          "eventTime": "2026-12-08T01:15:00Z",
+          "closeTime": "2026-12-08T01:15:00Z",
+          "selection": "Javonte Williams Over 59.5 rushing yards",
+          "market": "player_rush_yds",
+          "line": 59.5,
+          "player": "Javonte Williams",
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.5,
+          "referenceAmericanOdds": -100,
+          "marketP": 0.495,
+          "modelP": 0.6361360953401533,
+          "rawModelP": 0.6361360953401533,
+          "coverage": 0.55,
+          "confidence": 56,
+          "forecastType": "market_supported",
+          "projectedLine": 80.64598130841121,
+          "projectedTotal": null,
+          "projectedMargin": null,
+          "projectedAway": null,
+          "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        },
+        {
+          "id": "nfl|KXNFLREC-26DEC06HOUPIT-PITRDOWDLE13-2|yes",
+          "ticker": "KXNFLREC-26DEC06HOUPIT-PITRDOWDLE13-2",
+          "side": "yes",
+          "eventId": "kalshi-houston-texans-pittsburgh-steelers",
+          "event": "Houston Texans @ Pittsburgh Steelers",
+          "eventTime": "2026-12-07T01:20:00Z",
+          "closeTime": "2026-12-07T01:20:00Z",
+          "selection": "Rico Dowdle Over 1.5 receptions",
+          "market": "player_receptions",
+          "line": 1.5,
+          "player": "Rico Dowdle",
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.53,
+          "referenceAmericanOdds": -113,
+          "marketP": 0.525,
+          "modelP": 0.6106539776767839,
+          "rawModelP": 0.6106539776767839,
+          "coverage": 0.55,
+          "confidence": 47,
+          "forecastType": "market_supported",
+          "projectedLine": 2.6742857142857144,
+          "projectedTotal": null,
+          "projectedMargin": null,
+          "projectedAway": null,
+          "projectedHome": null,
           "isAltLine": false,
           "altReferenceLine": null,
           "altDistance": null,
