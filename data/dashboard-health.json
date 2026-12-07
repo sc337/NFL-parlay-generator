@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-07T09:43:26.651Z",
+  "updated_at": "2026-12-07T11:37:44.838Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-12-07T09:42:04.660385+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 116,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -16,10 +16,10 @@
     },
     "nba": {
       "snapshotAt": "2026-12-07T09:41:38.444824+00:00",
-      "ageMinutes": 2,
+      "ageMinutes": 116,
       "markets": 3520,
       "quotedMarkets": 3520,
-      "expiredQuotes": 0,
+      "expiredQuotes": 3520,
       "playerMarkets": 2724,
       "families": {
         "moneyline": 48,
@@ -143,10 +143,10 @@
     },
     "ncaaf": {
       "snapshotAt": "2026-12-07T09:41:47.446305+00:00",
-      "ageMinutes": 2,
+      "ageMinutes": 116,
       "markets": 180,
       "quotedMarkets": 180,
-      "expiredQuotes": 0,
+      "expiredQuotes": 180,
       "playerMarkets": 0,
       "families": {
         "moneyline": 90,
@@ -223,10 +223,10 @@
     },
     "nfl": {
       "snapshotAt": "2026-12-07T09:42:04.147240+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 116,
       "markets": 2148,
       "quotedMarkets": 2148,
-      "expiredQuotes": 0,
+      "expiredQuotes": 2148,
       "playerMarkets": 774,
       "families": {
         "h2h": 32,
@@ -313,10 +313,10 @@
     },
     "nhl": {
       "snapshotAt": "2026-12-07T09:42:04.970452+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 116,
       "markets": 808,
       "quotedMarkets": 808,
-      "expiredQuotes": 0,
+      "expiredQuotes": 808,
       "playerMarkets": 264,
       "families": {
         "moneyline": 98,
@@ -530,10 +530,10 @@
     },
     "ufc": {
       "snapshotAt": "2026-12-07T09:42:05.515497+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 116,
       "markets": 22,
       "quotedMarkets": 22,
-      "expiredQuotes": 0,
+      "expiredQuotes": 22,
       "playerMarkets": 0,
       "families": {
         "moneyline": 22
@@ -593,6 +593,51 @@
   },
   "alerts": [
     {
+      "id": "mlb:stale",
+      "sport": "mlb",
+      "code": "stale",
+      "severity": "warning",
+      "message": "Feed is 116 minutes old.",
+      "firstSeen": "2026-12-07T11:37:44.838Z",
+      "changedAt": "2026-12-07T11:37:44.838Z"
+    },
+    {
+      "id": "nba:stale",
+      "sport": "nba",
+      "code": "stale",
+      "severity": "warning",
+      "message": "Feed is 116 minutes old.",
+      "firstSeen": "2026-12-07T11:37:44.838Z",
+      "changedAt": "2026-12-07T11:37:44.838Z"
+    },
+    {
+      "id": "nba:native-quotes-stale",
+      "sport": "nba",
+      "code": "native-quotes-stale",
+      "severity": "warning",
+      "message": "3520 individual quotes expired; aggregate refresh time is not price freshness.",
+      "firstSeen": "2026-12-07T11:37:44.838Z",
+      "changedAt": "2026-12-07T11:37:44.838Z"
+    },
+    {
+      "id": "ncaaf:stale",
+      "sport": "ncaaf",
+      "code": "stale",
+      "severity": "warning",
+      "message": "Feed is 116 minutes old.",
+      "firstSeen": "2026-12-07T11:37:44.838Z",
+      "changedAt": "2026-12-07T11:37:44.838Z"
+    },
+    {
+      "id": "ncaaf:native-quotes-stale",
+      "sport": "ncaaf",
+      "code": "native-quotes-stale",
+      "severity": "warning",
+      "message": "180 individual quotes expired; aggregate refresh time is not price freshness.",
+      "firstSeen": "2026-12-07T11:37:44.838Z",
+      "changedAt": "2026-12-07T11:37:44.838Z"
+    },
+    {
       "id": "ncaaf:starts-missing",
       "sport": "ncaaf",
       "code": "starts-missing",
@@ -600,6 +645,96 @@
       "message": "58 upcoming markets lack verified start times.",
       "firstSeen": "2026-12-07T03:08:09.496Z",
       "changedAt": "2026-12-07T03:08:09.496Z"
+    },
+    {
+      "id": "nfl:stale",
+      "sport": "nfl",
+      "code": "stale",
+      "severity": "warning",
+      "message": "Feed is 116 minutes old.",
+      "firstSeen": "2026-12-07T11:37:44.838Z",
+      "changedAt": "2026-12-07T11:37:44.838Z"
+    },
+    {
+      "id": "nfl:native-quotes-stale",
+      "sport": "nfl",
+      "code": "native-quotes-stale",
+      "severity": "warning",
+      "message": "2148 individual quotes expired; aggregate refresh time is not price freshness.",
+      "firstSeen": "2026-12-07T11:37:44.838Z",
+      "changedAt": "2026-12-07T11:37:44.838Z"
+    },
+    {
+      "id": "nhl:stale",
+      "sport": "nhl",
+      "code": "stale",
+      "severity": "warning",
+      "message": "Feed is 116 minutes old.",
+      "firstSeen": "2026-12-07T11:37:44.838Z",
+      "changedAt": "2026-12-07T11:37:44.838Z"
+    },
+    {
+      "id": "nhl:native-quotes-stale",
+      "sport": "nhl",
+      "code": "native-quotes-stale",
+      "severity": "warning",
+      "message": "808 individual quotes expired; aggregate refresh time is not price freshness.",
+      "firstSeen": "2026-12-07T11:37:44.838Z",
+      "changedAt": "2026-12-07T11:37:44.838Z"
+    },
+    {
+      "id": "ufc:stale",
+      "sport": "ufc",
+      "code": "stale",
+      "severity": "warning",
+      "message": "Feed is 116 minutes old.",
+      "firstSeen": "2026-12-07T11:37:44.838Z",
+      "changedAt": "2026-12-07T11:37:44.838Z"
+    },
+    {
+      "id": "ufc:native-quotes-stale",
+      "sport": "ufc",
+      "code": "native-quotes-stale",
+      "severity": "warning",
+      "message": "22 individual quotes expired; aggregate refresh time is not price freshness.",
+      "firstSeen": "2026-12-07T11:37:44.838Z",
+      "changedAt": "2026-12-07T11:37:44.838Z"
+    },
+    {
+      "id": "ncaaf:worker-overdue",
+      "sport": "ncaaf",
+      "code": "worker-overdue",
+      "severity": "warning",
+      "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
+      "firstSeen": "2026-12-07T11:37:44.838Z",
+      "changedAt": "2026-12-07T11:37:44.838Z"
+    },
+    {
+      "id": "nfl:worker-overdue",
+      "sport": "nfl",
+      "code": "worker-overdue",
+      "severity": "warning",
+      "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
+      "firstSeen": "2026-12-07T11:37:44.838Z",
+      "changedAt": "2026-12-07T11:37:44.838Z"
+    },
+    {
+      "id": "nhl:worker-overdue",
+      "sport": "nhl",
+      "code": "worker-overdue",
+      "severity": "warning",
+      "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
+      "firstSeen": "2026-12-07T11:37:44.838Z",
+      "changedAt": "2026-12-07T11:37:44.838Z"
+    },
+    {
+      "id": "ufc:worker-overdue",
+      "sport": "ufc",
+      "code": "worker-overdue",
+      "severity": "warning",
+      "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
+      "firstSeen": "2026-12-07T11:37:44.838Z",
+      "changedAt": "2026-12-07T11:37:44.838Z"
     },
     {
       "id": "mlb:settlement-backlog",
@@ -656,41 +791,6 @@
       "changedAt": "2026-11-19T22:14:53.773Z"
     }
   ],
-  "resolved": [
-    {
-      "id": "nba:stale",
-      "resolvedAt": "2026-12-07T09:43:26.651Z"
-    },
-    {
-      "id": "nba:native-quotes-stale",
-      "resolvedAt": "2026-12-07T09:43:26.651Z"
-    },
-    {
-      "id": "nba:worker-overdue",
-      "resolvedAt": "2026-12-07T09:43:26.651Z"
-    }
-  ],
-  "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/47792478869",
-  "refreshResults": {
-    "mlb": {
-      "ok": true,
-      "at": "2026-12-07T09:43:26.630624+00:00"
-    },
-    "ncaaf": {
-      "ok": true,
-      "at": "2026-12-07T09:43:26.630624+00:00"
-    },
-    "nfl": {
-      "ok": true,
-      "at": "2026-12-07T09:43:26.630624+00:00"
-    },
-    "nhl": {
-      "ok": true,
-      "at": "2026-12-07T09:43:26.630624+00:00"
-    },
-    "ufc": {
-      "ok": true,
-      "at": "2026-12-07T09:43:26.630624+00:00"
-    }
-  }
+  "resolved": [],
+  "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/47811915667"
 }
