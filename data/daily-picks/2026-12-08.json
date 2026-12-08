@@ -2,16 +2,31 @@
   "schemaVersion": 1,
   "timezone": "America/Los_Angeles",
   "day": "2026-12-08",
-  "updated_at": "2026-12-08T11:29:38.302Z",
+  "updated_at": "2026-12-08T13:36:38.668Z",
   "sports": {
     "mlb": {
       "captured": 0,
       "passes": [
         {
-          "reason": "Feed stale or timestamp invalid"
+          "mode": "multi",
+          "profile": "best",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "multi",
+          "profile": "best",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "multi",
+          "profile": "best",
+          "requestedLegs": 3,
+          "reason": "No qualifying build"
         }
       ],
-      "snapshotAt": "2026-12-08T10:31:32.717780+00:00"
+      "snapshotAt": "2026-12-08T13:36:04.611935+00:00"
     },
     "nba": {
       "captured": 0,
@@ -26,37 +41,89 @@
       "captured": 0,
       "passes": [
         {
-          "reason": "Feed stale or timestamp invalid"
+          "mode": "multi",
+          "profile": "best",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "multi",
+          "profile": "best",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "multi",
+          "profile": "best",
+          "requestedLegs": 3,
+          "reason": "No qualifying build"
         }
       ],
-      "snapshotAt": "2026-12-08T10:31:34.508701+00:00"
+      "snapshotAt": "2026-12-08T13:35:54.587873+00:00"
     },
     "nfl": {
-      "captured": 0,
+      "captured": 4,
       "passes": [
         {
-          "reason": "Feed stale or timestamp invalid"
+          "mode": "multi",
+          "profile": "safe",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "sgp",
+          "profile": "safe",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "multi",
+          "profile": "balanced",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "sgp",
+          "profile": "balanced",
+          "requestedLegs": 2,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "multi",
+          "profile": "safe",
+          "requestedLegs": 3,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "sgp",
+          "profile": "safe",
+          "requestedLegs": 3,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "multi",
+          "profile": "balanced",
+          "requestedLegs": 3,
+          "reason": "No qualifying build"
+        },
+        {
+          "mode": "sgp",
+          "profile": "balanced",
+          "requestedLegs": 3,
+          "reason": "No qualifying build"
         }
       ],
-      "snapshotAt": "2026-12-08T10:31:38.464360+00:00"
+      "snapshotAt": "2026-12-08T13:36:04.344248+00:00"
     },
     "nhl": {
-      "captured": 0,
-      "passes": [
-        {
-          "reason": "Feed stale or timestamp invalid"
-        }
-      ],
-      "snapshotAt": "2026-12-08T10:31:32.887913+00:00"
+      "captured": 3,
+      "passes": [],
+      "snapshotAt": "2026-12-08T13:36:04.849186+00:00"
     },
     "ufc": {
-      "captured": 0,
-      "passes": [
-        {
-          "reason": "Feed stale or timestamp invalid"
-        }
-      ],
-      "snapshotAt": "2026-12-08T10:31:33.395732+00:00"
+      "captured": 3,
+      "passes": [],
+      "snapshotAt": "2026-12-08T13:36:05.217936+00:00"
     }
   },
   "records": [
@@ -1717,6 +1784,376 @@
           "confidence": 48,
           "forecastType": "market_supported",
           "projectedLine": 41.92307692307693,
+          "projectedTotal": null,
+          "projectedMargin": null,
+          "projectedAway": null,
+          "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "id": "2026-12-08|nfl|sgp|Lotto|2|kalshi-minnesota-vikings-new-england-patriots|learning-20261019|b0993d5fc984dd77",
+      "day": "2026-12-08",
+      "sport": "nfl",
+      "mode": "sgp",
+      "profile": "Lotto",
+      "requestedLegs": 2,
+      "actualLegs": 2,
+      "filters": {
+        "lines": "standard",
+        "date": "all",
+        "card": null,
+        "gameId": "kalshi-minnesota-vikings-new-england-patriots"
+      },
+      "capturedAt": "2026-12-08T13:36:38.668Z",
+      "snapshotAt": "2026-12-08T13:36:04.344248+00:00",
+      "sourceVersion": "36e3d87bf2505d72854e2a73f94f8de5768a019e",
+      "priceEstimate": null,
+      "priceNote": "Same-game price unavailable; verify sportsbook quote.",
+      "risk": {
+        "modelP": 0.44275,
+        "scenario": {
+          "modelP": 0.44275,
+          "sensitivity": [
+            0.439,
+            0.44275
+          ],
+          "trials": 24000,
+          "validated": false,
+          "empiricalPairs": 0,
+          "method": "Shared pace, team scoring, passing/rushing and player factors; assumed dependence; historical pairs collecting",
+          "version": "sgp-scenarios-v2"
+        },
+        "version": "learning-20261019"
+      },
+      "legs": [
+        {
+          "id": "nfl|KXNFLRSHYDS-26DEC10MINNE-MINAJONES33-30|yes",
+          "ticker": "KXNFLRSHYDS-26DEC10MINNE-MINAJONES33-30",
+          "side": "yes",
+          "eventId": "kalshi-minnesota-vikings-new-england-patriots",
+          "event": "Minnesota Vikings @ New England Patriots",
+          "eventTime": "2026-12-11T01:15:00Z",
+          "closeTime": "2026-12-11T01:15:00Z",
+          "selection": "Aaron Jones Sr. Over 29.5 rushing yards",
+          "market": "player_rush_yds",
+          "line": 29.5,
+          "player": "Aaron Jones Sr.",
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.6,
+          "referenceAmericanOdds": -150,
+          "marketP": 0.585,
+          "modelP": 0.6866083423743577,
+          "rawModelP": 0.6866083423743577,
+          "coverage": 0.55,
+          "confidence": 56,
+          "forecastType": "market_supported",
+          "projectedLine": 39.861818181818194,
+          "projectedTotal": null,
+          "projectedMargin": null,
+          "projectedAway": null,
+          "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        },
+        {
+          "id": "nfl|KXNFLRECYDS-26DEC10MINNE-NEERARIDON82-20|yes",
+          "ticker": "KXNFLRECYDS-26DEC10MINNE-NEERARIDON82-20",
+          "side": "yes",
+          "eventId": "kalshi-minnesota-vikings-new-england-patriots",
+          "event": "Minnesota Vikings @ New England Patriots",
+          "eventTime": "2026-12-11T01:15:00Z",
+          "closeTime": "2026-12-11T01:15:00Z",
+          "selection": "Eli Raridon Over 19.5 receiving yards",
+          "market": "player_reception_yds",
+          "line": 19.5,
+          "player": "Eli Raridon",
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.56,
+          "referenceAmericanOdds": -127,
+          "marketP": 0.545,
+          "modelP": 0.6357441972083872,
+          "rawModelP": 0.6357441972083872,
+          "coverage": 0.55,
+          "confidence": 44,
+          "forecastType": "market_supported",
+          "projectedLine": 36.78352941176471,
+          "projectedTotal": null,
+          "projectedMargin": null,
+          "projectedAway": null,
+          "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "id": "2026-12-08|nfl|multi|Lotto|3||learning-20261019|a8082ba7d11f41e3",
+      "day": "2026-12-08",
+      "sport": "nfl",
+      "mode": "multi",
+      "profile": "Lotto",
+      "requestedLegs": 3,
+      "actualLegs": 3,
+      "filters": {
+        "lines": "standard",
+        "date": "all",
+        "card": null,
+        "gameId": null
+      },
+      "capturedAt": "2026-12-08T13:36:38.668Z",
+      "snapshotAt": "2026-12-08T13:36:04.344248+00:00",
+      "sourceVersion": "36e3d87bf2505d72854e2a73f94f8de5768a019e",
+      "priceEstimate": 685,
+      "priceNote": "Combined exchange reference asks; excludes fees.",
+      "risk": {
+        "modelP": 0.22516829129554583,
+        "conservativeP": 0.1656068750113411,
+        "profile": "Balanced",
+        "method": "Product of leg estimates; assumes independence",
+        "scenario": null,
+        "bounds": {
+          "lower": 0,
+          "upper": 0.5845999122455514,
+          "method": "Dependence bounds; joint model unvalidated"
+        },
+        "version": "learning-20261019"
+      },
+      "legs": [
+        {
+          "id": "nfl|KXNFLRSHYDS-26DEC10MINNE-NECKINER9-20|yes",
+          "ticker": "KXNFLRSHYDS-26DEC10MINNE-NECKINER9-20",
+          "side": "yes",
+          "eventId": "kalshi-minnesota-vikings-new-england-patriots",
+          "event": "Minnesota Vikings @ New England Patriots",
+          "eventTime": "2026-12-11T01:15:00Z",
+          "closeTime": "2026-12-11T01:15:00Z",
+          "selection": "Corey Kiner Over 19.5 rushing yards",
+          "market": "player_rush_yds",
+          "line": 19.5,
+          "player": "Corey Kiner",
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.5,
+          "referenceAmericanOdds": -100,
+          "marketP": 0.495,
+          "modelP": 0.6418555718829142,
+          "rawModelP": 0.6418555718829142,
+          "coverage": 0.55,
+          "confidence": 52,
+          "forecastType": "market_supported",
+          "projectedLine": 30.52421052631579,
+          "projectedTotal": null,
+          "projectedMargin": null,
+          "projectedAway": null,
+          "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        },
+        {
+          "id": "nfl|KXNFLTOTAL-26DEC13KCCIN-48|no",
+          "ticker": "KXNFLTOTAL-26DEC13KCCIN-48",
+          "side": "no",
+          "eventId": "kalshi-cincinnati-bengals-kansas-city-chiefs",
+          "event": "Kansas City Chiefs @ Cincinnati Bengals",
+          "eventTime": "2026-12-13T18:00:00Z",
+          "closeTime": "2026-12-13T18:00:00Z",
+          "selection": "Under 47.5",
+          "market": "totals",
+          "line": 47.5,
+          "player": null,
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.49,
+          "referenceAmericanOdds": 104,
+          "marketP": 0.485,
+          "modelP": 0.5845999122455514,
+          "rawModelP": 0.5845999122455514,
+          "coverage": 0.34,
+          "confidence": 48,
+          "forecastType": "market_supported",
+          "projectedLine": 44.61538461538461,
+          "projectedTotal": null,
+          "projectedMargin": null,
+          "projectedAway": null,
+          "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        },
+        {
+          "id": "nfl|KXNFLTOTAL-26DEC13INDPHI-41|yes",
+          "ticker": "KXNFLTOTAL-26DEC13INDPHI-41",
+          "side": "yes",
+          "eventId": "kalshi-indianapolis-colts-philadelphia-eagles",
+          "event": "Indianapolis Colts @ Philadelphia Eagles",
+          "eventTime": "2026-12-13T18:00:00Z",
+          "closeTime": "2026-12-13T18:00:00Z",
+          "selection": "Over 40.5",
+          "market": "totals",
+          "line": 40.5,
+          "player": null,
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.52,
+          "referenceAmericanOdds": -108,
+          "marketP": 0.515,
+          "modelP": 0.600082788700314,
+          "rawModelP": 0.600082788700314,
+          "coverage": 0.34,
+          "confidence": 45,
+          "forecastType": "market_supported",
+          "projectedLine": 43.92307692307692,
+          "projectedTotal": null,
+          "projectedMargin": null,
+          "projectedAway": null,
+          "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "id": "2026-12-08|nfl|sgp|Lotto|3|kalshi-minnesota-vikings-new-england-patriots|learning-20261019|a63a6b8435fbbed7",
+      "day": "2026-12-08",
+      "sport": "nfl",
+      "mode": "sgp",
+      "profile": "Lotto",
+      "requestedLegs": 3,
+      "actualLegs": 3,
+      "filters": {
+        "lines": "standard",
+        "date": "all",
+        "card": null,
+        "gameId": "kalshi-minnesota-vikings-new-england-patriots"
+      },
+      "capturedAt": "2026-12-08T13:36:38.668Z",
+      "snapshotAt": "2026-12-08T13:36:04.344248+00:00",
+      "sourceVersion": "36e3d87bf2505d72854e2a73f94f8de5768a019e",
+      "priceEstimate": null,
+      "priceNote": "Same-game price unavailable; verify sportsbook quote.",
+      "risk": {
+        "modelP": 0.31325,
+        "scenario": {
+          "modelP": 0.31325,
+          "sensitivity": [
+            0.2775,
+            0.34675
+          ],
+          "trials": 24000,
+          "validated": false,
+          "empiricalPairs": 0,
+          "method": "Shared pace, team scoring, passing/rushing and player factors; assumed dependence; historical pairs collecting",
+          "version": "sgp-scenarios-v2"
+        },
+        "version": "learning-20261019"
+      },
+      "legs": [
+        {
+          "id": "nfl|KXNFLRSHYDS-26DEC10MINNE-MINAJONES33-30|yes",
+          "ticker": "KXNFLRSHYDS-26DEC10MINNE-MINAJONES33-30",
+          "side": "yes",
+          "eventId": "kalshi-minnesota-vikings-new-england-patriots",
+          "event": "Minnesota Vikings @ New England Patriots",
+          "eventTime": "2026-12-11T01:15:00Z",
+          "closeTime": "2026-12-11T01:15:00Z",
+          "selection": "Aaron Jones Sr. Over 29.5 rushing yards",
+          "market": "player_rush_yds",
+          "line": 29.5,
+          "player": "Aaron Jones Sr.",
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.6,
+          "referenceAmericanOdds": -150,
+          "marketP": 0.585,
+          "modelP": 0.6866083423743577,
+          "rawModelP": 0.6866083423743577,
+          "coverage": 0.55,
+          "confidence": 56,
+          "forecastType": "market_supported",
+          "projectedLine": 39.861818181818194,
+          "projectedTotal": null,
+          "projectedMargin": null,
+          "projectedAway": null,
+          "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        },
+        {
+          "id": "nfl|KXNFLRECYDS-26DEC10MINNE-NEERARIDON82-20|yes",
+          "ticker": "KXNFLRECYDS-26DEC10MINNE-NEERARIDON82-20",
+          "side": "yes",
+          "eventId": "kalshi-minnesota-vikings-new-england-patriots",
+          "event": "Minnesota Vikings @ New England Patriots",
+          "eventTime": "2026-12-11T01:15:00Z",
+          "closeTime": "2026-12-11T01:15:00Z",
+          "selection": "Eli Raridon Over 19.5 receiving yards",
+          "market": "player_reception_yds",
+          "line": 19.5,
+          "player": "Eli Raridon",
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.56,
+          "referenceAmericanOdds": -127,
+          "marketP": 0.545,
+          "modelP": 0.6357441972083872,
+          "rawModelP": 0.6357441972083872,
+          "coverage": 0.55,
+          "confidence": 44,
+          "forecastType": "market_supported",
+          "projectedLine": 36.78352941176471,
+          "projectedTotal": null,
+          "projectedMargin": null,
+          "projectedAway": null,
+          "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        },
+        {
+          "id": "nfl|KXNFLRECYDS-26DEC10MINNE-NEMHOLLINS13-25|yes",
+          "ticker": "KXNFLRECYDS-26DEC10MINNE-NEMHOLLINS13-25",
+          "side": "yes",
+          "eventId": "kalshi-minnesota-vikings-new-england-patriots",
+          "event": "Minnesota Vikings @ New England Patriots",
+          "eventTime": "2026-12-11T01:15:00Z",
+          "closeTime": "2026-12-11T01:15:00Z",
+          "selection": "Mack Hollins Over 24.5 receiving yards",
+          "market": "player_reception_yds",
+          "line": 24.5,
+          "player": "Mack Hollins",
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.53,
+          "referenceAmericanOdds": -113,
+          "marketP": 0.52,
+          "modelP": 0.5888001633188341,
+          "rawModelP": 0.5888001633188341,
+          "coverage": 0.55,
+          "confidence": 52,
+          "forecastType": "market_supported",
+          "projectedLine": 31.6,
           "projectedTotal": null,
           "projectedMargin": null,
           "projectedAway": null,
