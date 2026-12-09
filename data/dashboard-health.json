@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-09T02:46:06.394Z",
+  "updated_at": "2026-12-09T02:46:20.090Z",
   "status": "critical",
   "sports": {
     "mlb": {
@@ -16,7 +16,7 @@
     },
     "nba": {
       "snapshotAt": "2026-12-09T00:18:43.901899+00:00",
-      "ageMinutes": 147,
+      "ageMinutes": 148,
       "markets": 44,
       "quotedMarkets": 44,
       "expiredQuotes": 44,
@@ -213,23 +213,23 @@
       "playerCounts": {}
     },
     "nfl": {
-      "snapshotAt": "2026-12-09T00:18:59.836379+00:00",
-      "ageMinutes": 147,
-      "markets": 2861,
-      "quotedMarkets": 2861,
-      "expiredQuotes": 2861,
-      "playerMarkets": 1456,
+      "snapshotAt": "2026-12-09T02:46:00.738185+00:00",
+      "ageMinutes": 0,
+      "markets": 3454,
+      "quotedMarkets": 3454,
+      "expiredQuotes": 0,
+      "playerMarkets": 2051,
       "families": {
-        "td": 116,
         "h2h": 62,
+        "td": 153,
         "totals": 570,
-        "spreads": 773,
-        "rushing": 316,
-        "receiving": 770,
+        "spreads": 771,
+        "rushing": 574,
+        "receiving": 976,
+        "passing": 210,
         "receptions": 16,
-        "passing": 172,
-        "passing_tds": 62,
-        "completions": 4
+        "completions": 4,
+        "passing_tds": 118
       },
       "futureEvents": [
         {
@@ -238,10 +238,6 @@
         },
         {
           "id": "kalshi-cincinnati-bengals-kansas-city-chiefs",
-          "time": "2026-12-13T18:00:00Z"
-        },
-        {
-          "id": "kalshi-detroit-lions-tennessee-titans",
           "time": "2026-12-13T18:00:00Z"
         },
         {
@@ -261,6 +257,10 @@
           "time": "2026-12-13T18:00:00Z"
         },
         {
+          "id": "kalshi-detroit-lions-tennessee-titans",
+          "time": "2026-12-13T18:00:00Z"
+        },
+        {
           "id": "kalshi-atlanta-falcons-cleveland-browns",
           "time": "2026-12-13T18:00:00Z"
         },
@@ -277,11 +277,11 @@
           "time": "2026-12-13T21:05:00Z"
         },
         {
-          "id": "kalshi-new-york-giants-seattle-seahawks",
+          "id": "kalshi-los-angeles-rams-san-francisco-49ers",
           "time": "2026-12-13T21:25:00Z"
         },
         {
-          "id": "kalshi-los-angeles-rams-san-francisco-49ers",
+          "id": "kalshi-new-york-giants-seattle-seahawks",
           "time": "2026-12-13T21:25:00Z"
         },
         {
@@ -359,18 +359,19 @@
       ],
       "playerCounts": {
         "kalshi-minnesota-vikings-new-england-patriots": 390,
-        "kalshi-cincinnati-bengals-kansas-city-chiefs": 441,
-        "kalshi-detroit-lions-tennessee-titans": 221,
+        "kalshi-cincinnati-bengals-kansas-city-chiefs": 445,
         "kalshi-houston-texans-washington-commanders": 4,
         "kalshi-indianapolis-colts-philadelphia-eagles": 5,
         "kalshi-denver-broncos-new-york-jets": 6,
         "kalshi-chicago-bears-miami-dolphins": 8,
-        "kalshi-atlanta-falcons-cleveland-browns": 1,
+        "kalshi-detroit-lions-tennessee-titans": 221,
+        "kalshi-atlanta-falcons-cleveland-browns": 135,
         "kalshi-carolina-panthers-new-orleans-saints": 6,
-        "kalshi-baltimore-ravens-tampa-bay-buccaneers": 7,
-        "kalshi-las-vegas-raiders-los-angeles-chargers": 3,
-        "kalshi-new-york-giants-seattle-seahawks": 43,
-        "kalshi-los-angeles-rams-san-francisco-49ers": 321
+        "kalshi-baltimore-ravens-tampa-bay-buccaneers": 12,
+        "kalshi-las-vegas-raiders-los-angeles-chargers": 164,
+        "kalshi-los-angeles-rams-san-francisco-49ers": 321,
+        "kalshi-new-york-giants-seattle-seahawks": 188,
+        "kalshi-buffalo-bills-green-bay-packers": 146
       }
     },
     "nhl": {
@@ -635,7 +636,7 @@
       "sport": "nba",
       "code": "stale",
       "severity": "critical",
-      "message": "Feed is 147 minutes old.",
+      "message": "Feed is 148 minutes old.",
       "firstSeen": "2026-12-09T02:46:06.394Z",
       "changedAt": "2026-12-09T02:46:06.394Z"
     },
@@ -667,24 +668,6 @@
       "changedAt": "2026-12-09T02:46:06.394Z"
     },
     {
-      "id": "nfl:stale",
-      "sport": "nfl",
-      "code": "stale",
-      "severity": "critical",
-      "message": "Feed is 147 minutes old.",
-      "firstSeen": "2026-12-09T02:46:06.394Z",
-      "changedAt": "2026-12-09T02:46:06.394Z"
-    },
-    {
-      "id": "nfl:native-quotes-stale",
-      "sport": "nfl",
-      "code": "native-quotes-stale",
-      "severity": "warning",
-      "message": "2861 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2026-12-09T02:46:06.394Z",
-      "changedAt": "2026-12-09T02:46:06.394Z"
-    },
-    {
       "id": "ufc:stale",
       "sport": "ufc",
       "code": "stale",
@@ -705,15 +688,6 @@
     {
       "id": "ncaaf:worker-overdue",
       "sport": "ncaaf",
-      "code": "worker-overdue",
-      "severity": "warning",
-      "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
-      "firstSeen": "2026-12-09T02:46:06.394Z",
-      "changedAt": "2026-12-09T02:46:06.394Z"
-    },
-    {
-      "id": "nfl:worker-overdue",
-      "sport": "nfl",
       "code": "worker-overdue",
       "severity": "warning",
       "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
@@ -793,7 +767,20 @@
       "changedAt": "2026-12-09T02:46:06.394Z"
     }
   ],
-  "resolved": [],
+  "resolved": [
+    {
+      "id": "nfl:stale",
+      "resolvedAt": "2026-12-09T02:46:20.090Z"
+    },
+    {
+      "id": "nfl:native-quotes-stale",
+      "resolvedAt": "2026-12-09T02:46:20.090Z"
+    },
+    {
+      "id": "nfl:worker-overdue",
+      "resolvedAt": "2026-12-09T02:46:20.090Z"
+    }
+  ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/48215634564",
   "refreshResults": {
     "mlb": {
@@ -806,7 +793,7 @@
     },
     "nfl": {
       "ok": true,
-      "at": "2026-12-09T00:20:17.373675+00:00"
+      "at": "2026-12-09T02:46:20.064592+00:00"
     },
     "nhl": {
       "ok": true,
