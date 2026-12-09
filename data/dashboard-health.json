@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-09T02:46:20.090Z",
+  "updated_at": "2026-12-09T02:46:24.262Z",
   "status": "critical",
   "sports": {
     "mlb": {
@@ -15,16 +15,40 @@
       "playerCounts": {}
     },
     "nba": {
-      "snapshotAt": "2026-12-09T00:18:43.901899+00:00",
-      "ageMinutes": 148,
-      "markets": 44,
-      "quotedMarkets": 44,
-      "expiredQuotes": 44,
+      "snapshotAt": "2026-12-09T02:46:21.753303+00:00",
+      "ageMinutes": 0,
+      "markets": 56,
+      "quotedMarkets": 56,
+      "expiredQuotes": 0,
       "playerMarkets": 0,
       "families": {
-        "moneyline": 44
+        "moneyline": 56
       },
       "futureEvents": [
+        {
+          "id": "401910096",
+          "time": "2026-12-13T02:30Z"
+        },
+        {
+          "id": "401910095",
+          "time": "2026-12-13T02:00Z"
+        },
+        {
+          "id": "401910109",
+          "time": "2026-12-15T01:00Z"
+        },
+        {
+          "id": "401910099",
+          "time": "2026-12-13T20:30Z"
+        },
+        {
+          "id": "401910103",
+          "time": "2026-12-14T02:00Z"
+        },
+        {
+          "id": "401910093",
+          "time": "2026-12-13T01:00Z"
+        },
         {
           "id": "401910101",
           "time": "2026-12-13T23:00Z"
@@ -632,24 +656,6 @@
       "changedAt": "2026-12-09T02:46:06.394Z"
     },
     {
-      "id": "nba:stale",
-      "sport": "nba",
-      "code": "stale",
-      "severity": "critical",
-      "message": "Feed is 148 minutes old.",
-      "firstSeen": "2026-12-09T02:46:06.394Z",
-      "changedAt": "2026-12-09T02:46:06.394Z"
-    },
-    {
-      "id": "nba:native-quotes-stale",
-      "sport": "nba",
-      "code": "native-quotes-stale",
-      "severity": "warning",
-      "message": "44 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2026-12-09T02:46:06.394Z",
-      "changedAt": "2026-12-09T02:46:06.394Z"
-    },
-    {
       "id": "ncaaf:stale",
       "sport": "ncaaf",
       "code": "stale",
@@ -769,16 +775,12 @@
   ],
   "resolved": [
     {
-      "id": "nfl:stale",
-      "resolvedAt": "2026-12-09T02:46:20.090Z"
+      "id": "nba:stale",
+      "resolvedAt": "2026-12-09T02:46:24.262Z"
     },
     {
-      "id": "nfl:native-quotes-stale",
-      "resolvedAt": "2026-12-09T02:46:20.090Z"
-    },
-    {
-      "id": "nfl:worker-overdue",
-      "resolvedAt": "2026-12-09T02:46:20.090Z"
+      "id": "nba:native-quotes-stale",
+      "resolvedAt": "2026-12-09T02:46:24.262Z"
     }
   ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/48215634564",
@@ -802,6 +804,10 @@
     "ufc": {
       "ok": true,
       "at": "2026-12-09T00:20:17.373675+00:00"
+    },
+    "nba": {
+      "ok": true,
+      "at": "2026-12-09T02:46:24.245755+00:00"
     }
   }
 }
