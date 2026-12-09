@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-09T17:00:52.874Z",
+  "updated_at": "2026-12-09T17:00:57.272Z",
   "status": "critical",
   "sports": {
     "mlb": {
@@ -15,16 +15,16 @@
       "playerCounts": {}
     },
     "nba": {
-      "snapshotAt": "2026-12-09T11:42:36.053551+00:00",
-      "ageMinutes": 318,
-      "markets": 668,
-      "quotedMarkets": 668,
-      "expiredQuotes": 668,
+      "snapshotAt": "2026-12-09T17:00:54.562554+00:00",
+      "ageMinutes": 0,
+      "markets": 688,
+      "quotedMarkets": 688,
+      "expiredQuotes": 652,
       "playerMarkets": 0,
       "families": {
-        "moneyline": 60,
-        "spread": 318,
-        "total": 290
+        "moneyline": 70,
+        "spread": 326,
+        "total": 292
       },
       "futureEvents": [
         {
@@ -141,7 +141,7 @@
         },
         {
           "id": "401937107",
-          "time": "2026-12-11T00:00Z"
+          "time": "2026-12-11T00:00:00+00:00"
         },
         {
           "id": "401909456",
@@ -669,20 +669,11 @@
   },
   "alerts": [
     {
-      "id": "nba:stale",
-      "sport": "nba",
-      "code": "stale",
-      "severity": "critical",
-      "message": "Feed is 318 minutes old.",
-      "firstSeen": "2026-12-09T17:00:52.874Z",
-      "changedAt": "2026-12-09T17:00:52.874Z"
-    },
-    {
       "id": "nba:native-quotes-stale",
       "sport": "nba",
       "code": "native-quotes-stale",
       "severity": "warning",
-      "message": "668 individual quotes expired; aggregate refresh time is not price freshness.",
+      "message": "652 individual quotes expired; aggregate refresh time is not price freshness.",
       "firstSeen": "2026-12-09T17:00:52.874Z",
       "changedAt": "2026-12-09T17:00:52.874Z"
     },
@@ -795,7 +786,12 @@
       "changedAt": "2026-11-19T22:14:53.773Z"
     }
   ],
-  "resolved": [],
+  "resolved": [
+    {
+      "id": "nba:stale",
+      "resolvedAt": "2026-12-09T17:00:57.272Z"
+    }
+  ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/48356134173",
   "refreshResults": {
     "mlb": {
@@ -817,6 +813,10 @@
     "ufc": {
       "ok": true,
       "at": "2026-12-09T17:00:52.850243+00:00"
+    },
+    "nba": {
+      "ok": true,
+      "at": "2026-12-09T17:00:57.246980+00:00"
     }
   }
 }
