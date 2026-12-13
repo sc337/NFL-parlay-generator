@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-13T20:53:33.145Z",
+  "updated_at": "2026-12-13T21:03:20.967Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-12-13T20:53:04.082346+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -16,7 +16,7 @@
     },
     "nba": {
       "snapshotAt": "2026-12-13T20:53:09.405819+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 2784,
       "quotedMarkets": 2784,
       "expiredQuotes": 0,
@@ -174,7 +174,7 @@
     },
     "ncaaf": {
       "snapshotAt": "2026-12-13T20:53:07.426435+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 1098,
       "quotedMarkets": 1098,
       "expiredQuotes": 0,
@@ -358,7 +358,7 @@
     },
     "nfl": {
       "snapshotAt": "2026-12-13T20:53:11.285718+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 3045,
       "quotedMarkets": 3045,
       "expiredQuotes": 0,
@@ -470,17 +470,17 @@
       }
     },
     "nhl": {
-      "snapshotAt": "2026-12-13T20:53:18.573690+00:00",
+      "snapshotAt": "2026-12-13T21:03:18.518577+00:00",
       "ageMinutes": 0,
-      "markets": 1052,
-      "quotedMarkets": 1052,
+      "markets": 1050,
+      "quotedMarkets": 1050,
       "expiredQuotes": 0,
-      "playerMarkets": 820,
+      "playerMarkets": 818,
       "families": {
         "moneyline": 16,
         "spread": 68,
         "total": 148,
-        "goals": 324,
+        "goals": 322,
         "assists": 206,
         "points": 278,
         "saves": 12
@@ -522,12 +522,12 @@
       "playerCounts": {
         "401892923": 282,
         "401892924": 296,
-        "401892925": 242
+        "401892925": 240
       }
     },
     "ufc": {
       "snapshotAt": "2026-12-13T20:53:03.605170+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -538,6 +538,15 @@
     }
   },
   "alerts": [
+    {
+      "id": "pipeline:evaluation-stale",
+      "sport": null,
+      "code": "evaluation-stale",
+      "severity": "warning",
+      "message": "Performance recording/settlement report is stale; betting edge remains unverified.",
+      "firstSeen": "2026-12-13T21:03:20.967Z",
+      "changedAt": "2026-12-13T21:03:20.967Z"
+    },
     {
       "id": "mlb:settlement-backlog",
       "sport": "mlb",
@@ -610,7 +619,7 @@
     },
     "nhl": {
       "ok": true,
-      "at": "2026-12-13T20:53:21.158577+00:00"
+      "at": "2026-12-13T21:03:20.948487+00:00"
     },
     "ufc": {
       "ok": true,
