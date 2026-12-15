@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-15T03:50:46.153Z",
-  "status": "critical",
+  "updated_at": "2026-12-15T03:50:49.900Z",
+  "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-12-15T03:50:27.653733+00:00",
@@ -15,16 +15,73 @@
       "playerCounts": {}
     },
     "nba": {
-      "snapshotAt": "2026-12-14T21:34:25.124258+00:00",
-      "ageMinutes": 376,
-      "markets": 36,
-      "quotedMarkets": 36,
-      "expiredQuotes": 36,
-      "playerMarkets": 0,
+      "snapshotAt": "2026-12-15T03:50:41.758621+00:00",
+      "ageMinutes": 0,
+      "markets": 546,
+      "quotedMarkets": 546,
+      "expiredQuotes": 0,
+      "playerMarkets": 236,
       "families": {
-        "moneyline": 36
+        "moneyline": 60,
+        "spread": 132,
+        "total": 118,
+        "points": 42,
+        "rebounds": 50,
+        "assists": 40,
+        "threes": 58,
+        "pra": 30,
+        "double_double": 12,
+        "triple_double": 4
       },
       "futureEvents": [
+        {
+          "id": "401910143",
+          "time": "2026-12-19T01:00Z"
+        },
+        {
+          "id": "401910142",
+          "time": "2026-12-19T01:00Z"
+        },
+        {
+          "id": "401910140",
+          "time": "2026-12-19T01:00Z"
+        },
+        {
+          "id": "401910144",
+          "time": "2026-12-19T01:00Z"
+        },
+        {
+          "id": "401910141",
+          "time": "2026-12-19T01:00Z"
+        },
+        {
+          "id": "401910134",
+          "time": "2026-12-19T01:00Z"
+        },
+        {
+          "id": "401910138",
+          "time": "2026-12-19T00:30Z"
+        },
+        {
+          "id": "401910137",
+          "time": "2026-12-19T00:30Z"
+        },
+        {
+          "id": "401910136",
+          "time": "2026-12-19T00:30Z"
+        },
+        {
+          "id": "401910139",
+          "time": "2026-12-19T00:00Z"
+        },
+        {
+          "id": "401910135",
+          "time": "2026-12-19T00:00Z"
+        },
+        {
+          "id": "401910133",
+          "time": "2026-12-19T00:00Z"
+        },
         {
           "id": "401910130",
           "time": "2026-12-18T00:00Z"
@@ -91,14 +148,16 @@
         },
         {
           "id": "401910116",
-          "time": "2026-12-16T04:00Z"
+          "time": "2026-12-16T04:00:00+00:00"
         },
         {
           "id": "401910115",
           "time": "2026-12-16T01:00Z"
         }
       ],
-      "playerCounts": {}
+      "playerCounts": {
+        "401910115": 236
+      }
     },
     "ncaaf": {
       "snapshotAt": "2026-12-15T03:50:30.404695+00:00",
@@ -396,24 +455,6 @@
   },
   "alerts": [
     {
-      "id": "nba:stale",
-      "sport": "nba",
-      "code": "stale",
-      "severity": "critical",
-      "message": "Feed is 376 minutes old.",
-      "firstSeen": "2026-12-15T02:41:02.562Z",
-      "changedAt": "2026-12-15T02:41:02.562Z"
-    },
-    {
-      "id": "nba:native-quotes-stale",
-      "sport": "nba",
-      "code": "native-quotes-stale",
-      "severity": "warning",
-      "message": "36 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2026-12-15T02:41:02.562Z",
-      "changedAt": "2026-12-15T02:41:02.562Z"
-    },
-    {
       "id": "mlb:settlement-backlog",
       "sport": "mlb",
       "code": "settlement-backlog",
@@ -470,12 +511,12 @@
   ],
   "resolved": [
     {
-      "id": "nfl:stale",
-      "resolvedAt": "2026-12-15T03:50:46.153Z"
+      "id": "nba:stale",
+      "resolvedAt": "2026-12-15T03:50:49.900Z"
     },
     {
-      "id": "nfl:native-quotes-stale",
-      "resolvedAt": "2026-12-15T03:50:46.153Z"
+      "id": "nba:native-quotes-stale",
+      "resolvedAt": "2026-12-15T03:50:49.900Z"
     }
   ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/49458153740",
@@ -499,6 +540,10 @@
     "nfl": {
       "ok": true,
       "at": "2026-12-15T03:50:46.136531+00:00"
+    },
+    "nba": {
+      "ok": true,
+      "at": "2026-12-15T03:50:49.879950+00:00"
     }
   }
 }
