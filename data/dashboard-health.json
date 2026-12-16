@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-16T21:51:01.498Z",
+  "updated_at": "2026-12-16T21:51:15.395Z",
   "status": "critical",
   "sports": {
     "mlb": {
@@ -334,23 +334,23 @@
       "playerCounts": {}
     },
     "nfl": {
-      "snapshotAt": "2026-12-16T18:14:41.977410+00:00",
-      "ageMinutes": 216,
-      "markets": 5803,
-      "quotedMarkets": 5803,
-      "expiredQuotes": 5803,
-      "playerMarkets": 4299,
+      "snapshotAt": "2026-12-16T21:50:51.568719+00:00",
+      "ageMinutes": 0,
+      "markets": 6023,
+      "quotedMarkets": 6023,
+      "expiredQuotes": 0,
+      "playerMarkets": 4515,
       "families": {
         "h2h": 64,
-        "td": 255,
+        "td": 269,
         "totals": 618,
-        "spreads": 822,
-        "rushing": 1066,
-        "passing": 460,
+        "spreads": 826,
+        "rushing": 1112,
+        "passing": 478,
         "receptions": 12,
+        "receiving": 2428,
         "completions": 4,
-        "receiving": 2298,
-        "passing_tds": 204
+        "passing_tds": 212
       },
       "futureEvents": [
         {
@@ -484,19 +484,19 @@
       ],
       "playerCounts": {
         "kalshi-los-angeles-chargers-san-francisco-49ers": 427,
-        "kalshi-philadelphia-eagles-seattle-seahawks": 282,
+        "kalshi-philadelphia-eagles-seattle-seahawks": 326,
         "kalshi-buffalo-bills-chicago-bears": 476,
         "kalshi-atlanta-falcons-washington-commanders": 268,
-        "kalshi-new-orleans-saints-tampa-bay-buccaneers": 7,
+        "kalshi-new-orleans-saints-tampa-bay-buccaneers": 141,
         "kalshi-baltimore-ravens-pittsburgh-steelers": 288,
-        "kalshi-cleveland-browns-new-york-giants": 210,
+        "kalshi-cleveland-browns-new-york-giants": 212,
         "kalshi-carolina-panthers-cincinnati-bengals": 405,
         "kalshi-indianapolis-colts-tennessee-titans": 282,
-        "kalshi-houston-texans-jacksonville-jaguars": 187,
+        "kalshi-houston-texans-jacksonville-jaguars": 188,
         "kalshi-green-bay-packers-miami-dolphins": 195,
-        "kalshi-arizona-cardinals-new-york-jets": 235,
+        "kalshi-arizona-cardinals-new-york-jets": 254,
         "kalshi-denver-broncos-las-vegas-raiders": 396,
-        "kalshi-dallas-cowboys-los-angeles-rams": 303,
+        "kalshi-dallas-cowboys-los-angeles-rams": 319,
         "kalshi-detroit-lions-minnesota-vikings": 338
       }
     },
@@ -769,24 +769,6 @@
       "changedAt": "2026-12-16T19:44:00.791Z"
     },
     {
-      "id": "nfl:stale",
-      "sport": "nfl",
-      "code": "stale",
-      "severity": "critical",
-      "message": "Feed is 216 minutes old.",
-      "firstSeen": "2026-12-16T19:44:00.791Z",
-      "changedAt": "2026-12-16T21:50:55.727Z"
-    },
-    {
-      "id": "nfl:native-quotes-stale",
-      "sport": "nfl",
-      "code": "native-quotes-stale",
-      "severity": "warning",
-      "message": "5803 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2026-12-16T19:44:00.791Z",
-      "changedAt": "2026-12-16T19:44:00.791Z"
-    },
-    {
       "id": "mlb:settlement-backlog",
       "sport": "mlb",
       "code": "settlement-backlog",
@@ -843,24 +825,12 @@
   ],
   "resolved": [
     {
-      "id": "mlb:stale",
-      "resolvedAt": "2026-12-16T21:51:01.498Z"
+      "id": "nfl:stale",
+      "resolvedAt": "2026-12-16T21:51:15.395Z"
     },
     {
-      "id": "ncaaf:stale",
-      "resolvedAt": "2026-12-16T21:51:01.498Z"
-    },
-    {
-      "id": "ncaaf:native-quotes-stale",
-      "resolvedAt": "2026-12-16T21:51:01.498Z"
-    },
-    {
-      "id": "ufc:stale",
-      "resolvedAt": "2026-12-16T21:51:01.498Z"
-    },
-    {
-      "id": "archive:stale",
-      "resolvedAt": "2026-12-16T21:51:01.498Z"
+      "id": "nfl:native-quotes-stale",
+      "resolvedAt": "2026-12-16T21:51:15.395Z"
     }
   ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/49913594244",
@@ -880,6 +850,10 @@
     "ufc": {
       "ok": true,
       "at": "2026-12-16T21:51:01.478240+00:00"
+    },
+    "nfl": {
+      "ok": true,
+      "at": "2026-12-16T21:51:15.374883+00:00"
     }
   }
 }
