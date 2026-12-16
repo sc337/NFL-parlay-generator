@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-16T05:53:12.684Z",
+  "updated_at": "2026-12-16T07:29:13.659Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-12-16T05:52:35.194972+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 97,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -15,20 +15,20 @@
       "playerCounts": {}
     },
     "nba": {
-      "snapshotAt": "2026-12-16T05:52:41.246820+00:00",
-      "ageMinutes": 1,
-      "markets": 2958,
-      "quotedMarkets": 2958,
+      "snapshotAt": "2026-12-16T07:29:03.672587+00:00",
+      "ageMinutes": 0,
+      "markets": 3169,
+      "quotedMarkets": 3169,
       "expiredQuotes": 0,
-      "playerMarkets": 1380,
+      "playerMarkets": 1478,
       "families": {
         "moneyline": 68,
-        "spread": 794,
-        "total": 716,
+        "spread": 860,
+        "total": 763,
         "points": 306,
         "rebounds": 324,
         "assists": 196,
-        "threes": 322,
+        "threes": 420,
         "pra": 174,
         "double_double": 50,
         "triple_double": 8
@@ -120,7 +120,7 @@
         },
         {
           "id": "401910128",
-          "time": "2026-12-17T01:30:00+00:00"
+          "time": "2026-12-17T01:30Z"
         },
         {
           "id": "401910126",
@@ -144,7 +144,7 @@
         },
         {
           "id": "401910122",
-          "time": "2026-12-17T00:30:00+00:00"
+          "time": "2026-12-17T00:30Z"
         },
         {
           "id": "401910121",
@@ -160,29 +160,30 @@
         },
         {
           "id": "401910118",
-          "time": "2026-12-17T00:00:00+00:00"
+          "time": "2026-12-17T00:00Z"
         },
         {
           "id": "401910120",
-          "time": "2026-12-17T00:00:00+00:00"
+          "time": "2026-12-17T00:00Z"
         },
         {
           "id": "401910127",
-          "time": "2026-12-17T01:00:00+00:00"
+          "time": "2026-12-17T01:00Z"
         }
       ],
       "playerCounts": {
         "401910118": 500,
         "401910119": 472,
+        "401910122": 98,
         "401910125": 408
       }
     },
     "ncaaf": {
       "snapshotAt": "2026-12-16T05:52:41.050750+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 97,
       "markets": 1363,
       "quotedMarkets": 1363,
-      "expiredQuotes": 0,
+      "expiredQuotes": 1363,
       "playerMarkets": 0,
       "families": {
         "moneyline": 82,
@@ -323,10 +324,10 @@
     },
     "nfl": {
       "snapshotAt": "2026-12-16T05:52:41.530120+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 97,
       "markets": 4872,
       "quotedMarkets": 4872,
-      "expiredQuotes": 0,
+      "expiredQuotes": 4872,
       "playerMarkets": 3370,
       "families": {
         "h2h": 64,
@@ -490,10 +491,10 @@
     },
     "nhl": {
       "snapshotAt": "2026-12-16T05:52:35.223622+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 97,
       "markets": 628,
       "quotedMarkets": 628,
-      "expiredQuotes": 0,
+      "expiredQuotes": 628,
       "playerMarkets": 0,
       "families": {
         "moneyline": 106,
@@ -718,7 +719,7 @@
     },
     "ufc": {
       "snapshotAt": "2026-12-16T05:52:33.961356+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 97,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -729,6 +730,105 @@
     }
   },
   "alerts": [
+    {
+      "id": "mlb:stale",
+      "sport": "mlb",
+      "code": "stale",
+      "severity": "warning",
+      "message": "Feed is 97 minutes old.",
+      "firstSeen": "2026-12-16T07:29:13.659Z",
+      "changedAt": "2026-12-16T07:29:13.659Z"
+    },
+    {
+      "id": "ncaaf:stale",
+      "sport": "ncaaf",
+      "code": "stale",
+      "severity": "warning",
+      "message": "Feed is 97 minutes old.",
+      "firstSeen": "2026-12-16T07:29:13.659Z",
+      "changedAt": "2026-12-16T07:29:13.659Z"
+    },
+    {
+      "id": "ncaaf:native-quotes-stale",
+      "sport": "ncaaf",
+      "code": "native-quotes-stale",
+      "severity": "warning",
+      "message": "1363 individual quotes expired; aggregate refresh time is not price freshness.",
+      "firstSeen": "2026-12-16T07:29:13.659Z",
+      "changedAt": "2026-12-16T07:29:13.659Z"
+    },
+    {
+      "id": "nfl:stale",
+      "sport": "nfl",
+      "code": "stale",
+      "severity": "warning",
+      "message": "Feed is 97 minutes old.",
+      "firstSeen": "2026-12-16T07:29:13.659Z",
+      "changedAt": "2026-12-16T07:29:13.659Z"
+    },
+    {
+      "id": "nfl:native-quotes-stale",
+      "sport": "nfl",
+      "code": "native-quotes-stale",
+      "severity": "warning",
+      "message": "4872 individual quotes expired; aggregate refresh time is not price freshness.",
+      "firstSeen": "2026-12-16T07:29:13.659Z",
+      "changedAt": "2026-12-16T07:29:13.659Z"
+    },
+    {
+      "id": "nhl:stale",
+      "sport": "nhl",
+      "code": "stale",
+      "severity": "warning",
+      "message": "Feed is 97 minutes old.",
+      "firstSeen": "2026-12-16T07:29:13.659Z",
+      "changedAt": "2026-12-16T07:29:13.659Z"
+    },
+    {
+      "id": "nhl:native-quotes-stale",
+      "sport": "nhl",
+      "code": "native-quotes-stale",
+      "severity": "warning",
+      "message": "628 individual quotes expired; aggregate refresh time is not price freshness.",
+      "firstSeen": "2026-12-16T07:29:13.659Z",
+      "changedAt": "2026-12-16T07:29:13.659Z"
+    },
+    {
+      "id": "ufc:stale",
+      "sport": "ufc",
+      "code": "stale",
+      "severity": "warning",
+      "message": "Feed is 97 minutes old.",
+      "firstSeen": "2026-12-16T07:29:13.659Z",
+      "changedAt": "2026-12-16T07:29:13.659Z"
+    },
+    {
+      "id": "ncaaf:worker-overdue",
+      "sport": "ncaaf",
+      "code": "worker-overdue",
+      "severity": "warning",
+      "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
+      "firstSeen": "2026-12-16T07:29:13.659Z",
+      "changedAt": "2026-12-16T07:29:13.659Z"
+    },
+    {
+      "id": "nfl:worker-overdue",
+      "sport": "nfl",
+      "code": "worker-overdue",
+      "severity": "warning",
+      "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
+      "firstSeen": "2026-12-16T07:29:13.659Z",
+      "changedAt": "2026-12-16T07:29:13.659Z"
+    },
+    {
+      "id": "nhl:worker-overdue",
+      "sport": "nhl",
+      "code": "worker-overdue",
+      "severity": "warning",
+      "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
+      "firstSeen": "2026-12-16T07:29:13.659Z",
+      "changedAt": "2026-12-16T07:29:13.659Z"
+    },
     {
       "id": "mlb:settlement-backlog",
       "sport": "mlb",
@@ -782,10 +882,19 @@
       "message": "680 of 680 pending forecasts are more than 24 hours past event start. Review settlement attempts and source coverage.",
       "firstSeen": "2026-11-19T22:14:53.773Z",
       "changedAt": "2026-11-19T22:14:53.773Z"
+    },
+    {
+      "id": "archive:stale",
+      "sport": null,
+      "code": "archive-stale",
+      "severity": "warning",
+      "message": "Daily recommendation archive has not refreshed successfully.",
+      "firstSeen": "2026-12-16T07:29:13.659Z",
+      "changedAt": "2026-12-16T07:29:13.659Z"
     }
   ],
   "resolved": [],
-  "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/49684288768",
+  "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/49744052507",
   "refreshResults": {
     "mlb": {
       "ok": true,
@@ -809,7 +918,7 @@
     },
     "nba": {
       "ok": true,
-      "at": "2026-12-16T05:52:48.551002+00:00"
+      "at": "2026-12-16T07:29:13.637084+00:00"
     }
   }
 }
