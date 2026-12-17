@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-17T15:07:50.347Z",
+  "updated_at": "2026-12-17T15:07:56.234Z",
   "status": "warning",
   "sports": {
     "mlb": {
@@ -496,19 +496,16 @@
       }
     },
     "nhl": {
-      "snapshotAt": "2026-12-17T14:57:54.344320+00:00",
-      "ageMinutes": 10,
-      "markets": 2708,
-      "quotedMarkets": 2708,
+      "snapshotAt": "2026-12-17T15:07:54.443776+00:00",
+      "ageMinutes": 0,
+      "markets": 750,
+      "quotedMarkets": 750,
       "expiredQuotes": 0,
-      "playerMarkets": 1958,
+      "playerMarkets": 0,
       "families": {
         "moneyline": 98,
         "spread": 200,
-        "total": 452,
-        "goals": 864,
-        "assists": 476,
-        "points": 618
+        "total": 452
       },
       "futureEvents": [
         {
@@ -733,6 +730,15 @@
   },
   "alerts": [
     {
+      "id": "nhl:props-missing",
+      "sport": "nhl",
+      "code": "props-missing",
+      "severity": "warning",
+      "message": "Player props disappeared for games that still have team markets.",
+      "firstSeen": "2026-12-17T15:07:56.234Z",
+      "changedAt": "2026-12-17T15:07:56.234Z"
+    },
+    {
       "id": "mlb:settlement-backlog",
       "sport": "mlb",
       "code": "settlement-backlog",
@@ -796,7 +802,7 @@
     },
     "nhl": {
       "ok": true,
-      "at": "2026-12-17T14:57:58.881219+00:00"
+      "at": "2026-12-17T15:07:56.214966+00:00"
     },
     "mlb": {
       "ok": true,
