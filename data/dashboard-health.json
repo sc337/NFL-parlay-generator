@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-17T10:07:48.676Z",
+  "updated_at": "2026-12-17T10:07:58.070Z",
   "status": "warning",
   "sports": {
     "mlb": {
@@ -495,11 +495,11 @@
       }
     },
     "nhl": {
-      "snapshotAt": "2026-12-17T08:35:57.310245+00:00",
-      "ageMinutes": 92,
+      "snapshotAt": "2026-12-17T10:07:55.375166+00:00",
+      "ageMinutes": 0,
       "markets": 764,
       "quotedMarkets": 764,
-      "expiredQuotes": 764,
+      "expiredQuotes": 0,
       "playerMarkets": 0,
       "families": {
         "moneyline": 98,
@@ -765,24 +765,6 @@
       "changedAt": "2026-12-17T10:07:48.676Z"
     },
     {
-      "id": "nhl:stale",
-      "sport": "nhl",
-      "code": "stale",
-      "severity": "warning",
-      "message": "Feed is 92 minutes old.",
-      "firstSeen": "2026-12-17T10:07:48.676Z",
-      "changedAt": "2026-12-17T10:07:48.676Z"
-    },
-    {
-      "id": "nhl:native-quotes-stale",
-      "sport": "nhl",
-      "code": "native-quotes-stale",
-      "severity": "warning",
-      "message": "764 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2026-12-17T10:07:48.676Z",
-      "changedAt": "2026-12-17T10:07:48.676Z"
-    },
-    {
       "id": "ufc:stale",
       "sport": "ufc",
       "code": "stale",
@@ -803,15 +785,6 @@
     {
       "id": "nfl:worker-overdue",
       "sport": "nfl",
-      "code": "worker-overdue",
-      "severity": "warning",
-      "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
-      "firstSeen": "2026-12-17T10:07:48.676Z",
-      "changedAt": "2026-12-17T10:07:48.676Z"
-    },
-    {
-      "id": "nhl:worker-overdue",
-      "sport": "nhl",
       "code": "worker-overdue",
       "severity": "warning",
       "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
@@ -882,7 +855,20 @@
       "changedAt": "2026-12-17T10:07:48.676Z"
     }
   ],
-  "resolved": [],
+  "resolved": [
+    {
+      "id": "nhl:stale",
+      "resolvedAt": "2026-12-17T10:07:58.070Z"
+    },
+    {
+      "id": "nhl:native-quotes-stale",
+      "resolvedAt": "2026-12-17T10:07:58.070Z"
+    },
+    {
+      "id": "nhl:worker-overdue",
+      "resolvedAt": "2026-12-17T10:07:58.070Z"
+    }
+  ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/50027830743",
   "refreshResults": {
     "mlb": {
@@ -899,7 +885,7 @@
     },
     "nhl": {
       "ok": true,
-      "at": "2026-12-17T08:38:12.962010+00:00"
+      "at": "2026-12-17T10:07:58.046031+00:00"
     },
     "ufc": {
       "ok": true,
