@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-18T01:56:30.927Z",
+  "updated_at": "2026-12-18T02:03:46.765Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-12-18T01:54:16.709930+00:00",
-      "ageMinutes": 2,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -16,24 +16,22 @@
     },
     "nba": {
       "snapshotAt": "2026-12-18T01:54:17.023466+00:00",
-      "ageMinutes": 2,
-      "markets": 3294,
-      "quotedMarkets": 3294,
+      "ageMinutes": 9,
+      "markets": 2504,
+      "quotedMarkets": 2504,
       "expiredQuotes": 0,
-      "playerMarkets": 1580,
+      "playerMarkets": 916,
       "families": {
-        "moneyline": 72,
-        "spread": 872,
-        "total": 770,
-        "points": 286,
-        "rebounds": 326,
-        "assists": 262,
-        "threes": 300,
-        "pra": 182,
-        "double_double": 62,
-        "triple_double": 18,
-        "blocks": 20,
-        "steals": 124
+        "moneyline": 70,
+        "spread": 806,
+        "total": 712,
+        "points": 186,
+        "rebounds": 214,
+        "assists": 182,
+        "threes": 178,
+        "pra": 112,
+        "double_double": 36,
+        "triple_double": 8
       },
       "futureEvents": [
         {
@@ -175,14 +173,9 @@
         {
           "id": "401910133",
           "time": "2026-12-19T00:00Z"
-        },
-        {
-          "id": "401910132",
-          "time": "2026-12-18T02:00Z"
         }
       ],
       "playerCounts": {
-        "401910132": 664,
         "401910135": 240,
         "401910137": 196,
         "401910143": 480
@@ -190,7 +183,7 @@
     },
     "ncaaf": {
       "snapshotAt": "2026-12-18T01:54:20.818684+00:00",
-      "ageMinutes": 2,
+      "ageMinutes": 9,
       "markets": 1768,
       "quotedMarkets": 1768,
       "expiredQuotes": 0,
@@ -354,7 +347,7 @@
     },
     "nfl": {
       "snapshotAt": "2026-12-18T01:56:08.538166+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 8,
       "markets": 7218,
       "quotedMarkets": 7218,
       "expiredQuotes": 0,
@@ -516,16 +509,16 @@
       }
     },
     "nhl": {
-      "snapshotAt": "2026-12-18T01:53:43.574980+00:00",
-      "ageMinutes": 3,
-      "markets": 677,
-      "quotedMarkets": 677,
+      "snapshotAt": "2026-12-18T02:03:43.371473+00:00",
+      "ageMinutes": 0,
+      "markets": 651,
+      "quotedMarkets": 651,
       "expiredQuotes": 0,
       "playerMarkets": 0,
       "families": {
-        "moneyline": 85,
-        "spread": 182,
-        "total": 410
+        "moneyline": 83,
+        "spread": 174,
+        "total": 394
       },
       "futureEvents": [
         {
@@ -691,19 +684,13 @@
         {
           "id": "401891810",
           "time": "2026-12-18T18:00:00+00:00"
-        },
-        {
-          "id": "401892953",
-          "time": "2026-12-18T02:00Z"
         }
       ],
-      "playerCounts": {
-        "401892953": 242
-      }
+      "playerCounts": {}
     },
     "ufc": {
       "snapshotAt": "2026-12-18T01:54:15.882727+00:00",
-      "ageMinutes": 2,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -714,15 +701,6 @@
     }
   },
   "alerts": [
-    {
-      "id": "nhl:props-missing",
-      "sport": "nhl",
-      "code": "props-missing",
-      "severity": "warning",
-      "message": "Player props disappeared for games that still have team markets.",
-      "firstSeen": "2026-12-17T15:07:56.234Z",
-      "changedAt": "2026-12-17T15:07:56.234Z"
-    },
     {
       "id": "mlb:settlement-backlog",
       "sport": "mlb",
@@ -778,7 +756,12 @@
       "changedAt": "2026-11-19T22:14:53.773Z"
     }
   ],
-  "resolved": [],
+  "resolved": [
+    {
+      "id": "nhl:props-missing",
+      "resolvedAt": "2026-12-18T02:03:46.765Z"
+    }
+  ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/50160557726",
   "refreshResults": {
     "nba": {
@@ -800,6 +783,10 @@
     "nfl": {
       "ok": true,
       "at": "2026-12-18T01:56:30.908657+00:00"
+    },
+    "nhl": {
+      "ok": true,
+      "at": "2026-12-18T02:03:46.743903+00:00"
     }
   }
 }
