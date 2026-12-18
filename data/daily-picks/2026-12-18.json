@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "America/Los_Angeles",
   "day": "2026-12-18",
-  "updated_at": "2026-12-18T14:23:36.963Z",
+  "updated_at": "2026-12-18T15:24:40.905Z",
   "sports": {
     "mlb": {
       "captured": 0,
@@ -26,11 +26,15 @@
           "reason": "No qualifying build"
         }
       ],
-      "snapshotAt": "2026-12-18T14:06:20.724515+00:00"
+      "snapshotAt": "2026-12-18T15:23:55.165206+00:00"
     },
     "nba": {
-      "captured": 3,
-      "passes": [],
+      "captured": 0,
+      "passes": [
+        {
+          "reason": "Feed stale or timestamp invalid"
+        }
+      ],
       "snapshotAt": "2026-12-18T14:06:49.524483+00:00"
     },
     "ncaaf": {
@@ -55,7 +59,7 @@
           "reason": "No qualifying build"
         }
       ],
-      "snapshotAt": "2026-12-18T14:06:25.132631+00:00"
+      "snapshotAt": "2026-12-18T15:23:34.444404+00:00"
     },
     "nfl": {
       "captured": 4,
@@ -109,7 +113,7 @@
           "reason": "No qualifying build"
         }
       ],
-      "snapshotAt": "2026-12-18T14:09:19.726715+00:00"
+      "snapshotAt": "2026-12-18T15:23:54.426002+00:00"
     },
     "nhl": {
       "captured": 0,
@@ -133,7 +137,7 @@
           "reason": "No qualifying build"
         }
       ],
-      "snapshotAt": "2026-12-18T14:05:00.398486+00:00"
+      "snapshotAt": "2026-12-18T15:23:55.510138+00:00"
     },
     "ufc": {
       "captured": 0,
@@ -157,7 +161,7 @@
           "reason": "No qualifying build"
         }
       ],
-      "snapshotAt": "2026-12-18T14:06:19.947715+00:00"
+      "snapshotAt": "2026-12-18T15:23:55.948901+00:00"
     }
   },
   "records": [
@@ -2220,6 +2224,138 @@
           "isAltLine": false,
           "altReferenceLine": 5.5,
           "altDistance": 0,
+          "result": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "id": "2026-12-18|nfl|multi|Balanced|3||learning-20261019|bc66c22f66e98b99",
+      "day": "2026-12-18",
+      "sport": "nfl",
+      "mode": "multi",
+      "profile": "Balanced",
+      "requestedLegs": 3,
+      "actualLegs": 3,
+      "filters": {
+        "lines": "standard",
+        "date": "all",
+        "card": null,
+        "gameId": null
+      },
+      "capturedAt": "2026-12-18T15:24:40.905Z",
+      "snapshotAt": "2026-12-18T15:23:54.426002+00:00",
+      "sourceVersion": "34d15015240ff630303a7771377e726556c2eb63",
+      "priceEstimate": 288,
+      "priceNote": "Combined exchange reference asks; excludes fees.",
+      "risk": {
+        "modelP": 0.4255679395036907,
+        "conservativeP": 0.32893133277136394,
+        "profile": "Conservative",
+        "method": "Product of leg estimates; assumes independence",
+        "scenario": null,
+        "bounds": {
+          "lower": 0.2590521966805208,
+          "upper": 0.7144070472724674,
+          "method": "Dependence bounds; joint model unvalidated"
+        },
+        "version": "learning-20261019"
+      },
+      "legs": [
+        {
+          "id": "nfl|KXNFLPASSTDS-26DEC20DENLV-LVFMENDOZA15-2|no",
+          "ticker": "KXNFLPASSTDS-26DEC20DENLV-LVFMENDOZA15-2",
+          "side": "no",
+          "eventId": "kalshi-denver-broncos-las-vegas-raiders",
+          "event": "Denver Broncos @ Las Vegas Raiders",
+          "eventTime": "2026-12-20T21:25:00Z",
+          "closeTime": "2026-12-20T21:25:00Z",
+          "selection": "Fernando Mendoza Under 1.5 passing touchdowns",
+          "market": "player_pass_tds",
+          "line": 1.5,
+          "player": "Fernando Mendoza",
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.64,
+          "referenceAmericanOdds": -178,
+          "marketP": 0.63,
+          "modelP": 0.8003980505680971,
+          "rawModelP": 0.8003980505680971,
+          "coverage": 0.55,
+          "confidence": 43,
+          "forecastType": "market_supported",
+          "projectedLine": 0.8168421052631579,
+          "projectedTotal": null,
+          "projectedMargin": null,
+          "projectedAway": null,
+          "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        },
+        {
+          "id": "nfl|KXNFLREC-26DEC19SEAPHI-PHISBARKLEY26-2|no",
+          "ticker": "KXNFLREC-26DEC19SEAPHI-PHISBARKLEY26-2",
+          "side": "no",
+          "eventId": "kalshi-philadelphia-eagles-seattle-seahawks",
+          "event": "Seattle Seahawks @ Philadelphia Eagles",
+          "eventTime": "2026-12-19T22:00:00Z",
+          "closeTime": "2026-12-19T22:00:00Z",
+          "selection": "Saquon Barkley Under 1.5 receptions",
+          "market": "player_receptions",
+          "line": 1.5,
+          "player": "Saquon Barkley",
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.6599999999999999,
+          "referenceAmericanOdds": -194,
+          "marketP": 0.655,
+          "modelP": 0.7442470988399564,
+          "rawModelP": 0.7442470988399564,
+          "coverage": 0.55,
+          "confidence": 44,
+          "forecastType": "market_supported",
+          "projectedLine": 0.5066666666666666,
+          "projectedTotal": null,
+          "projectedMargin": null,
+          "projectedAway": null,
+          "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
+          "result": null
+        },
+        {
+          "id": "nfl|KXNFLREC-26DEC20INDTEN-INDJTAYLOR28-3|yes",
+          "ticker": "KXNFLREC-26DEC20INDTEN-INDJTAYLOR28-3",
+          "side": "yes",
+          "eventId": "kalshi-indianapolis-colts-tennessee-titans",
+          "event": "Indianapolis Colts @ Tennessee Titans",
+          "eventTime": "2026-12-20T18:00:00Z",
+          "closeTime": "2026-12-20T18:00:00Z",
+          "selection": "Jonathan Taylor Over 2.5 receptions",
+          "market": "player_receptions",
+          "line": 2.5,
+          "player": "Jonathan Taylor",
+          "settlement": null,
+          "referenceOnly": false,
+          "ask": 0.61,
+          "referenceAmericanOdds": -156,
+          "marketP": 0.585,
+          "modelP": 0.7144070472724674,
+          "rawModelP": 0.7144070472724674,
+          "coverage": 0.55,
+          "confidence": 56,
+          "forecastType": "market_supported",
+          "projectedLine": 3.4690909090909097,
+          "projectedTotal": null,
+          "projectedMargin": null,
+          "projectedAway": null,
+          "projectedHome": null,
+          "isAltLine": false,
+          "altReferenceLine": null,
+          "altDistance": null,
           "result": null
         }
       ],
