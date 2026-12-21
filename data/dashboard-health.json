@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-21T15:49:12.293Z",
+  "updated_at": "2026-12-21T15:49:33.813Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-12-21T15:48:54.061516+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 1,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -15,16 +15,25 @@
       "playerCounts": {}
     },
     "nba": {
-      "snapshotAt": "2026-12-21T14:29:44.512261+00:00",
-      "ageMinutes": 79,
-      "markets": 612,
-      "quotedMarkets": 612,
-      "expiredQuotes": 612,
-      "playerMarkets": 0,
+      "snapshotAt": "2026-12-21T15:49:07.934665+00:00",
+      "ageMinutes": 0,
+      "markets": 6388,
+      "quotedMarkets": 6388,
+      "expiredQuotes": 0,
+      "playerMarkets": 5084,
       "families": {
-        "moneyline": 76,
-        "spread": 284,
-        "total": 252
+        "moneyline": 56,
+        "spread": 660,
+        "total": 588,
+        "points": 774,
+        "rebounds": 838,
+        "assists": 684,
+        "threes": 908,
+        "pra": 604,
+        "double_double": 174,
+        "triple_double": 74,
+        "steals": 832,
+        "blocks": 196
       },
       "futureEvents": [
         {
@@ -101,7 +110,7 @@
         },
         {
           "id": "401910167",
-          "time": "2026-12-22T03:00:00+00:00"
+          "time": "2026-12-22T03:00Z"
         },
         {
           "id": "401910171",
@@ -113,11 +122,11 @@
         },
         {
           "id": "401910165",
-          "time": "2026-12-22T01:00:00+00:00"
+          "time": "2026-12-22T01:00Z"
         },
         {
           "id": "401910163",
-          "time": "2026-12-22T00:30:00+00:00"
+          "time": "2026-12-22T00:30Z"
         },
         {
           "id": "401910161",
@@ -125,7 +134,7 @@
         },
         {
           "id": "401910162",
-          "time": "2026-12-22T00:30:00+00:00"
+          "time": "2026-12-22T00:30Z"
         },
         {
           "id": "401910164",
@@ -133,22 +142,29 @@
         },
         {
           "id": "401910160",
-          "time": "2026-12-22T00:00:00+00:00"
+          "time": "2026-12-22T00:00Z"
         },
         {
           "id": "401910159",
-          "time": "2026-12-22T00:00:00+00:00"
+          "time": "2026-12-22T00:00Z"
         }
       ],
       "playerCounts": {
-        "401910160": 168,
-        "401910163": 552,
-        "401910164": 482
+        "401910159": 548,
+        "401910160": 530,
+        "401910161": 570,
+        "401910162": 492,
+        "401910163": 568,
+        "401910164": 482,
+        "401910165": 574,
+        "401910166": 302,
+        "401910167": 420,
+        "401910168": 598
       }
     },
     "ncaaf": {
       "snapshotAt": "2026-12-21T15:49:00.428575+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 1,
       "markets": 2048,
       "quotedMarkets": 2048,
       "expiredQuotes": 0,
@@ -304,7 +320,7 @@
     },
     "nfl": {
       "snapshotAt": "2026-12-21T15:48:47.172619+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 1,
       "markets": 3162,
       "quotedMarkets": 3162,
       "expiredQuotes": 0,
@@ -553,7 +569,7 @@
     },
     "ufc": {
       "snapshotAt": "2026-12-21T15:48:52.333707+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 1,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -565,33 +581,6 @@
   },
   "alerts": [
     {
-      "id": "nba:stale",
-      "sport": "nba",
-      "code": "stale",
-      "severity": "warning",
-      "message": "Feed is 79 minutes old.",
-      "firstSeen": "2026-12-21T15:48:42.667Z",
-      "changedAt": "2026-12-21T15:48:42.667Z"
-    },
-    {
-      "id": "nba:props-missing",
-      "sport": "nba",
-      "code": "props-missing",
-      "severity": "warning",
-      "message": "Player props disappeared for games that still have team markets.",
-      "firstSeen": "2026-12-21T08:13:12.729Z",
-      "changedAt": "2026-12-21T08:13:12.729Z"
-    },
-    {
-      "id": "nba:native-quotes-stale",
-      "sport": "nba",
-      "code": "native-quotes-stale",
-      "severity": "warning",
-      "message": "612 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2026-12-21T08:13:12.729Z",
-      "changedAt": "2026-12-21T08:13:12.729Z"
-    },
-    {
       "id": "nhl:native-quotes-stale",
       "sport": "nhl",
       "code": "native-quotes-stale",
@@ -599,15 +588,6 @@
       "message": "484 individual quotes expired; aggregate refresh time is not price freshness.",
       "firstSeen": "2026-12-21T14:29:47.309Z",
       "changedAt": "2026-12-21T14:29:47.309Z"
-    },
-    {
-      "id": "nba:worker-overdue",
-      "sport": "nba",
-      "code": "worker-overdue",
-      "severity": "warning",
-      "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
-      "firstSeen": "2026-12-21T15:48:42.667Z",
-      "changedAt": "2026-12-21T15:48:42.667Z"
     },
     {
       "id": "pipeline:evaluation-stale",
@@ -675,35 +655,27 @@
   ],
   "resolved": [
     {
-      "id": "mlb:stale",
-      "resolvedAt": "2026-12-21T15:49:12.293Z"
+      "id": "nba:stale",
+      "resolvedAt": "2026-12-21T15:49:33.813Z"
     },
     {
-      "id": "ncaaf:stale",
-      "resolvedAt": "2026-12-21T15:49:12.293Z"
+      "id": "nba:props-missing",
+      "resolvedAt": "2026-12-21T15:49:33.813Z"
     },
     {
-      "id": "ncaaf:native-quotes-stale",
-      "resolvedAt": "2026-12-21T15:49:12.293Z"
+      "id": "nba:native-quotes-stale",
+      "resolvedAt": "2026-12-21T15:49:33.813Z"
     },
     {
-      "id": "ufc:stale",
-      "resolvedAt": "2026-12-21T15:49:12.293Z"
-    },
-    {
-      "id": "ncaaf:worker-overdue",
-      "resolvedAt": "2026-12-21T15:49:12.293Z"
-    },
-    {
-      "id": "archive:stale",
-      "resolvedAt": "2026-12-21T15:49:12.293Z"
+      "id": "nba:worker-overdue",
+      "resolvedAt": "2026-12-21T15:49:33.813Z"
     }
   ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/50838195235",
   "refreshResults": {
     "nba": {
       "ok": true,
-      "at": "2026-12-21T14:29:47.286187+00:00"
+      "at": "2026-12-21T15:49:33.787852+00:00"
     },
     "mlb": {
       "ok": true,
