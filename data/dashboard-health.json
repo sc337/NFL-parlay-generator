@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-22T08:50:02.969Z",
+  "updated_at": "2026-12-22T08:58:02.218Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-12-22T08:48:16.676999+00:00",
-      "ageMinutes": 2,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -16,7 +16,7 @@
     },
     "nba": {
       "snapshotAt": "2026-12-22T08:48:13.305987+00:00",
-      "ageMinutes": 2,
+      "ageMinutes": 10,
       "markets": 1694,
       "quotedMarkets": 1694,
       "expiredQuotes": 1670,
@@ -182,7 +182,7 @@
     },
     "ncaaf": {
       "snapshotAt": "2026-12-22T08:48:21.121593+00:00",
-      "ageMinutes": 2,
+      "ageMinutes": 10,
       "markets": 2037,
       "quotedMarkets": 2037,
       "expiredQuotes": 0,
@@ -330,7 +330,7 @@
     },
     "nfl": {
       "snapshotAt": "2026-12-22T08:49:38.024737+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 8,
       "markets": 3419,
       "quotedMarkets": 3419,
       "expiredQuotes": 0,
@@ -471,16 +471,16 @@
       }
     },
     "nhl": {
-      "snapshotAt": "2026-12-22T08:47:58.692155+00:00",
-      "ageMinutes": 2,
-      "markets": 422,
-      "quotedMarkets": 422,
-      "expiredQuotes": 356,
+      "snapshotAt": "2026-12-22T08:57:59.044495+00:00",
+      "ageMinutes": 0,
+      "markets": 364,
+      "quotedMarkets": 364,
+      "expiredQuotes": 0,
       "playerMarkets": 0,
       "families": {
-        "moneyline": 94,
-        "spread": 110,
-        "total": 218
+        "moneyline": 72,
+        "spread": 94,
+        "total": 198
       },
       "futureEvents": [
         {
@@ -585,19 +585,19 @@
         },
         {
           "id": "401892993",
-          "time": "2026-12-23T02:30:00+00:00"
+          "time": "2026-12-23T02:30Z"
         },
         {
           "id": "401892992",
-          "time": "2026-12-23T02:40:00+00:00"
+          "time": "2026-12-23T02:40Z"
         },
         {
           "id": "401892991",
-          "time": "2026-12-23T01:00:00+00:00"
+          "time": "2026-12-23T01:00Z"
         },
         {
           "id": "401892990",
-          "time": "2026-12-23T01:00:00+00:00"
+          "time": "2026-12-23T01:00Z"
         },
         {
           "id": "401892989",
@@ -605,11 +605,11 @@
         },
         {
           "id": "401892988",
-          "time": "2026-12-23T00:00:00+00:00"
+          "time": "2026-12-23T00:00Z"
         },
         {
           "id": "401892985",
-          "time": "2026-12-23T00:00:00+00:00"
+          "time": "2026-12-23T00:00Z"
         },
         {
           "id": "401892984",
@@ -617,7 +617,7 @@
         },
         {
           "id": "401892987",
-          "time": "2026-12-23T00:00:00+00:00"
+          "time": "2026-12-23T00:00Z"
         },
         {
           "id": "401892983",
@@ -632,7 +632,7 @@
     },
     "ufc": {
       "snapshotAt": "2026-12-22T08:48:15.831242+00:00",
-      "ageMinutes": 2,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -651,15 +651,6 @@
       "message": "1670 individual quotes expired; aggregate refresh time is not price freshness.",
       "firstSeen": "2026-12-22T06:08:02.213Z",
       "changedAt": "2026-12-22T06:08:02.213Z"
-    },
-    {
-      "id": "nhl:native-quotes-stale",
-      "sport": "nhl",
-      "code": "native-quotes-stale",
-      "severity": "warning",
-      "message": "356 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2026-12-22T08:48:01.955Z",
-      "changedAt": "2026-12-22T08:48:01.955Z"
     },
     {
       "id": "mlb:settlement-backlog",
@@ -716,12 +707,17 @@
       "changedAt": "2026-11-19T22:14:53.773Z"
     }
   ],
-  "resolved": [],
+  "resolved": [
+    {
+      "id": "nhl:native-quotes-stale",
+      "resolvedAt": "2026-12-22T08:58:02.218Z"
+    }
+  ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/50967780110",
   "refreshResults": {
     "nhl": {
       "ok": true,
-      "at": "2026-12-22T08:48:01.936536+00:00"
+      "at": "2026-12-22T08:58:02.199499+00:00"
     },
     "nba": {
       "ok": true,
