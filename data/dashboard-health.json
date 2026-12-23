@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-23T17:52:24.805Z",
+  "updated_at": "2026-12-23T17:53:00.065Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-12-23T17:42:25.218187+00:00",
-      "ageMinutes": 10,
+      "ageMinutes": 11,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -19,7 +19,7 @@
       "ageMinutes": 10,
       "markets": 10800,
       "quotedMarkets": 10800,
-      "expiredQuotes": 0,
+      "expiredQuotes": 10774,
       "playerMarkets": 8226,
       "families": {
         "moneyline": 68,
@@ -193,7 +193,7 @@
     },
     "ncaaf": {
       "snapshotAt": "2026-12-23T17:42:29.880285+00:00",
-      "ageMinutes": 10,
+      "ageMinutes": 11,
       "markets": 2122,
       "quotedMarkets": 2122,
       "expiredQuotes": 0,
@@ -328,8 +328,8 @@
       "playerCounts": {}
     },
     "nfl": {
-      "snapshotAt": "2026-12-23T17:42:42.694263+00:00",
-      "ageMinutes": 10,
+      "snapshotAt": "2026-12-23T17:52:43.203574+00:00",
+      "ageMinutes": 0,
       "markets": 6740,
       "quotedMarkets": 6740,
       "expiredQuotes": 0,
@@ -340,8 +340,8 @@
         "totals": 612,
         "spreads": 836,
         "rushing": 1258,
-        "receptions": 82,
         "passing": 548,
+        "receptions": 82,
         "passing_tds": 240,
         "completions": 16,
         "receiving": 2806
@@ -372,6 +372,14 @@
           "time": "2026-12-27T01:00:00Z"
         },
         {
+          "id": "kalshi-carolina-panthers-pittsburgh-steelers",
+          "time": "2026-12-27T18:00:00Z"
+        },
+        {
+          "id": "kalshi-atlanta-falcons-tampa-bay-buccaneers",
+          "time": "2026-12-27T18:00:00Z"
+        },
+        {
           "id": "kalshi-new-england-patriots-new-york-jets",
           "time": "2026-12-27T18:00:00Z"
         },
@@ -381,14 +389,6 @@
         },
         {
           "id": "kalshi-baltimore-ravens-cleveland-browns",
-          "time": "2026-12-27T18:00:00Z"
-        },
-        {
-          "id": "kalshi-carolina-panthers-pittsburgh-steelers",
-          "time": "2026-12-27T18:00:00Z"
-        },
-        {
-          "id": "kalshi-atlanta-falcons-tampa-bay-buccaneers",
           "time": "2026-12-27T18:00:00Z"
         },
         {
@@ -483,11 +483,11 @@
         "kalshi-los-angeles-rams-seattle-seahawks": 290,
         "kalshi-cincinnati-bengals-indianapolis-colts": 392,
         "kalshi-minnesota-vikings-washington-commanders": 383,
+        "kalshi-carolina-panthers-pittsburgh-steelers": 395,
+        "kalshi-atlanta-falcons-tampa-bay-buccaneers": 244,
         "kalshi-new-england-patriots-new-york-jets": 373,
         "kalshi-los-angeles-chargers-miami-dolphins": 227,
         "kalshi-baltimore-ravens-cleveland-browns": 231,
-        "kalshi-carolina-panthers-pittsburgh-steelers": 395,
-        "kalshi-atlanta-falcons-tampa-bay-buccaneers": 244,
         "kalshi-arizona-cardinals-new-orleans-saints": 340,
         "kalshi-las-vegas-raiders-tennessee-titans": 285,
         "kalshi-kansas-city-chiefs-san-francisco-49ers": 381,
@@ -496,7 +496,7 @@
     },
     "nhl": {
       "snapshotAt": "2026-12-23T17:52:21.793397+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 1,
       "markets": 138,
       "quotedMarkets": 138,
       "expiredQuotes": 72,
@@ -656,7 +656,7 @@
     },
     "ufc": {
       "snapshotAt": "2026-12-23T17:42:24.236729+00:00",
-      "ageMinutes": 10,
+      "ageMinutes": 11,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -667,6 +667,15 @@
     }
   },
   "alerts": [
+    {
+      "id": "nba:native-quotes-stale",
+      "sport": "nba",
+      "code": "native-quotes-stale",
+      "severity": "warning",
+      "message": "10774 individual quotes expired; aggregate refresh time is not price freshness.",
+      "firstSeen": "2026-12-23T17:53:00.065Z",
+      "changedAt": "2026-12-23T17:53:00.065Z"
+    },
     {
       "id": "nhl:native-quotes-stale",
       "sport": "nhl",
@@ -740,7 +749,7 @@
     },
     "nfl": {
       "ok": true,
-      "at": "2026-12-23T17:43:00.482209+00:00"
+      "at": "2026-12-23T17:53:00.046933+00:00"
     },
     "mlb": {
       "ok": true,
