@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-23T07:23:37.688Z",
+  "updated_at": "2026-12-23T07:23:42.946Z",
   "status": "warning",
   "sports": {
     "mlb": {
@@ -15,11 +15,11 @@
       "playerCounts": {}
     },
     "nba": {
-      "snapshotAt": "2026-12-23T06:09:11.297252+00:00",
-      "ageMinutes": 74,
+      "snapshotAt": "2026-12-23T07:23:32.592889+00:00",
+      "ageMinutes": 0,
       "markets": 1545,
       "quotedMarkets": 1545,
-      "expiredQuotes": 1545,
+      "expiredQuotes": 1426,
       "playerMarkets": 0,
       "families": {
         "moneyline": 104,
@@ -623,15 +623,6 @@
   },
   "alerts": [
     {
-      "id": "nba:stale",
-      "sport": "nba",
-      "code": "stale",
-      "severity": "warning",
-      "message": "Feed is 74 minutes old.",
-      "firstSeen": "2026-12-23T07:23:22.691Z",
-      "changedAt": "2026-12-23T07:23:22.691Z"
-    },
-    {
       "id": "nba:props-missing",
       "sport": "nba",
       "code": "props-missing",
@@ -645,7 +636,7 @@
       "sport": "nba",
       "code": "native-quotes-stale",
       "severity": "warning",
-      "message": "1545 individual quotes expired; aggregate refresh time is not price freshness.",
+      "message": "1426 individual quotes expired; aggregate refresh time is not price freshness.",
       "firstSeen": "2026-12-23T05:19:28.247Z",
       "changedAt": "2026-12-23T05:19:28.247Z"
     },
@@ -679,15 +670,6 @@
     {
       "id": "nfl:worker-overdue",
       "sport": "nfl",
-      "code": "worker-overdue",
-      "severity": "warning",
-      "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
-      "firstSeen": "2026-12-23T07:23:22.691Z",
-      "changedAt": "2026-12-23T07:23:22.691Z"
-    },
-    {
-      "id": "nba:worker-overdue",
-      "sport": "nba",
       "code": "worker-overdue",
       "severity": "warning",
       "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
@@ -751,28 +733,12 @@
   ],
   "resolved": [
     {
-      "id": "mlb:stale",
-      "resolvedAt": "2026-12-23T07:23:37.688Z"
+      "id": "nba:stale",
+      "resolvedAt": "2026-12-23T07:23:42.946Z"
     },
     {
-      "id": "ncaaf:stale",
-      "resolvedAt": "2026-12-23T07:23:37.688Z"
-    },
-    {
-      "id": "ncaaf:native-quotes-stale",
-      "resolvedAt": "2026-12-23T07:23:37.688Z"
-    },
-    {
-      "id": "ufc:stale",
-      "resolvedAt": "2026-12-23T07:23:37.688Z"
-    },
-    {
-      "id": "ncaaf:worker-overdue",
-      "resolvedAt": "2026-12-23T07:23:37.688Z"
-    },
-    {
-      "id": "archive:stale",
-      "resolvedAt": "2026-12-23T07:23:37.688Z"
+      "id": "nba:worker-overdue",
+      "resolvedAt": "2026-12-23T07:23:42.946Z"
     }
   ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/51275293543",
@@ -787,7 +753,7 @@
     },
     "nba": {
       "ok": true,
-      "at": "2026-12-23T06:09:20.408142+00:00"
+      "at": "2026-12-23T07:23:42.923302+00:00"
     },
     "mlb": {
       "ok": true,
