@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-23T19:12:24.961Z",
+  "updated_at": "2026-12-23T19:12:53.457Z",
   "status": "warning",
   "sports": {
     "mlb": {
@@ -19,7 +19,7 @@
       "ageMinutes": 10,
       "markets": 10786,
       "quotedMarkets": 10786,
-      "expiredQuotes": 0,
+      "expiredQuotes": 10764,
       "playerMarkets": 8216,
       "families": {
         "moneyline": 68,
@@ -324,8 +324,8 @@
       "playerCounts": {}
     },
     "nfl": {
-      "snapshotAt": "2026-12-23T19:02:42.391044+00:00",
-      "ageMinutes": 10,
+      "snapshotAt": "2026-12-23T19:12:36.923379+00:00",
+      "ageMinutes": 0,
       "markets": 6738,
       "quotedMarkets": 6738,
       "expiredQuotes": 0,
@@ -338,9 +338,9 @@
         "rushing": 1258,
         "receptions": 82,
         "passing": 548,
-        "passing_tds": 240,
         "completions": 16,
-        "receiving": 2806
+        "receiving": 2806,
+        "passing_tds": 240
       },
       "futureEvents": [
         {
@@ -492,7 +492,7 @@
     },
     "nhl": {
       "snapshotAt": "2026-12-23T19:02:21.944059+00:00",
-      "ageMinutes": 10,
+      "ageMinutes": 11,
       "markets": 138,
       "quotedMarkets": 138,
       "expiredQuotes": 72,
@@ -664,6 +664,15 @@
   },
   "alerts": [
     {
+      "id": "nba:native-quotes-stale",
+      "sport": "nba",
+      "code": "native-quotes-stale",
+      "severity": "warning",
+      "message": "10764 individual quotes expired; aggregate refresh time is not price freshness.",
+      "firstSeen": "2026-12-23T19:12:53.457Z",
+      "changedAt": "2026-12-23T19:12:53.457Z"
+    },
+    {
       "id": "nhl:native-quotes-stale",
       "sport": "nhl",
       "code": "native-quotes-stale",
@@ -736,7 +745,7 @@
     },
     "nfl": {
       "ok": true,
-      "at": "2026-12-23T19:03:01.122982+00:00"
+      "at": "2026-12-23T19:12:53.440177+00:00"
     },
     "mlb": {
       "ok": true,
