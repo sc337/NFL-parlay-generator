@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-23T22:34:50.255Z",
+  "updated_at": "2026-12-23T22:44:21.458Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-12-23T22:34:11.924041+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -16,7 +16,7 @@
     },
     "nba": {
       "snapshotAt": "2026-12-23T22:34:15.257586+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 11768,
       "quotedMarkets": 11768,
       "expiredQuotes": 0,
@@ -209,7 +209,7 @@
     },
     "ncaaf": {
       "snapshotAt": "2026-12-23T22:34:18.770548+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 2007,
       "quotedMarkets": 2007,
       "expiredQuotes": 0,
@@ -337,7 +337,7 @@
     },
     "nfl": {
       "snapshotAt": "2026-12-23T22:34:10.106564+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 6952,
       "quotedMarkets": 6952,
       "expiredQuotes": 0,
@@ -503,14 +503,14 @@
       }
     },
     "nhl": {
-      "snapshotAt": "2026-12-23T22:34:17.543637+00:00",
-      "ageMinutes": 1,
-      "markets": 138,
-      "quotedMarkets": 138,
-      "expiredQuotes": 72,
+      "snapshotAt": "2026-12-23T22:44:18.196513+00:00",
+      "ageMinutes": 0,
+      "markets": 116,
+      "quotedMarkets": 116,
+      "expiredQuotes": 0,
       "playerMarkets": 0,
       "families": {
-        "moneyline": 94,
+        "moneyline": 72,
         "spread": 22,
         "total": 22
       },
@@ -664,7 +664,7 @@
     },
     "ufc": {
       "snapshotAt": "2026-12-23T22:34:10.573306+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -675,15 +675,6 @@
     }
   },
   "alerts": [
-    {
-      "id": "nhl:native-quotes-stale",
-      "sport": "nhl",
-      "code": "native-quotes-stale",
-      "severity": "warning",
-      "message": "72 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2026-12-23T22:34:21.355Z",
-      "changedAt": "2026-12-23T22:34:21.355Z"
-    },
     {
       "id": "mlb:settlement-backlog",
       "sport": "mlb",
@@ -739,12 +730,17 @@
       "changedAt": "2026-11-19T22:14:53.773Z"
     }
   ],
-  "resolved": [],
+  "resolved": [
+    {
+      "id": "nhl:native-quotes-stale",
+      "resolvedAt": "2026-12-23T22:44:21.458Z"
+    }
+  ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/51441381459",
   "refreshResults": {
     "nhl": {
       "ok": true,
-      "at": "2026-12-23T22:34:21.336340+00:00"
+      "at": "2026-12-23T22:44:21.438995+00:00"
     },
     "nfl": {
       "ok": true,
