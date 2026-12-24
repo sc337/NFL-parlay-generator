@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-24T07:07:13.264Z",
+  "updated_at": "2026-12-24T07:16:19.384Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-12-24T07:06:16.922442+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -16,7 +16,7 @@
     },
     "nba": {
       "snapshotAt": "2026-12-24T07:06:28.826711+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 692,
       "quotedMarkets": 692,
       "expiredQuotes": 662,
@@ -136,7 +136,7 @@
     },
     "ncaaf": {
       "snapshotAt": "2026-12-24T07:06:22.843131+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 1805,
       "quotedMarkets": 1805,
       "expiredQuotes": 0,
@@ -256,7 +256,7 @@
     },
     "nfl": {
       "snapshotAt": "2026-12-24T07:06:45.249261+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 7477,
       "quotedMarkets": 7477,
       "expiredQuotes": 0,
@@ -423,8 +423,8 @@
       }
     },
     "nhl": {
-      "snapshotAt": "2026-12-24T07:06:17.452049+00:00",
-      "ageMinutes": 1,
+      "snapshotAt": "2026-12-24T07:16:17.601160+00:00",
+      "ageMinutes": 0,
       "markets": 408,
       "quotedMarkets": 408,
       "expiredQuotes": 0,
@@ -604,7 +604,7 @@
     },
     "ufc": {
       "snapshotAt": "2026-12-24T07:06:15.498386+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -623,6 +623,15 @@
       "message": "662 individual quotes expired; aggregate refresh time is not price freshness.",
       "firstSeen": "2026-12-24T03:16:18.322Z",
       "changedAt": "2026-12-24T03:16:18.322Z"
+    },
+    {
+      "id": "pipeline:evaluation-stale",
+      "sport": null,
+      "code": "evaluation-stale",
+      "severity": "warning",
+      "message": "Performance recording/settlement report is stale; betting edge remains unverified.",
+      "firstSeen": "2026-12-24T07:16:19.384Z",
+      "changedAt": "2026-12-24T07:16:19.384Z"
     },
     {
       "id": "mlb:settlement-backlog",
@@ -684,7 +693,7 @@
   "refreshResults": {
     "nhl": {
       "ok": true,
-      "at": "2026-12-24T07:06:19.263633+00:00"
+      "at": "2026-12-24T07:16:19.364333+00:00"
     },
     "nba": {
       "ok": true,
