@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-25T17:51:25.935Z",
+  "updated_at": "2026-12-25T17:51:35.140Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-12-25T17:51:04.551001+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 1,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -284,23 +284,23 @@
       "playerCounts": {}
     },
     "nfl": {
-      "snapshotAt": "2026-12-25T16:49:03.954367+00:00",
-      "ageMinutes": 62,
-      "markets": 7712,
-      "quotedMarkets": 7712,
-      "expiredQuotes": 7712,
-      "playerMarkets": 6206,
+      "snapshotAt": "2026-12-25T17:51:12.146802+00:00",
+      "ageMinutes": 0,
+      "markets": 7719,
+      "quotedMarkets": 7719,
+      "expiredQuotes": 0,
+      "playerMarkets": 6213,
       "families": {
+        "td": 293,
         "h2h": 62,
-        "td": 292,
-        "totals": 610,
-        "spreads": 834,
-        "rushing": 1460,
+        "totals": 608,
+        "spreads": 836,
+        "rushing": 1466,
         "passing": 642,
         "receptions": 304,
         "passing_tds": 252,
-        "completions": 52,
-        "receiving": 3204
+        "receiving": 3204,
+        "completions": 52
       },
       "futureEvents": [
         {
@@ -324,19 +324,7 @@
           "time": "2026-12-27T01:00:00Z"
         },
         {
-          "id": "kalshi-new-england-patriots-new-york-jets",
-          "time": "2026-12-27T18:00:00Z"
-        },
-        {
           "id": "kalshi-los-angeles-chargers-miami-dolphins",
-          "time": "2026-12-27T18:00:00Z"
-        },
-        {
-          "id": "kalshi-baltimore-ravens-cleveland-browns",
-          "time": "2026-12-27T18:00:00Z"
-        },
-        {
-          "id": "kalshi-carolina-panthers-pittsburgh-steelers",
           "time": "2026-12-27T18:00:00Z"
         },
         {
@@ -345,6 +333,18 @@
         },
         {
           "id": "kalshi-arizona-cardinals-new-orleans-saints",
+          "time": "2026-12-27T18:00:00Z"
+        },
+        {
+          "id": "kalshi-carolina-panthers-pittsburgh-steelers",
+          "time": "2026-12-27T18:00:00Z"
+        },
+        {
+          "id": "kalshi-new-england-patriots-new-york-jets",
+          "time": "2026-12-27T18:00:00Z"
+        },
+        {
+          "id": "kalshi-baltimore-ravens-cleveland-browns",
           "time": "2026-12-27T18:00:00Z"
         },
         {
@@ -429,17 +429,17 @@
         }
       ],
       "playerCounts": {
-        "kalshi-chicago-bears-green-bay-packers": 554,
+        "kalshi-chicago-bears-green-bay-packers": 556,
         "kalshi-buffalo-bills-denver-broncos": 529,
-        "kalshi-los-angeles-rams-seattle-seahawks": 472,
+        "kalshi-los-angeles-rams-seattle-seahawks": 477,
         "kalshi-cincinnati-bengals-indianapolis-colts": 476,
         "kalshi-minnesota-vikings-washington-commanders": 471,
-        "kalshi-new-england-patriots-new-york-jets": 409,
         "kalshi-los-angeles-chargers-miami-dolphins": 282,
-        "kalshi-baltimore-ravens-cleveland-browns": 395,
-        "kalshi-carolina-panthers-pittsburgh-steelers": 435,
         "kalshi-atlanta-falcons-tampa-bay-buccaneers": 285,
         "kalshi-arizona-cardinals-new-orleans-saints": 375,
+        "kalshi-carolina-panthers-pittsburgh-steelers": 435,
+        "kalshi-new-england-patriots-new-york-jets": 409,
+        "kalshi-baltimore-ravens-cleveland-browns": 395,
         "kalshi-las-vegas-raiders-tennessee-titans": 311,
         "kalshi-kansas-city-chiefs-san-francisco-49ers": 419,
         "kalshi-dallas-cowboys-jacksonville-jaguars": 495,
@@ -660,7 +660,7 @@
     },
     "ufc": {
       "snapshotAt": "2026-12-25T17:51:03.354696+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 1,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -688,33 +688,6 @@
       "message": "536 individual quotes expired; aggregate refresh time is not price freshness.",
       "firstSeen": "2026-12-25T14:49:09.198Z",
       "changedAt": "2026-12-25T14:49:09.198Z"
-    },
-    {
-      "id": "nfl:stale",
-      "sport": "nfl",
-      "code": "stale",
-      "severity": "warning",
-      "message": "Feed is 62 minutes old.",
-      "firstSeen": "2026-12-25T17:51:07.767Z",
-      "changedAt": "2026-12-25T17:51:07.767Z"
-    },
-    {
-      "id": "nfl:native-quotes-stale",
-      "sport": "nfl",
-      "code": "native-quotes-stale",
-      "severity": "warning",
-      "message": "7712 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2026-12-25T17:51:07.767Z",
-      "changedAt": "2026-12-25T17:51:07.767Z"
-    },
-    {
-      "id": "nfl:worker-overdue",
-      "sport": "nfl",
-      "code": "worker-overdue",
-      "severity": "warning",
-      "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
-      "firstSeen": "2026-12-25T17:51:07.767Z",
-      "changedAt": "2026-12-25T17:51:07.767Z"
     },
     {
       "id": "mlb:settlement-backlog",
@@ -773,12 +746,16 @@
   ],
   "resolved": [
     {
-      "id": "nba:stale",
-      "resolvedAt": "2026-12-25T17:51:25.935Z"
+      "id": "nfl:stale",
+      "resolvedAt": "2026-12-25T17:51:35.140Z"
     },
     {
-      "id": "nba:worker-overdue",
-      "resolvedAt": "2026-12-25T17:51:25.935Z"
+      "id": "nfl:native-quotes-stale",
+      "resolvedAt": "2026-12-25T17:51:35.140Z"
+    },
+    {
+      "id": "nfl:worker-overdue",
+      "resolvedAt": "2026-12-25T17:51:35.140Z"
     }
   ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/51824660193",
@@ -805,7 +782,7 @@
     },
     "nfl": {
       "ok": true,
-      "at": "2026-12-25T16:09:33.991264+00:00"
+      "at": "2026-12-25T17:51:35.116406+00:00"
     }
   }
 }
