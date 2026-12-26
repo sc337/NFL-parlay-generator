@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-26T13:10:06.757Z",
+  "updated_at": "2026-12-26T13:19:42.186Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-12-26T13:09:38.414881+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -16,7 +16,7 @@
     },
     "nba": {
       "snapshotAt": "2026-12-26T13:09:50.810352+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 988,
       "quotedMarkets": 988,
       "expiredQuotes": 940,
@@ -179,7 +179,7 @@
     },
     "ncaaf": {
       "snapshotAt": "2026-12-26T13:09:44.758900+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 2021,
       "quotedMarkets": 2021,
       "expiredQuotes": 0,
@@ -307,7 +307,7 @@
     },
     "nfl": {
       "snapshotAt": "2026-12-26T13:09:44.964956+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 6236,
       "quotedMarkets": 6236,
       "expiredQuotes": 0,
@@ -454,16 +454,16 @@
       }
     },
     "nhl": {
-      "snapshotAt": "2026-12-26T13:09:39.442815+00:00",
+      "snapshotAt": "2026-12-26T13:19:40.635593+00:00",
       "ageMinutes": 0,
-      "markets": 822,
-      "quotedMarkets": 822,
-      "expiredQuotes": 756,
+      "markets": 760,
+      "quotedMarkets": 760,
+      "expiredQuotes": 0,
       "playerMarkets": 0,
       "families": {
-        "moneyline": 130,
-        "spread": 222,
-        "total": 470
+        "moneyline": 108,
+        "spread": 202,
+        "total": 450
       },
       "futureEvents": [
         {
@@ -644,7 +644,7 @@
         },
         {
           "id": "401893004",
-          "time": "2026-12-27T03:00:00+00:00"
+          "time": "2026-12-27T03:00Z"
         },
         {
           "id": "401893002",
@@ -652,42 +652,42 @@
         },
         {
           "id": "401893000",
-          "time": "2026-12-27T00:00:00+00:00"
+          "time": "2026-12-27T00:00Z"
         },
         {
           "id": "401892995",
-          "time": "2026-12-27T00:00:00+00:00"
+          "time": "2026-12-27T00:00Z"
         },
         {
           "id": "401892998",
-          "time": "2026-12-27T01:00:00+00:00"
+          "time": "2026-12-27T01:00Z"
         },
         {
           "id": "401893001",
-          "time": "2026-12-27T00:00:00+00:00"
+          "time": "2026-12-27T00:00Z"
         },
         {
           "id": "401892999",
-          "time": "2026-12-27T00:00:00+00:00"
+          "time": "2026-12-27T00:00Z"
         },
         {
           "id": "401892997",
-          "time": "2026-12-27T00:00:00+00:00"
+          "time": "2026-12-27T00:00Z"
         },
         {
           "id": "401892996",
-          "time": "2026-12-27T00:00:00+00:00"
+          "time": "2026-12-27T00:00Z"
         },
         {
           "id": "401892994",
-          "time": "2026-12-26T23:00:00+00:00"
+          "time": "2026-12-26T23:00Z"
         }
       ],
       "playerCounts": {}
     },
     "ufc": {
       "snapshotAt": "2026-12-26T13:09:37.318014+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -715,15 +715,6 @@
       "message": "940 individual quotes expired; aggregate refresh time is not price freshness.",
       "firstSeen": "2026-12-26T04:32:36.747Z",
       "changedAt": "2026-12-26T04:32:36.747Z"
-    },
-    {
-      "id": "nhl:native-quotes-stale",
-      "sport": "nhl",
-      "code": "native-quotes-stale",
-      "severity": "warning",
-      "message": "756 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2026-12-26T10:29:40.141Z",
-      "changedAt": "2026-12-26T10:29:40.141Z"
     },
     {
       "id": "pipeline:evaluation-stale",
@@ -789,12 +780,17 @@
       "changedAt": "2026-11-19T22:14:53.773Z"
     }
   ],
-  "resolved": [],
+  "resolved": [
+    {
+      "id": "nhl:native-quotes-stale",
+      "resolvedAt": "2026-12-26T13:19:42.186Z"
+    }
+  ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/51933742140",
   "refreshResults": {
     "nhl": {
       "ok": true,
-      "at": "2026-12-26T13:09:40.664209+00:00"
+      "at": "2026-12-26T13:19:42.163450+00:00"
     },
     "nba": {
       "ok": true,
