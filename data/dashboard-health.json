@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-26T04:03:54.371Z",
+  "updated_at": "2026-12-26T04:11:29.153Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-12-26T04:01:46.699004+00:00",
-      "ageMinutes": 2,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -16,7 +16,7 @@
     },
     "nba": {
       "snapshotAt": "2026-12-26T04:01:50.841048+00:00",
-      "ageMinutes": 2,
+      "ageMinutes": 10,
       "markets": 1356,
       "quotedMarkets": 1356,
       "expiredQuotes": 0,
@@ -185,7 +185,7 @@
     },
     "ncaaf": {
       "snapshotAt": "2026-12-26T04:01:51.637953+00:00",
-      "ageMinutes": 2,
+      "ageMinutes": 10,
       "markets": 1997,
       "quotedMarkets": 1997,
       "expiredQuotes": 0,
@@ -313,7 +313,7 @@
     },
     "nfl": {
       "snapshotAt": "2026-12-26T04:03:34.741635+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 8,
       "markets": 5983,
       "quotedMarkets": 5983,
       "expiredQuotes": 0,
@@ -460,11 +460,11 @@
       }
     },
     "nhl": {
-      "snapshotAt": "2026-12-26T04:01:27.194045+00:00",
-      "ageMinutes": 2,
+      "snapshotAt": "2026-12-26T04:11:27.260399+00:00",
+      "ageMinutes": 0,
       "markets": 740,
       "quotedMarkets": 740,
-      "expiredQuotes": 0,
+      "expiredQuotes": 730,
       "playerMarkets": 0,
       "families": {
         "moneyline": 108,
@@ -693,7 +693,7 @@
     },
     "ufc": {
       "snapshotAt": "2026-12-26T04:01:45.652950+00:00",
-      "ageMinutes": 2,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -704,6 +704,15 @@
     }
   },
   "alerts": [
+    {
+      "id": "nhl:native-quotes-stale",
+      "sport": "nhl",
+      "code": "native-quotes-stale",
+      "severity": "warning",
+      "message": "730 individual quotes expired; aggregate refresh time is not price freshness.",
+      "firstSeen": "2026-12-26T04:11:29.153Z",
+      "changedAt": "2026-12-26T04:11:29.153Z"
+    },
     {
       "id": "pipeline:evaluation-stale",
       "sport": null,
@@ -777,7 +786,7 @@
     },
     "nhl": {
       "ok": true,
-      "at": "2026-12-26T04:01:28.823392+00:00"
+      "at": "2026-12-26T04:11:29.136713+00:00"
     },
     "nba": {
       "ok": true,
