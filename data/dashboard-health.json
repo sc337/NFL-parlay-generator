@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-26T22:54:11.135Z",
+  "updated_at": "2026-12-26T22:54:52.014Z",
   "status": "warning",
   "sports": {
     "mlb": {
@@ -15,25 +15,16 @@
       "playerCounts": {}
     },
     "nba": {
-      "snapshotAt": "2026-12-26T22:50:07.547334+00:00",
-      "ageMinutes": 4,
-      "markets": 4014,
-      "quotedMarkets": 4014,
-      "expiredQuotes": 0,
-      "playerMarkets": 3196,
+      "snapshotAt": "2026-12-26T22:54:47.922726+00:00",
+      "ageMinutes": 0,
+      "markets": 598,
+      "quotedMarkets": 598,
+      "expiredQuotes": 562,
+      "playerMarkets": 0,
       "families": {
-        "moneyline": 66,
-        "spread": 396,
-        "total": 356,
-        "points": 498,
-        "rebounds": 542,
-        "assists": 408,
-        "threes": 530,
-        "pra": 370,
-        "double_double": 118,
-        "triple_double": 26,
-        "steals": 508,
-        "blocks": 196
+        "moneyline": 78,
+        "spread": 276,
+        "total": 244
       },
       "futureEvents": [
         {
@@ -138,7 +129,7 @@
         },
         {
           "id": "401910193",
-          "time": "2026-12-27T01:00Z"
+          "time": "2026-12-27T01:00:00+00:00"
         },
         {
           "id": "401910199",
@@ -146,7 +137,7 @@
         },
         {
           "id": "401910194",
-          "time": "2026-12-27T03:30Z"
+          "time": "2026-12-27T03:30:00+00:00"
         },
         {
           "id": "401910195",
@@ -179,7 +170,7 @@
     },
     "ncaaf": {
       "snapshotAt": "2026-12-26T22:44:43.668478+00:00",
-      "ageMinutes": 9,
+      "ageMinutes": 10,
       "markets": 1920,
       "quotedMarkets": 1920,
       "expiredQuotes": 0,
@@ -486,7 +477,7 @@
     },
     "nhl": {
       "snapshotAt": "2026-12-26T22:54:09.303028+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 1,
       "markets": 787,
       "quotedMarkets": 787,
       "expiredQuotes": 0,
@@ -734,6 +725,24 @@
   },
   "alerts": [
     {
+      "id": "nba:props-missing",
+      "sport": "nba",
+      "code": "props-missing",
+      "severity": "warning",
+      "message": "Player props disappeared for games that still have team markets.",
+      "firstSeen": "2026-12-26T22:54:52.014Z",
+      "changedAt": "2026-12-26T22:54:52.014Z"
+    },
+    {
+      "id": "nba:native-quotes-stale",
+      "sport": "nba",
+      "code": "native-quotes-stale",
+      "severity": "warning",
+      "message": "562 individual quotes expired; aggregate refresh time is not price freshness.",
+      "firstSeen": "2026-12-26T22:54:52.014Z",
+      "changedAt": "2026-12-26T22:54:52.014Z"
+    },
+    {
       "id": "pipeline:evaluation-stale",
       "sport": null,
       "code": "evaluation-stale",
@@ -806,7 +815,7 @@
     },
     "nba": {
       "ok": true,
-      "at": "2026-12-26T22:50:25.781594+00:00"
+      "at": "2026-12-26T22:54:51.995634+00:00"
     },
     "mlb": {
       "ok": true,
