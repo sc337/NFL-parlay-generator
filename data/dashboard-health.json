@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-26T19:14:27.184Z",
+  "updated_at": "2026-12-26T19:15:15.152Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-12-26T19:13:43.864098+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 2,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -15,16 +15,25 @@
       "playerCounts": {}
     },
     "nba": {
-      "snapshotAt": "2026-12-26T19:13:55.096077+00:00",
-      "ageMinutes": 1,
-      "markets": 856,
-      "quotedMarkets": 856,
-      "expiredQuotes": 814,
-      "playerMarkets": 0,
+      "snapshotAt": "2026-12-26T19:14:47.642585+00:00",
+      "ageMinutes": 0,
+      "markets": 5116,
+      "quotedMarkets": 5116,
+      "expiredQuotes": 0,
+      "playerMarkets": 4170,
       "families": {
-        "moneyline": 84,
-        "spread": 410,
-        "total": 362
+        "moneyline": 70,
+        "spread": 462,
+        "total": 414,
+        "points": 630,
+        "rebounds": 698,
+        "assists": 536,
+        "threes": 690,
+        "pra": 482,
+        "double_double": 156,
+        "triple_double": 34,
+        "steals": 684,
+        "blocks": 260
       },
       "futureEvents": [
         {
@@ -129,7 +138,7 @@
         },
         {
           "id": "401910193",
-          "time": "2026-12-27T01:00:00+00:00"
+          "time": "2026-12-27T01:00Z"
         },
         {
           "id": "401910199",
@@ -145,7 +154,7 @@
         },
         {
           "id": "401910190",
-          "time": "2026-12-26T23:00:00+00:00"
+          "time": "2026-12-26T23:00Z"
         },
         {
           "id": "401910189",
@@ -161,7 +170,7 @@
         },
         {
           "id": "401910191",
-          "time": "2026-12-27T00:00:00+00:00"
+          "time": "2026-12-27T00:00Z"
         },
         {
           "id": "401910188",
@@ -169,7 +178,13 @@
         }
       ],
       "playerCounts": {
-        "401910188": 232
+        "401910188": 520,
+        "401910189": 564,
+        "401910190": 678,
+        "401910191": 642,
+        "401910192": 594,
+        "401910193": 602,
+        "401910194": 570
       }
     },
     "ncaaf": {
@@ -345,8 +360,8 @@
       "playerCounts": {}
     },
     "nfl": {
-      "snapshotAt": "2026-12-26T19:14:05.127345+00:00",
-      "ageMinutes": 0,
+      "snapshotAt": "2026-12-26T19:14:37.325475+00:00",
+      "ageMinutes": 1,
       "markets": 6287,
       "quotedMarkets": 6287,
       "expiredQuotes": 0,
@@ -359,9 +374,9 @@
         "rushing": 1204,
         "passing": 514,
         "receptions": 260,
-        "receiving": 2593,
         "passing_tds": 200,
-        "completions": 44
+        "completions": 44,
+        "receiving": 2593
       },
       "futureEvents": [
         {
@@ -373,14 +388,6 @@
           "time": "2026-12-27T01:00:00Z"
         },
         {
-          "id": "kalshi-carolina-panthers-pittsburgh-steelers",
-          "time": "2026-12-27T18:00:00Z"
-        },
-        {
-          "id": "kalshi-atlanta-falcons-tampa-bay-buccaneers",
-          "time": "2026-12-27T18:00:00Z"
-        },
-        {
           "id": "kalshi-new-england-patriots-new-york-jets",
           "time": "2026-12-27T18:00:00Z"
         },
@@ -390,6 +397,14 @@
         },
         {
           "id": "kalshi-baltimore-ravens-cleveland-browns",
+          "time": "2026-12-27T18:00:00Z"
+        },
+        {
+          "id": "kalshi-carolina-panthers-pittsburgh-steelers",
+          "time": "2026-12-27T18:00:00Z"
+        },
+        {
+          "id": "kalshi-atlanta-falcons-tampa-bay-buccaneers",
           "time": "2026-12-27T18:00:00Z"
         },
         {
@@ -480,11 +495,11 @@
       "playerCounts": {
         "kalshi-cincinnati-bengals-indianapolis-colts": 492,
         "kalshi-minnesota-vikings-washington-commanders": 502,
-        "kalshi-carolina-panthers-pittsburgh-steelers": 458,
-        "kalshi-atlanta-falcons-tampa-bay-buccaneers": 354,
         "kalshi-new-england-patriots-new-york-jets": 409,
         "kalshi-los-angeles-chargers-miami-dolphins": 310,
         "kalshi-baltimore-ravens-cleveland-browns": 448,
+        "kalshi-carolina-panthers-pittsburgh-steelers": 458,
+        "kalshi-atlanta-falcons-tampa-bay-buccaneers": 354,
         "kalshi-arizona-cardinals-new-orleans-saints": 397,
         "kalshi-las-vegas-raiders-tennessee-titans": 344,
         "kalshi-kansas-city-chiefs-san-francisco-49ers": 508,
@@ -726,7 +741,7 @@
     },
     "ufc": {
       "snapshotAt": "2026-12-26T19:13:42.868534+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 2,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -737,24 +752,6 @@
     }
   },
   "alerts": [
-    {
-      "id": "nba:props-missing",
-      "sport": "nba",
-      "code": "props-missing",
-      "severity": "warning",
-      "message": "Player props disappeared for games that still have team markets.",
-      "firstSeen": "2026-12-26T04:32:36.747Z",
-      "changedAt": "2026-12-26T04:32:36.747Z"
-    },
-    {
-      "id": "nba:native-quotes-stale",
-      "sport": "nba",
-      "code": "native-quotes-stale",
-      "severity": "warning",
-      "message": "814 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2026-12-26T04:32:36.747Z",
-      "changedAt": "2026-12-26T04:32:36.747Z"
-    },
     {
       "id": "nhl:native-quotes-stale",
       "sport": "nhl",
@@ -828,8 +825,17 @@
       "changedAt": "2026-11-19T22:14:53.773Z"
     }
   ],
-  "resolved": [],
-  "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/51978407021",
+  "resolved": [
+    {
+      "id": "nba:props-missing",
+      "resolvedAt": "2026-12-26T19:15:15.152Z"
+    },
+    {
+      "id": "nba:native-quotes-stale",
+      "resolvedAt": "2026-12-26T19:15:15.152Z"
+    }
+  ],
+  "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/51995418330",
   "refreshResults": {
     "nhl": {
       "ok": true,
@@ -837,7 +843,7 @@
     },
     "nba": {
       "ok": true,
-      "at": "2026-12-26T19:13:56.825146+00:00"
+      "at": "2026-12-26T19:15:15.128925+00:00"
     },
     "mlb": {
       "ok": true,
