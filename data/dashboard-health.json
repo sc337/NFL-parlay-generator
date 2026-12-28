@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-28T09:58:08.708Z",
+  "updated_at": "2026-12-28T09:58:14.502Z",
   "status": "critical",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-12-28T07:29:40.557065+00:00",
-      "ageMinutes": 148,
+      "ageMinutes": 149,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -156,7 +156,7 @@
     },
     "ncaaf": {
       "snapshotAt": "2026-12-28T07:29:43.991686+00:00",
-      "ageMinutes": 148,
+      "ageMinutes": 149,
       "markets": 1910,
       "quotedMarkets": 1910,
       "expiredQuotes": 1910,
@@ -251,23 +251,23 @@
       "playerCounts": {}
     },
     "nfl": {
-      "snapshotAt": "2026-12-28T08:51:48.268297+00:00",
-      "ageMinutes": 66,
-      "markets": 2128,
-      "quotedMarkets": 2128,
-      "expiredQuotes": 2128,
-      "playerMarkets": 646,
+      "snapshotAt": "2026-12-28T09:58:06.180791+00:00",
+      "ageMinutes": 0,
+      "markets": 2139,
+      "quotedMarkets": 2139,
+      "expiredQuotes": 0,
+      "playerMarkets": 657,
       "families": {
-        "td": 38,
         "h2h": 34,
+        "td": 39,
         "totals": 610,
         "spreads": 838,
-        "rushing": 180,
+        "rushing": 190,
         "receiving": 290,
-        "passing": 84,
-        "completions": 4,
         "receptions": 12,
-        "passing_tds": 38
+        "passing": 84,
+        "passing_tds": 38,
+        "completions": 4
       },
       "futureEvents": [
         {
@@ -285,6 +285,10 @@
         {
           "id": "kalshi-kansas-city-chiefs-los-angeles-chargers",
           "time": "2027-01-03T01:00:00Z"
+        },
+        {
+          "id": "kalshi-los-angeles-rams-tampa-bay-buccaneers",
+          "time": "2027-01-03T18:00:00Z"
         },
         {
           "id": "kalshi-minnesota-vikings-new-york-jets",
@@ -307,10 +311,6 @@
           "time": "2027-01-03T18:00:00Z"
         },
         {
-          "id": "kalshi-los-angeles-rams-tampa-bay-buccaneers",
-          "time": "2027-01-03T18:00:00Z"
-        },
-        {
           "id": "kalshi-pittsburgh-steelers-tennessee-titans",
           "time": "2027-01-03T18:00:00Z"
         },
@@ -323,11 +323,11 @@
           "time": "2027-01-03T21:05:00Z"
         },
         {
-          "id": "kalshi-chicago-bears-detroit-lions",
+          "id": "kalshi-philadelphia-eagles-san-francisco-49ers",
           "time": "2027-01-03T21:25:00Z"
         },
         {
-          "id": "kalshi-philadelphia-eagles-san-francisco-49ers",
+          "id": "kalshi-chicago-bears-detroit-lions",
           "time": "2027-01-03T21:25:00Z"
         },
         {
@@ -341,7 +341,7 @@
       ],
       "playerCounts": {
         "kalshi-detroit-lions-new-york-giants": 332,
-        "kalshi-baltimore-ravens-cincinnati-bengals": 314
+        "kalshi-baltimore-ravens-cincinnati-bengals": 325
       }
     },
     "nhl": {
@@ -582,7 +582,7 @@
     },
     "ufc": {
       "snapshotAt": "2026-12-28T07:29:40.012342+00:00",
-      "ageMinutes": 148,
+      "ageMinutes": 149,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -598,7 +598,7 @@
       "sport": "mlb",
       "code": "stale",
       "severity": "critical",
-      "message": "Feed is 148 minutes old.",
+      "message": "Feed is 149 minutes old.",
       "firstSeen": "2026-12-28T08:51:33.427Z",
       "changedAt": "2026-12-28T09:58:08.708Z"
     },
@@ -625,7 +625,7 @@
       "sport": "ncaaf",
       "code": "stale",
       "severity": "critical",
-      "message": "Feed is 148 minutes old.",
+      "message": "Feed is 149 minutes old.",
       "firstSeen": "2026-12-28T08:51:33.427Z",
       "changedAt": "2026-12-28T09:58:08.708Z"
     },
@@ -639,29 +639,11 @@
       "changedAt": "2026-12-28T08:51:33.427Z"
     },
     {
-      "id": "nfl:stale",
-      "sport": "nfl",
-      "code": "stale",
-      "severity": "warning",
-      "message": "Feed is 66 minutes old.",
-      "firstSeen": "2026-12-28T08:51:33.427Z",
-      "changedAt": "2026-12-28T08:51:33.427Z"
-    },
-    {
-      "id": "nfl:native-quotes-stale",
-      "sport": "nfl",
-      "code": "native-quotes-stale",
-      "severity": "warning",
-      "message": "2128 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2026-12-28T08:51:33.427Z",
-      "changedAt": "2026-12-28T08:51:33.427Z"
-    },
-    {
       "id": "ufc:stale",
       "sport": "ufc",
       "code": "stale",
       "severity": "critical",
-      "message": "Feed is 148 minutes old.",
+      "message": "Feed is 149 minutes old.",
       "firstSeen": "2026-12-28T08:51:33.427Z",
       "changedAt": "2026-12-28T09:58:08.708Z"
     },
@@ -677,15 +659,6 @@
     {
       "id": "ncaaf:worker-overdue",
       "sport": "ncaaf",
-      "code": "worker-overdue",
-      "severity": "warning",
-      "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
-      "firstSeen": "2026-12-28T08:51:33.427Z",
-      "changedAt": "2026-12-28T08:51:33.427Z"
-    },
-    {
-      "id": "nfl:worker-overdue",
-      "sport": "nfl",
       "code": "worker-overdue",
       "severity": "warning",
       "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
@@ -758,16 +731,16 @@
   ],
   "resolved": [
     {
-      "id": "nhl:stale",
-      "resolvedAt": "2026-12-28T09:58:08.708Z"
+      "id": "nfl:stale",
+      "resolvedAt": "2026-12-28T09:58:14.502Z"
     },
     {
-      "id": "nhl:native-quotes-stale",
-      "resolvedAt": "2026-12-28T09:58:08.708Z"
+      "id": "nfl:native-quotes-stale",
+      "resolvedAt": "2026-12-28T09:58:14.502Z"
     },
     {
-      "id": "nhl:worker-overdue",
-      "resolvedAt": "2026-12-28T09:58:08.708Z"
+      "id": "nfl:worker-overdue",
+      "resolvedAt": "2026-12-28T09:58:14.502Z"
     }
   ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/52270955394",
@@ -794,7 +767,7 @@
     },
     "nfl": {
       "ok": true,
-      "at": "2026-12-28T07:32:35.067841+00:00"
+      "at": "2026-12-28T09:58:14.487263+00:00"
     }
   }
 }
