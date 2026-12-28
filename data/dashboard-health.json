@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-28T14:48:33.207Z",
+  "updated_at": "2026-12-28T14:58:10.271Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-12-28T14:48:02.879107+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -16,7 +16,7 @@
     },
     "nba": {
       "snapshotAt": "2026-12-28T14:48:16.644899+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 2942,
       "quotedMarkets": 2942,
       "expiredQuotes": 0,
@@ -170,7 +170,7 @@
     },
     "ncaaf": {
       "snapshotAt": "2026-12-28T14:48:07.212523+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 1908,
       "quotedMarkets": 1908,
       "expiredQuotes": 0,
@@ -266,7 +266,7 @@
     },
     "nfl": {
       "snapshotAt": "2026-12-28T14:48:06.825320+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 2207,
       "quotedMarkets": 2207,
       "expiredQuotes": 0,
@@ -359,7 +359,7 @@
       }
     },
     "nhl": {
-      "snapshotAt": "2026-12-28T14:48:07.282119+00:00",
+      "snapshotAt": "2026-12-28T14:58:06.975436+00:00",
       "ageMinutes": 0,
       "markets": 706,
       "quotedMarkets": 706,
@@ -596,7 +596,7 @@
     },
     "ufc": {
       "snapshotAt": "2026-12-28T14:48:02.334741+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -607,6 +607,15 @@
     }
   },
   "alerts": [
+    {
+      "id": "pipeline:evaluation-stale",
+      "sport": null,
+      "code": "evaluation-stale",
+      "severity": "warning",
+      "message": "Performance recording/settlement report is stale; betting edge remains unverified.",
+      "firstSeen": "2026-12-28T14:58:10.271Z",
+      "changedAt": "2026-12-28T14:58:10.271Z"
+    },
     {
       "id": "mlb:settlement-backlog",
       "sport": "mlb",
@@ -667,7 +676,7 @@
   "refreshResults": {
     "nhl": {
       "ok": true,
-      "at": "2026-12-28T14:48:09.060365+00:00"
+      "at": "2026-12-28T14:58:10.254969+00:00"
     },
     "nfl": {
       "ok": true,
