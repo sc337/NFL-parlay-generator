@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-28T02:19:53.422Z",
+  "updated_at": "2026-12-28T02:22:40.411Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-12-28T02:19:40.556528+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 3,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -16,7 +16,7 @@
     },
     "nba": {
       "snapshotAt": "2026-12-28T02:19:47.091408+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 3,
       "markets": 188,
       "quotedMarkets": 188,
       "expiredQuotes": 0,
@@ -152,7 +152,7 @@
     },
     "ncaaf": {
       "snapshotAt": "2026-12-28T02:19:44.291299+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 3,
       "markets": 1910,
       "quotedMarkets": 1910,
       "expiredQuotes": 0,
@@ -311,17 +311,17 @@
       "playerCounts": {}
     },
     "nfl": {
-      "snapshotAt": "2026-12-28T02:12:20.770738+00:00",
-      "ageMinutes": 8,
-      "markets": 1810,
-      "quotedMarkets": 1810,
+      "snapshotAt": "2026-12-28T02:22:21.361009+00:00",
+      "ageMinutes": 0,
+      "markets": 1808,
+      "quotedMarkets": 1808,
       "expiredQuotes": 0,
       "playerMarkets": 332,
       "families": {
         "h2h": 34,
         "td": 20,
         "totals": 608,
-        "spreads": 836,
+        "spreads": 834,
         "rushing": 100,
         "receiving": 132,
         "passing": 46,
@@ -405,7 +405,7 @@
     },
     "nhl": {
       "snapshotAt": "2026-12-28T02:18:41.449285+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 4,
       "markets": 619,
       "quotedMarkets": 619,
       "expiredQuotes": 0,
@@ -629,7 +629,7 @@
     },
     "ufc": {
       "snapshotAt": "2026-12-28T02:19:40.058994+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 3,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -640,6 +640,15 @@
     }
   },
   "alerts": [
+    {
+      "id": "pipeline:evaluation-stale",
+      "sport": null,
+      "code": "evaluation-stale",
+      "severity": "warning",
+      "message": "Performance recording/settlement report is stale; betting edge remains unverified.",
+      "firstSeen": "2026-12-28T02:22:40.411Z",
+      "changedAt": "2026-12-28T02:22:40.411Z"
+    },
     {
       "id": "mlb:settlement-backlog",
       "sport": "mlb",
@@ -720,7 +729,7 @@
     },
     "nfl": {
       "ok": true,
-      "at": "2026-12-28T02:12:40.592172+00:00"
+      "at": "2026-12-28T02:22:40.387009+00:00"
     }
   }
 }
