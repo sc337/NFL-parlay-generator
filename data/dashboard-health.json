@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-29T03:47:07.691Z",
+  "updated_at": "2026-12-29T03:47:16.556Z",
   "status": "warning",
   "sports": {
     "mlb": {
@@ -251,11 +251,11 @@
       "playerCounts": {}
     },
     "nfl": {
-      "snapshotAt": "2026-12-29T02:34:12.018135+00:00",
-      "ageMinutes": 73,
+      "snapshotAt": "2026-12-29T03:47:04.181595+00:00",
+      "ageMinutes": 0,
       "markets": 2581,
       "quotedMarkets": 2581,
-      "expiredQuotes": 2581,
+      "expiredQuotes": 0,
       "playerMarkets": 1103,
       "families": {
         "h2h": 32,
@@ -264,8 +264,8 @@
         "spreads": 836,
         "rushing": 298,
         "receiving": 558,
-        "passing": 114,
         "receptions": 14,
+        "passing": 114,
         "completions": 4,
         "passing_tds": 56
       },
@@ -281,6 +281,10 @@
         {
           "id": "kalshi-kansas-city-chiefs-los-angeles-chargers",
           "time": "2027-01-03T01:00:00Z"
+        },
+        {
+          "id": "kalshi-los-angeles-rams-tampa-bay-buccaneers",
+          "time": "2027-01-03T18:00:00Z"
         },
         {
           "id": "kalshi-minnesota-vikings-new-york-jets",
@@ -303,10 +307,6 @@
           "time": "2027-01-03T18:00:00Z"
         },
         {
-          "id": "kalshi-los-angeles-rams-tampa-bay-buccaneers",
-          "time": "2027-01-03T18:00:00Z"
-        },
-        {
           "id": "kalshi-pittsburgh-steelers-tennessee-titans",
           "time": "2027-01-03T18:00:00Z"
         },
@@ -319,11 +319,11 @@
           "time": "2027-01-03T21:05:00Z"
         },
         {
-          "id": "kalshi-chicago-bears-detroit-lions",
+          "id": "kalshi-philadelphia-eagles-san-francisco-49ers",
           "time": "2027-01-03T21:25:00Z"
         },
         {
-          "id": "kalshi-philadelphia-eagles-san-francisco-49ers",
+          "id": "kalshi-chicago-bears-detroit-lions",
           "time": "2027-01-03T21:25:00Z"
         },
         {
@@ -592,38 +592,11 @@
       "changedAt": "2026-12-29T03:46:59.151Z"
     },
     {
-      "id": "nfl:stale",
-      "sport": "nfl",
-      "code": "stale",
-      "severity": "warning",
-      "message": "Feed is 73 minutes old.",
-      "firstSeen": "2026-12-29T03:46:59.151Z",
-      "changedAt": "2026-12-29T03:46:59.151Z"
-    },
-    {
-      "id": "nfl:native-quotes-stale",
-      "sport": "nfl",
-      "code": "native-quotes-stale",
-      "severity": "warning",
-      "message": "2581 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2026-12-29T03:46:59.151Z",
-      "changedAt": "2026-12-29T03:46:59.151Z"
-    },
-    {
       "id": "nhl:native-quotes-stale",
       "sport": "nhl",
       "code": "native-quotes-stale",
       "severity": "warning",
       "message": "730 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2026-12-29T03:46:59.151Z",
-      "changedAt": "2026-12-29T03:46:59.151Z"
-    },
-    {
-      "id": "nfl:worker-overdue",
-      "sport": "nfl",
-      "code": "worker-overdue",
-      "severity": "warning",
-      "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
       "firstSeen": "2026-12-29T03:46:59.151Z",
       "changedAt": "2026-12-29T03:46:59.151Z"
     },
@@ -684,12 +657,16 @@
   ],
   "resolved": [
     {
-      "id": "nba:stale",
-      "resolvedAt": "2026-12-29T03:47:07.691Z"
+      "id": "nfl:stale",
+      "resolvedAt": "2026-12-29T03:47:16.556Z"
     },
     {
-      "id": "nba:worker-overdue",
-      "resolvedAt": "2026-12-29T03:47:07.691Z"
+      "id": "nfl:native-quotes-stale",
+      "resolvedAt": "2026-12-29T03:47:16.556Z"
+    },
+    {
+      "id": "nfl:worker-overdue",
+      "resolvedAt": "2026-12-29T03:47:16.556Z"
     }
   ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/52443555049",
@@ -700,7 +677,7 @@
     },
     "nfl": {
       "ok": true,
-      "at": "2026-12-29T02:15:11.458531+00:00"
+      "at": "2026-12-29T03:47:16.528494+00:00"
     },
     "nba": {
       "ok": true,
