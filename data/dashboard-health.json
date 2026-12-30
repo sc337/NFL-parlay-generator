@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-30T09:34:51.928Z",
+  "updated_at": "2026-12-30T09:34:54.933Z",
   "status": "critical",
   "sports": {
     "mlb": {
@@ -15,11 +15,11 @@
       "playerCounts": {}
     },
     "nba": {
-      "snapshotAt": "2026-12-30T07:33:53.868249+00:00",
-      "ageMinutes": 121,
+      "snapshotAt": "2026-12-30T09:34:49.460166+00:00",
+      "ageMinutes": 0,
       "markets": 1114,
       "quotedMarkets": 1114,
-      "expiredQuotes": 1114,
+      "expiredQuotes": 1078,
       "playerMarkets": 270,
       "families": {
         "moneyline": 76,
@@ -589,20 +589,11 @@
   },
   "alerts": [
     {
-      "id": "nba:stale",
-      "sport": "nba",
-      "code": "stale",
-      "severity": "critical",
-      "message": "Feed is 121 minutes old.",
-      "firstSeen": "2026-12-30T08:41:59.322Z",
-      "changedAt": "2026-12-30T09:34:48.725Z"
-    },
-    {
       "id": "nba:native-quotes-stale",
       "sport": "nba",
       "code": "native-quotes-stale",
       "severity": "warning",
-      "message": "1114 individual quotes expired; aggregate refresh time is not price freshness.",
+      "message": "1078 individual quotes expired; aggregate refresh time is not price freshness.",
       "firstSeen": "2026-12-30T06:33:58.403Z",
       "changedAt": "2026-12-30T06:33:58.403Z"
     },
@@ -681,24 +672,8 @@
   ],
   "resolved": [
     {
-      "id": "mlb:stale",
-      "resolvedAt": "2026-12-30T09:34:51.928Z"
-    },
-    {
-      "id": "ncaaf:stale",
-      "resolvedAt": "2026-12-30T09:34:51.928Z"
-    },
-    {
-      "id": "ncaaf:native-quotes-stale",
-      "resolvedAt": "2026-12-30T09:34:51.928Z"
-    },
-    {
-      "id": "ufc:stale",
-      "resolvedAt": "2026-12-30T09:34:51.928Z"
-    },
-    {
-      "id": "archive:stale",
-      "resolvedAt": "2026-12-30T09:34:51.928Z"
+      "id": "nba:stale",
+      "resolvedAt": "2026-12-30T09:34:54.933Z"
     }
   ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/52722227710",
@@ -718,6 +693,10 @@
     "ufc": {
       "ok": true,
       "at": "2026-12-30T09:34:51.903036+00:00"
+    },
+    "nba": {
+      "ok": true,
+      "at": "2026-12-30T09:34:54.909499+00:00"
     }
   }
 }
