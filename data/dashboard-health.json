@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-31T15:29:20.765Z",
+  "updated_at": "2026-12-31T15:29:42.265Z",
   "status": "critical",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-12-31T15:29:06.927895+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 1,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -168,7 +168,7 @@
     },
     "ncaaf": {
       "snapshotAt": "2026-12-31T15:29:09.570306+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 1,
       "markets": 1096,
       "quotedMarkets": 1096,
       "expiredQuotes": 0,
@@ -231,17 +231,17 @@
       "playerCounts": {}
     },
     "nfl": {
-      "snapshotAt": "2026-12-31T12:12:22.878936+00:00",
-      "ageMinutes": 197,
-      "markets": 7077,
-      "quotedMarkets": 7077,
-      "expiredQuotes": 7077,
-      "playerMarkets": 5603,
+      "snapshotAt": "2026-12-31T15:29:16.226655+00:00",
+      "ageMinutes": 0,
+      "markets": 7076,
+      "quotedMarkets": 7076,
+      "expiredQuotes": 0,
+      "playerMarkets": 5604,
       "families": {
         "h2h": 32,
-        "td": 289,
+        "td": 290,
         "totals": 610,
-        "spreads": 832,
+        "spreads": 830,
         "rushing": 1434,
         "passing": 552,
         "receptions": 62,
@@ -330,13 +330,13 @@
         "kalshi-arizona-cardinals-las-vegas-raiders": 287,
         "kalshi-philadelphia-eagles-san-francisco-49ers": 218,
         "kalshi-chicago-bears-detroit-lions": 420,
-        "kalshi-denver-broncos-new-england-patriots": 386,
+        "kalshi-denver-broncos-new-england-patriots": 387,
         "kalshi-green-bay-packers-houston-texans": 358
       }
     },
     "nhl": {
       "snapshotAt": "2026-12-31T15:29:06.120678+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 1,
       "markets": 806,
       "quotedMarkets": 806,
       "expiredQuotes": 0,
@@ -560,7 +560,7 @@
     },
     "ufc": {
       "snapshotAt": "2026-12-31T15:29:06.096690+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 1,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -588,33 +588,6 @@
       "message": "1096 individual quotes expired; aggregate refresh time is not price freshness.",
       "firstSeen": "2026-12-31T11:42:33.031Z",
       "changedAt": "2026-12-31T11:42:33.031Z"
-    },
-    {
-      "id": "nfl:stale",
-      "sport": "nfl",
-      "code": "stale",
-      "severity": "critical",
-      "message": "Feed is 197 minutes old.",
-      "firstSeen": "2026-12-31T15:29:10.229Z",
-      "changedAt": "2026-12-31T15:29:10.229Z"
-    },
-    {
-      "id": "nfl:native-quotes-stale",
-      "sport": "nfl",
-      "code": "native-quotes-stale",
-      "severity": "warning",
-      "message": "7077 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2026-12-31T15:29:10.229Z",
-      "changedAt": "2026-12-31T15:29:10.229Z"
-    },
-    {
-      "id": "nfl:worker-overdue",
-      "sport": "nfl",
-      "code": "worker-overdue",
-      "severity": "warning",
-      "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
-      "firstSeen": "2026-12-31T15:29:10.229Z",
-      "changedAt": "2026-12-31T15:29:10.229Z"
     },
     {
       "id": "nba:worker-overdue",
@@ -682,28 +655,16 @@
   ],
   "resolved": [
     {
-      "id": "mlb:stale",
-      "resolvedAt": "2026-12-31T15:29:20.765Z"
+      "id": "nfl:stale",
+      "resolvedAt": "2026-12-31T15:29:42.265Z"
     },
     {
-      "id": "ncaaf:stale",
-      "resolvedAt": "2026-12-31T15:29:20.765Z"
+      "id": "nfl:native-quotes-stale",
+      "resolvedAt": "2026-12-31T15:29:42.265Z"
     },
     {
-      "id": "ncaaf:native-quotes-stale",
-      "resolvedAt": "2026-12-31T15:29:20.765Z"
-    },
-    {
-      "id": "ufc:stale",
-      "resolvedAt": "2026-12-31T15:29:20.765Z"
-    },
-    {
-      "id": "ncaaf:worker-overdue",
-      "resolvedAt": "2026-12-31T15:29:20.765Z"
-    },
-    {
-      "id": "archive:stale",
-      "resolvedAt": "2026-12-31T15:29:20.765Z"
+      "id": "nfl:worker-overdue",
+      "resolvedAt": "2026-12-31T15:29:42.265Z"
     }
   ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/52990744757",
@@ -718,7 +679,7 @@
     },
     "nfl": {
       "ok": true,
-      "at": "2026-12-31T12:12:35.045399+00:00"
+      "at": "2026-12-31T15:29:42.243272+00:00"
     },
     "nhl": {
       "ok": true,
