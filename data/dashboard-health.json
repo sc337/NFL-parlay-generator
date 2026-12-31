@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2026-12-31T17:09:54.562Z",
+  "updated_at": "2026-12-31T17:19:08.612Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2026-12-31T17:09:06.871892+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -16,7 +16,7 @@
     },
     "nba": {
       "snapshotAt": "2026-12-31T17:09:21.435374+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 6592,
       "quotedMarkets": 6592,
       "expiredQuotes": 0,
@@ -187,7 +187,7 @@
     },
     "ncaaf": {
       "snapshotAt": "2026-12-31T17:09:09.319531+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 996,
       "quotedMarkets": 996,
       "expiredQuotes": 0,
@@ -247,7 +247,7 @@
     },
     "nfl": {
       "snapshotAt": "2026-12-31T17:09:15.193113+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 7106,
       "quotedMarkets": 7106,
       "expiredQuotes": 0,
@@ -350,8 +350,8 @@
       }
     },
     "nhl": {
-      "snapshotAt": "2026-12-31T17:09:04.466268+00:00",
-      "ageMinutes": 1,
+      "snapshotAt": "2026-12-31T17:19:06.767432+00:00",
+      "ageMinutes": 0,
       "markets": 818,
       "quotedMarkets": 818,
       "expiredQuotes": 0,
@@ -575,7 +575,7 @@
     },
     "ufc": {
       "snapshotAt": "2026-12-31T17:09:05.895585+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -586,6 +586,15 @@
     }
   },
   "alerts": [
+    {
+      "id": "pipeline:evaluation-stale",
+      "sport": null,
+      "code": "evaluation-stale",
+      "severity": "warning",
+      "message": "Performance recording/settlement report is stale; betting edge remains unverified.",
+      "firstSeen": "2026-12-31T17:19:08.612Z",
+      "changedAt": "2026-12-31T17:19:08.612Z"
+    },
     {
       "id": "mlb:settlement-backlog",
       "sport": "mlb",
@@ -658,7 +667,7 @@
     },
     "nhl": {
       "ok": true,
-      "at": "2026-12-31T17:09:06.441660+00:00"
+      "at": "2026-12-31T17:19:08.596654+00:00"
     },
     "ufc": {
       "ok": true,
