@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2027-01-01T15:27:40.337Z",
+  "updated_at": "2027-01-01T15:27:52.220Z",
   "status": "warning",
   "sports": {
     "mlb": {
@@ -15,25 +15,16 @@
       "playerCounts": {}
     },
     "nba": {
-      "snapshotAt": "2027-01-01T15:26:44.989307+00:00",
-      "ageMinutes": 1,
-      "markets": 3956,
-      "quotedMarkets": 3956,
-      "expiredQuotes": 0,
-      "playerMarkets": 3142,
+      "snapshotAt": "2027-01-01T15:27:45.283367+00:00",
+      "ageMinutes": 0,
+      "markets": 472,
+      "quotedMarkets": 472,
+      "expiredQuotes": 436,
+      "playerMarkets": 0,
       "families": {
-        "moneyline": 64,
-        "spread": 394,
-        "total": 356,
-        "points": 466,
-        "rebounds": 510,
-        "assists": 436,
-        "threes": 588,
-        "pra": 364,
-        "double_double": 114,
-        "triple_double": 40,
-        "steals": 480,
-        "blocks": 144
+        "moneyline": 76,
+        "spread": 210,
+        "total": 186
       },
       "futureEvents": [
         {
@@ -146,7 +137,7 @@
         },
         {
           "id": "401910236",
-          "time": "2027-01-02T00:30Z"
+          "time": "2027-01-02T00:30:00+00:00"
         },
         {
           "id": "401910235",
@@ -162,7 +153,7 @@
         },
         {
           "id": "401910239",
-          "time": "2027-01-02T01:30Z"
+          "time": "2027-01-02T01:30:00+00:00"
         }
       ],
       "playerCounts": {
@@ -224,7 +215,7 @@
     },
     "nfl": {
       "snapshotAt": "2027-01-01T15:26:18.014165+00:00",
-      "ageMinutes": 1,
+      "ageMinutes": 2,
       "markets": 7405,
       "quotedMarkets": 7405,
       "expiredQuotes": 0,
@@ -567,6 +558,24 @@
   },
   "alerts": [
     {
+      "id": "nba:props-missing",
+      "sport": "nba",
+      "code": "props-missing",
+      "severity": "warning",
+      "message": "Player props disappeared for games that still have team markets.",
+      "firstSeen": "2027-01-01T15:27:52.220Z",
+      "changedAt": "2027-01-01T15:27:52.220Z"
+    },
+    {
+      "id": "nba:native-quotes-stale",
+      "sport": "nba",
+      "code": "native-quotes-stale",
+      "severity": "warning",
+      "message": "436 individual quotes expired; aggregate refresh time is not price freshness.",
+      "firstSeen": "2027-01-01T15:27:52.220Z",
+      "changedAt": "2027-01-01T15:27:52.220Z"
+    },
+    {
       "id": "nhl:native-quotes-stale",
       "sport": "nhl",
       "code": "native-quotes-stale",
@@ -639,7 +648,7 @@
     },
     "nba": {
       "ok": true,
-      "at": "2027-01-01T15:26:59.244464+00:00"
+      "at": "2027-01-01T15:27:52.194903+00:00"
     },
     "mlb": {
       "ok": true,
