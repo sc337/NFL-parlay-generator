@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2027-01-01T02:48:11.486Z",
+  "updated_at": "2027-01-01T02:48:19.328Z",
   "status": "warning",
   "sports": {
     "mlb": {
@@ -15,11 +15,11 @@
       "playerCounts": {}
     },
     "nba": {
-      "snapshotAt": "2027-01-01T02:38:15.418916+00:00",
-      "ageMinutes": 10,
+      "snapshotAt": "2027-01-01T02:48:15.414977+00:00",
+      "ageMinutes": 0,
       "markets": 444,
       "quotedMarkets": 444,
-      "expiredQuotes": 436,
+      "expiredQuotes": 0,
       "playerMarkets": 0,
       "families": {
         "moneyline": 64,
@@ -511,15 +511,6 @@
   },
   "alerts": [
     {
-      "id": "nba:native-quotes-stale",
-      "sport": "nba",
-      "code": "native-quotes-stale",
-      "severity": "warning",
-      "message": "436 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2027-01-01T02:48:11.486Z",
-      "changedAt": "2027-01-01T02:48:11.486Z"
-    },
-    {
       "id": "nhl:native-quotes-stale",
       "sport": "nhl",
       "code": "native-quotes-stale",
@@ -583,7 +574,12 @@
       "changedAt": "2026-11-19T22:14:53.773Z"
     }
   ],
-  "resolved": [],
+  "resolved": [
+    {
+      "id": "nba:native-quotes-stale",
+      "resolvedAt": "2027-01-01T02:48:19.328Z"
+    }
+  ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/53044764697",
   "refreshResults": {
     "nhl": {
@@ -592,7 +588,7 @@
     },
     "nba": {
       "ok": true,
-      "at": "2027-01-01T02:38:19.164117+00:00"
+      "at": "2027-01-01T02:48:19.308246+00:00"
     },
     "mlb": {
       "ok": true,
