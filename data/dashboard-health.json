@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2027-01-01T15:27:56.732Z",
+  "updated_at": "2027-01-01T15:28:16.945Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2027-01-01T15:27:33.996510+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 1,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -16,7 +16,7 @@
     },
     "nba": {
       "snapshotAt": "2027-01-01T15:27:45.283367+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 1,
       "markets": 472,
       "quotedMarkets": 472,
       "expiredQuotes": 436,
@@ -156,18 +156,11 @@
           "time": "2027-01-02T01:30:00+00:00"
         }
       ],
-      "playerCounts": {
-        "401910235": 480,
-        "401910236": 660,
-        "401910237": 402,
-        "401910238": 438,
-        "401910239": 524,
-        "401910240": 638
-      }
+      "playerCounts": {}
     },
     "ncaaf": {
       "snapshotAt": "2027-01-01T15:27:35.140255+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 1,
       "markets": 710,
       "quotedMarkets": 710,
       "expiredQuotes": 0,
@@ -214,8 +207,8 @@
       "playerCounts": {}
     },
     "nfl": {
-      "snapshotAt": "2027-01-01T15:26:18.014165+00:00",
-      "ageMinutes": 2,
+      "snapshotAt": "2027-01-01T15:26:49.020869+00:00",
+      "ageMinutes": 1,
       "markets": 7405,
       "quotedMarkets": 7405,
       "expiredQuotes": 0,
@@ -226,10 +219,10 @@
         "totals": 572,
         "spreads": 776,
         "rushing": 1530,
-        "passing": 632,
-        "completions": 52,
-        "passing_tds": 238,
         "receptions": 272,
+        "passing": 632,
+        "passing_tds": 238,
+        "completions": 52,
         "receiving": 3030
       },
       "futureEvents": [
@@ -314,7 +307,7 @@
     },
     "nhl": {
       "snapshotAt": "2027-01-01T15:27:33.505117+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 1,
       "markets": 762,
       "quotedMarkets": 762,
       "expiredQuotes": 732,
@@ -546,7 +539,7 @@
     },
     "ufc": {
       "snapshotAt": "2027-01-01T15:27:33.521577+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 1,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -558,22 +551,13 @@
   },
   "alerts": [
     {
-      "id": "nba:props-missing",
-      "sport": "nba",
-      "code": "props-missing",
-      "severity": "warning",
-      "message": "Player props disappeared for games that still have team markets.",
-      "firstSeen": "2027-01-01T15:27:52.220Z",
-      "changedAt": "2027-01-01T15:27:52.220Z"
-    },
-    {
       "id": "nba:native-quotes-stale",
       "sport": "nba",
       "code": "native-quotes-stale",
       "severity": "warning",
       "message": "436 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2027-01-01T15:27:52.220Z",
-      "changedAt": "2027-01-01T15:27:52.220Z"
+      "firstSeen": "2027-01-01T06:49:46.027Z",
+      "changedAt": "2027-01-01T06:49:46.027Z"
     },
     {
       "id": "nhl:native-quotes-stale",
@@ -581,8 +565,8 @@
       "code": "native-quotes-stale",
       "severity": "warning",
       "message": "732 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2027-01-01T14:47:36.329Z",
-      "changedAt": "2027-01-01T14:47:36.329Z"
+      "firstSeen": "2027-01-01T15:28:16.945Z",
+      "changedAt": "2027-01-01T15:28:16.945Z"
     },
     {
       "id": "mlb:settlement-backlog",
@@ -598,7 +582,7 @@
       "sport": "nba",
       "code": "settlement-backlog",
       "severity": "warning",
-      "message": "20128 of 20128 pending forecasts are more than 24 hours past event start. Review settlement attempts and source coverage.",
+      "message": "20128 of 20164 pending forecasts are more than 24 hours past event start. Review settlement attempts and source coverage.",
       "firstSeen": "2026-11-19T22:14:53.773Z",
       "changedAt": "2026-11-19T22:14:53.773Z"
     },
@@ -607,7 +591,7 @@
       "sport": "ncaaf",
       "code": "settlement-backlog",
       "severity": "warning",
-      "message": "8964 of 8964 pending forecasts are more than 24 hours past event start. Review settlement attempts and source coverage.",
+      "message": "8962 of 9460 pending forecasts are more than 24 hours past event start. Review settlement attempts and source coverage.",
       "firstSeen": "2026-11-19T22:14:53.773Z",
       "changedAt": "2026-11-19T22:14:53.773Z"
     },
@@ -616,7 +600,7 @@
       "sport": "nfl",
       "code": "settlement-backlog",
       "severity": "warning",
-      "message": "49341 of 49341 pending forecasts are more than 24 hours past event start. Review settlement attempts and source coverage.",
+      "message": "48859 of 56264 pending forecasts are more than 24 hours past event start. Review settlement attempts and source coverage.",
       "firstSeen": "2026-11-19T22:14:53.773Z",
       "changedAt": "2026-11-19T22:14:53.773Z"
     },
@@ -625,7 +609,7 @@
       "sport": "nhl",
       "code": "settlement-backlog",
       "severity": "warning",
-      "message": "16429 of 16429 pending forecasts are more than 24 hours past event start. Review settlement attempts and source coverage.",
+      "message": "16429 of 16630 pending forecasts are more than 24 hours past event start. Review settlement attempts and source coverage.",
       "firstSeen": "2026-11-19T22:14:53.773Z",
       "changedAt": "2026-11-19T22:14:53.773Z"
     },
@@ -640,31 +624,27 @@
     }
   ],
   "resolved": [],
-  "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/53131906539",
+  "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/53158504510",
   "refreshResults": {
-    "nhl": {
-      "ok": true,
-      "at": "2027-01-01T15:27:40.319340+00:00"
-    },
-    "nba": {
-      "ok": true,
-      "at": "2027-01-01T15:27:52.194903+00:00"
-    },
     "mlb": {
       "ok": true,
-      "at": "2027-01-01T15:27:56.706058+00:00"
+      "at": "2027-01-01T15:28:16.924738+00:00"
     },
     "ncaaf": {
       "ok": true,
-      "at": "2027-01-01T15:27:56.706058+00:00"
-    },
-    "ufc": {
-      "ok": true,
-      "at": "2027-01-01T15:27:56.706058+00:00"
+      "at": "2027-01-01T15:28:16.924738+00:00"
     },
     "nfl": {
       "ok": true,
-      "at": "2027-01-01T15:18:31.239501+00:00"
+      "at": "2027-01-01T15:28:16.924738+00:00"
+    },
+    "nhl": {
+      "ok": true,
+      "at": "2027-01-01T15:28:16.924738+00:00"
+    },
+    "ufc": {
+      "ok": true,
+      "at": "2027-01-01T15:28:16.924738+00:00"
     }
   }
 }
