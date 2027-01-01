@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2027-01-01T03:08:34.480Z",
+  "updated_at": "2027-01-01T03:18:11.339Z",
   "status": "warning",
   "sports": {
     "mlb": {
       "snapshotAt": "2027-01-01T03:08:12.879252+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -16,10 +16,10 @@
     },
     "nba": {
       "snapshotAt": "2027-01-01T03:08:15.268120+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 444,
       "quotedMarkets": 444,
-      "expiredQuotes": 0,
+      "expiredQuotes": 436,
       "playerMarkets": 0,
       "families": {
         "moneyline": 64,
@@ -160,7 +160,7 @@
     },
     "ncaaf": {
       "snapshotAt": "2027-01-01T03:08:15.858641+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 710,
       "quotedMarkets": 710,
       "expiredQuotes": 0,
@@ -208,7 +208,7 @@
     },
     "nfl": {
       "snapshotAt": "2027-01-01T03:08:17.279574+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 7147,
       "quotedMarkets": 7147,
       "expiredQuotes": 0,
@@ -306,7 +306,7 @@
       }
     },
     "nhl": {
-      "snapshotAt": "2027-01-01T03:08:10.667809+00:00",
+      "snapshotAt": "2027-01-01T03:18:08.215391+00:00",
       "ageMinutes": 0,
       "markets": 736,
       "quotedMarkets": 736,
@@ -535,7 +535,7 @@
     },
     "ufc": {
       "snapshotAt": "2027-01-01T03:08:11.630118+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 10,
       "markets": 0,
       "quotedMarkets": 0,
       "expiredQuotes": 0,
@@ -546,6 +546,15 @@
     }
   },
   "alerts": [
+    {
+      "id": "nba:native-quotes-stale",
+      "sport": "nba",
+      "code": "native-quotes-stale",
+      "severity": "warning",
+      "message": "436 individual quotes expired; aggregate refresh time is not price freshness.",
+      "firstSeen": "2027-01-01T03:18:11.339Z",
+      "changedAt": "2027-01-01T03:18:11.339Z"
+    },
     {
       "id": "mlb:settlement-backlog",
       "sport": "mlb",
@@ -606,7 +615,7 @@
   "refreshResults": {
     "nhl": {
       "ok": true,
-      "at": "2027-01-01T03:08:13.929330+00:00"
+      "at": "2027-01-01T03:18:11.322950+00:00"
     },
     "nba": {
       "ok": true,
