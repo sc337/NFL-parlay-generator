@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2027-01-01T20:05:14.099Z",
+  "updated_at": "2027-01-01T20:05:16.349Z",
   "status": "critical",
   "sports": {
     "mlb": {
@@ -298,14 +298,14 @@
       }
     },
     "nhl": {
-      "snapshotAt": "2027-01-01T16:47:33.366272+00:00",
-      "ageMinutes": 198,
-      "markets": 724,
-      "quotedMarkets": 724,
-      "expiredQuotes": 724,
+      "snapshotAt": "2027-01-01T20:05:08.482077+00:00",
+      "ageMinutes": 0,
+      "markets": 720,
+      "quotedMarkets": 720,
+      "expiredQuotes": 0,
       "playerMarkets": 0,
       "families": {
-        "moneyline": 110,
+        "moneyline": 106,
         "spread": 196,
         "total": 418
       },
@@ -500,7 +500,7 @@
         },
         {
           "id": "401893047",
-          "time": "2027-01-02T20:30:00+00:00"
+          "time": "2027-01-02T20:30Z"
         },
         {
           "id": "401893048",
@@ -571,35 +571,8 @@
       "changedAt": "2027-01-01T20:05:14.099Z"
     },
     {
-      "id": "nhl:stale",
-      "sport": "nhl",
-      "code": "stale",
-      "severity": "critical",
-      "message": "Feed is 198 minutes old.",
-      "firstSeen": "2027-01-01T20:05:14.099Z",
-      "changedAt": "2027-01-01T20:05:14.099Z"
-    },
-    {
-      "id": "nhl:native-quotes-stale",
-      "sport": "nhl",
-      "code": "native-quotes-stale",
-      "severity": "warning",
-      "message": "724 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2027-01-01T20:05:14.099Z",
-      "changedAt": "2027-01-01T20:05:14.099Z"
-    },
-    {
       "id": "nfl:worker-overdue",
       "sport": "nfl",
-      "code": "worker-overdue",
-      "severity": "warning",
-      "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
-      "firstSeen": "2027-01-01T20:05:14.099Z",
-      "changedAt": "2027-01-01T20:05:14.099Z"
-    },
-    {
-      "id": "nhl:worker-overdue",
-      "sport": "nhl",
       "code": "worker-overdue",
       "severity": "warning",
       "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
@@ -670,7 +643,20 @@
       "changedAt": "2026-11-19T22:14:53.773Z"
     }
   ],
-  "resolved": [],
+  "resolved": [
+    {
+      "id": "nhl:stale",
+      "resolvedAt": "2027-01-01T20:05:16.349Z"
+    },
+    {
+      "id": "nhl:native-quotes-stale",
+      "resolvedAt": "2027-01-01T20:05:16.349Z"
+    },
+    {
+      "id": "nhl:worker-overdue",
+      "resolvedAt": "2027-01-01T20:05:16.349Z"
+    }
+  ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/53192264218",
   "refreshResults": {
     "mlb": {
@@ -687,7 +673,7 @@
     },
     "nhl": {
       "ok": true,
-      "at": "2027-01-01T16:47:36.821159+00:00"
+      "at": "2027-01-01T20:05:16.324145+00:00"
     },
     "ufc": {
       "ok": true,
