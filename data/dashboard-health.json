@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2027-01-02T02:26:05.328Z",
+  "updated_at": "2027-01-02T02:26:13.307Z",
   "status": "warning",
   "sports": {
     "mlb": {
@@ -15,24 +15,24 @@
       "playerCounts": {}
     },
     "nba": {
-      "snapshotAt": "2027-01-02T02:16:39.986457+00:00",
-      "ageMinutes": 9,
-      "markets": 1758,
-      "quotedMarkets": 1758,
-      "expiredQuotes": 0,
-      "playerMarkets": 680,
+      "snapshotAt": "2027-01-02T02:26:02.184189+00:00",
+      "ageMinutes": 0,
+      "markets": 1748,
+      "quotedMarkets": 1748,
+      "expiredQuotes": 1700,
+      "playerMarkets": 672,
       "families": {
-        "moneyline": 74,
-        "spread": 528,
-        "total": 476,
+        "moneyline": 90,
+        "spread": 538,
+        "total": 448,
         "points": 106,
         "rebounds": 110,
         "assists": 96,
         "threes": 140,
-        "pra": 88,
+        "pra": 82,
         "double_double": 28,
-        "triple_double": 8,
-        "steals": 76,
+        "triple_double": 10,
+        "steals": 72,
         "blocks": 28
       },
       "futureEvents": [
@@ -174,7 +174,7 @@
         },
         {
           "id": "401910240",
-          "time": "2027-01-02T02:30Z"
+          "time": "2027-01-02T02:30:00+00:00"
         },
         {
           "id": "401910250",
@@ -186,7 +186,7 @@
         }
       ],
       "playerCounts": {
-        "401910240": 680
+        "401910240": 672
       }
     },
     "ncaaf": {
@@ -334,7 +334,7 @@
     },
     "nhl": {
       "snapshotAt": "2027-01-02T02:25:37.810834+00:00",
-      "ageMinutes": 0,
+      "ageMinutes": 1,
       "markets": 676,
       "quotedMarkets": 676,
       "expiredQuotes": 592,
@@ -558,6 +558,15 @@
   },
   "alerts": [
     {
+      "id": "nba:native-quotes-stale",
+      "sport": "nba",
+      "code": "native-quotes-stale",
+      "severity": "warning",
+      "message": "1700 individual quotes expired; aggregate refresh time is not price freshness.",
+      "firstSeen": "2027-01-02T02:26:13.307Z",
+      "changedAt": "2027-01-02T02:26:13.307Z"
+    },
+    {
       "id": "nhl:native-quotes-stale",
       "sport": "nhl",
       "code": "native-quotes-stale",
@@ -630,7 +639,7 @@
     },
     "nba": {
       "ok": true,
-      "at": "2027-01-02T02:16:48.028412+00:00"
+      "at": "2027-01-02T02:26:13.285084+00:00"
     },
     "mlb": {
       "ok": true,
