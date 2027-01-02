@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated_at": "2027-01-02T07:59:29.920Z",
+  "updated_at": "2027-01-02T07:59:35.824Z",
   "status": "warning",
   "sports": {
     "mlb": {
@@ -236,22 +236,22 @@
       "playerCounts": {}
     },
     "nfl": {
-      "snapshotAt": "2027-01-02T06:47:21.602807+00:00",
-      "ageMinutes": 72,
-      "markets": 8003,
-      "quotedMarkets": 8003,
-      "expiredQuotes": 8003,
+      "snapshotAt": "2027-01-02T07:59:22.049151+00:00",
+      "ageMinutes": 0,
+      "markets": 8004,
+      "quotedMarkets": 8004,
+      "expiredQuotes": 0,
       "playerMarkets": 6624,
       "families": {
         "h2h": 30,
         "td": 280,
         "totals": 572,
-        "spreads": 777,
+        "spreads": 778,
         "rushing": 1618,
         "passing": 656,
+        "receptions": 340,
         "passing_tds": 238,
         "completions": 56,
-        "receptions": 340,
         "receiving": 3436
       },
       "futureEvents": [
@@ -580,33 +580,6 @@
   },
   "alerts": [
     {
-      "id": "nfl:stale",
-      "sport": "nfl",
-      "code": "stale",
-      "severity": "warning",
-      "message": "Feed is 72 minutes old.",
-      "firstSeen": "2027-01-02T07:58:58.753Z",
-      "changedAt": "2027-01-02T07:58:58.753Z"
-    },
-    {
-      "id": "nfl:native-quotes-stale",
-      "sport": "nfl",
-      "code": "native-quotes-stale",
-      "severity": "warning",
-      "message": "8003 individual quotes expired; aggregate refresh time is not price freshness.",
-      "firstSeen": "2027-01-02T07:58:58.753Z",
-      "changedAt": "2027-01-02T07:58:58.753Z"
-    },
-    {
-      "id": "nfl:worker-overdue",
-      "sport": "nfl",
-      "code": "worker-overdue",
-      "severity": "warning",
-      "message": "No refresh worker completion in the last 30 minutes; its session may have ended or schedule dispatch is delayed.",
-      "firstSeen": "2027-01-02T07:58:58.753Z",
-      "changedAt": "2027-01-02T07:58:58.753Z"
-    },
-    {
       "id": "pipeline:evaluation-stale",
       "sport": null,
       "code": "evaluation-stale",
@@ -672,16 +645,16 @@
   ],
   "resolved": [
     {
-      "id": "nba:stale",
-      "resolvedAt": "2027-01-02T07:59:29.920Z"
+      "id": "nfl:stale",
+      "resolvedAt": "2027-01-02T07:59:35.824Z"
     },
     {
-      "id": "nba:native-quotes-stale",
-      "resolvedAt": "2027-01-02T07:59:29.920Z"
+      "id": "nfl:native-quotes-stale",
+      "resolvedAt": "2027-01-02T07:59:35.824Z"
     },
     {
-      "id": "nba:worker-overdue",
-      "resolvedAt": "2027-01-02T07:59:29.920Z"
+      "id": "nfl:worker-overdue",
+      "resolvedAt": "2027-01-02T07:59:35.824Z"
     }
   ],
   "runUrl": "https://github.com/sc337/NFL-parlay-generator/actions/runs/53269219570",
@@ -708,7 +681,7 @@
     },
     "nfl": {
       "ok": true,
-      "at": "2027-01-02T06:47:39.522637+00:00"
+      "at": "2027-01-02T07:59:35.807296+00:00"
     }
   }
 }
